@@ -2196,7 +2196,7 @@
     "9Vut-wBOQDs": {
       "ok": true,
       "seconds": 4822,
-      "checkedAt": "2026-11-14T18:45:03.806Z"
+      "checkedAt": "2026-11-28T23:58:00.935Z"
     },
     "twMlSwT9qeI": {
       "ok": true,
@@ -4742,19 +4742,19 @@
       "@pgl": "UU5jpxDZx4yoBo324pMQ91Ww",
       "@Counter_Strike_Highlights": "UU3y-TwdfrUfm7Iindvvxsjg"
     },
-    "checkedAt": "2026-11-28T18:25:11.207Z",
+    "checkedAt": "2026-11-28T23:58:00.935Z",
     "key": "{\"channels\":[\"@ESLCS\",\"@BLASTPremier\",\"@pgl\",\"@Counter_Strike_Highlights\"],\"everyHours\":3,\"pages\":4,\"firstPages\":10,\"anyTitle\":[\"@Counter_Strike_Highlights\"],\"aliases\":{\"lp-mouz\":[\"mousesports\"]},\"maxDaysAfter\":4,\"lookBackDays\":21}",
     "last": {
-      "matchesLookedFor": 23,
-      "matchesFrom": "2026-11-07",
+      "matchesLookedFor": 21,
+      "matchesFrom": "2026-11-08",
       "matchesTo": "2026-11-28",
       "found": 0,
       "channels": {
         "@ESLCS": {
           "uploads": 200,
           "sayHighlights": 0,
-          "oldest": "2026-10-05T20:33:54Z",
-          "newest": "2026-11-25T22:53:11Z"
+          "oldest": "2026-10-05T20:52:39Z",
+          "newest": "2026-11-28T21:20:01Z"
         },
         "@BLASTPremier": {
           "uploads": 200,
