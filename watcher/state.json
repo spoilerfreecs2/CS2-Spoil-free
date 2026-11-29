@@ -2436,12 +2436,12 @@
     "FGK9LuXKm8g": {
       "ok": true,
       "seconds": 8508,
-      "checkedAt": "2026-11-15T17:00:09.003Z"
+      "checkedAt": "2026-11-29T22:52:15.254Z"
     },
     "SL7ZglnsrXk": {
       "ok": true,
       "seconds": 180,
-      "checkedAt": "2026-11-15T17:00:09.003Z"
+      "checkedAt": "2026-11-29T22:52:15.254Z"
     },
     "UZFr8PSMvjk": {
       "ok": true,
@@ -4662,7 +4662,7 @@
       "YaLLa Compass/2026/Summer",
       "YaLLa Compass/2026/UAE"
     ],
-    "checkedAt": "2026-11-29T07:11:29.418Z",
+    "checkedAt": "2026-11-29T22:52:15.254Z",
     "key": "{\"categories\":[\"Category:S-Tier Tournaments\"],\"from\":\"2026-06-01\",\"to\":\"2027-12-31\",\"exclude\":[\"FISSURE/\"]}"
   },
   "images": {
@@ -4907,19 +4907,19 @@
       "@pgl": "UU5jpxDZx4yoBo324pMQ91Ww",
       "@Counter_Strike_Highlights": "UU3y-TwdfrUfm7Iindvvxsjg"
     },
-    "checkedAt": "2026-11-29T16:28:53.954Z",
+    "checkedAt": "2026-11-29T22:52:15.254Z",
     "key": "{\"channels\":[\"@ESLCS\",\"@BLASTPremier\",\"@pgl\",\"@Counter_Strike_Highlights\"],\"everyHours\":3,\"pages\":4,\"firstPages\":10,\"anyTitle\":[\"@Counter_Strike_Highlights\"],\"aliases\":{\"lp-mouz\":[\"mousesports\"]},\"maxDaysAfter\":4,\"lookBackDays\":21}",
     "last": {
-      "matchesLookedFor": 37,
-      "matchesFrom": "2026-11-08",
+      "matchesLookedFor": 31,
+      "matchesFrom": "2026-11-11",
       "matchesTo": "2026-11-30",
-      "found": 4,
+      "found": 0,
       "channels": {
         "@ESLCS": {
           "uploads": 200,
           "sayHighlights": 0,
-          "oldest": "2026-10-05T20:52:39Z",
-          "newest": "2026-11-28T21:20:01Z"
+          "oldest": "2026-10-06T07:05:40Z",
+          "newest": "2026-11-29T19:54:25Z"
         },
         "@BLASTPremier": {
           "uploads": 200,
