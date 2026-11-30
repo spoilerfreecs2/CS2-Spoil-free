@@ -6763,21 +6763,6 @@
       "page": "PGL/2026/Singapore/Stage 2"
     },
     {
-      "id": "lp-6d4a846c96",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 4",
-      "roundOrder": 9,
-      "a": "lp-astralis",
-      "b": "lp-the-mongolz",
-      "bo": 3,
-      "date": "30 Nov",
-      "time": "2026-11-30T08:30:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
       "id": "lp-d93cfb33c8",
       "tournamentId": "pgl-major-singapore-2026",
       "tournament": "PGL Major Singapore 2026",
@@ -6789,22 +6774,22 @@
       "b": "lp-eternal-fire",
       "bo": 3,
       "date": "30 Nov",
-      "time": "2026-11-30T08:30:00.000Z",
+      "time": "2026-11-30T08:10:00.000Z",
       "page": "PGL/2026/Singapore/Stage 2"
     },
     {
-      "id": "lp-c39767d4e1",
+      "id": "lp-6d4a846c96",
       "tournamentId": "pgl-major-singapore-2026",
       "tournament": "PGL Major Singapore 2026",
       "stage": "Stage 2",
       "stageOrder": 1,
       "round": "Round 4",
       "roundOrder": 9,
-      "a": "lp-ninjas-in-pyjamas",
-      "b": "lp-natus-vincere",
+      "a": "lp-astralis",
+      "b": "lp-the-mongolz",
       "bo": 3,
       "date": "30 Nov",
-      "time": "2026-11-30T11:00:00.000Z",
+      "time": "2026-11-30T09:10:00.000Z",
       "page": "PGL/2026/Singapore/Stage 2"
     },
     {
@@ -6819,8 +6804,98 @@
       "b": "lp-parivision",
       "bo": 3,
       "date": "30 Nov",
-      "time": "2026-11-30T11:00:00.000Z",
+      "time": "2026-11-30T11:50:00.000Z",
       "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-c39767d4e1",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 4",
+      "roundOrder": 9,
+      "a": "lp-ninjas-in-pyjamas",
+      "b": "lp-natus-vincere",
+      "bo": 3,
+      "date": "30 Nov",
+      "time": "2026-11-30T12:35:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-163c968e23",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 5",
+      "roundOrder": 10,
+      "a": "lp-nemiga-gaming",
+      "b": "lp-mibr",
+      "bo": 3,
+      "date": "1 Dec",
+      "time": "2026-12-01T06:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-f4a515e80f",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 5",
+      "roundOrder": 10,
+      "a": "lp-100-thieves",
+      "b": "lp-flyquest",
+      "bo": 3,
+      "date": "1 Dec",
+      "time": "2026-12-01T08:30:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-879b7ac427",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 5",
+      "roundOrder": 10,
+      "a": "lp-the-mongolz",
+      "b": "lp-natus-vincere",
+      "bo": 3,
+      "date": "1 Dec",
+      "time": "2026-12-01T11:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-455574158e",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 1",
+      "roundOrder": 11,
+      "a": "lp-mouz",
+      "b": "lp-fut-esports",
+      "bo": 3,
+      "date": "",
+      "time": "",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-c96e45cf95",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 1",
+      "roundOrder": 11,
+      "a": "lp-team-vitality",
+      "b": "lp-g2-esports",
+      "bo": 3,
+      "date": "",
+      "time": "",
+      "page": "PGL/2026/Singapore/Stage 3"
     }
   ],
   "videos": {
@@ -15494,22 +15569,22 @@
     "lp-e41d7c2e3c": {
       "maps": [
         {
-          "video": "",
-          "start": "",
-          "end": "",
+          "video": "https://youtu.be/OfDHJbUJMko",
+          "start": "42",
+          "end": "3027",
           "name": "Dust II",
           "notPlayed": false
         },
         {
-          "video": "",
-          "start": "",
-          "end": "",
+          "video": "https://youtu.be/OfDHJbUJMko",
+          "start": "3027",
+          "end": "5906",
           "name": "Cache",
           "notPlayed": false
         },
         {
-          "video": "",
-          "start": "",
+          "video": "https://youtu.be/OfDHJbUJMko",
+          "start": "5906",
           "end": "",
           "name": "Inferno",
           "notPlayed": false
@@ -15545,24 +15620,24 @@
     "lp-1feacc97eb": {
       "maps": [
         {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
+          "video": "https://youtu.be/KSeutqlUcBg",
+          "start": "32",
+          "end": "2677",
+          "name": "Ancient",
           "notPlayed": false
         },
         {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
+          "video": "https://youtu.be/KSeutqlUcBg",
+          "start": "2677",
+          "end": "5142",
+          "name": "Cache",
           "notPlayed": false
         },
         {
-          "video": "",
-          "start": "",
+          "video": "https://youtu.be/KSeutqlUcBg",
+          "start": "5142",
           "end": "",
-          "name": "",
+          "name": "Dust II",
           "notPlayed": false
         }
       ]
@@ -15570,75 +15645,103 @@
     "lp-9e143eb88c": {
       "maps": [
         {
-          "video": "",
-          "start": "",
+          "video": "https://youtu.be/q5WtBsroqNM",
+          "start": "46",
+          "end": "2556",
+          "name": "Cache",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/q5WtBsroqNM",
+          "start": "2556",
           "end": "",
-          "name": "",
+          "name": "Anubis",
           "notPlayed": false
         },
         {
           "video": "",
           "start": "",
           "end": "",
-          "name": "",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
+          "name": "Mirage",
+          "notPlayed": true
         }
-      ]
-    },
-    "lp-6d4a846c96": {
-      "maps": [
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
-        }
-      ]
+      ],
+      "highlight": "https://youtu.be/icoh4bh1jzo"
     },
     "lp-d93cfb33c8": {
       "maps": [
         {
+          "video": "https://youtu.be/qYvea0kmgLc",
+          "start": "31",
+          "end": "2561",
+          "name": "Ancient",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/qYvea0kmgLc",
+          "start": "2561",
+          "end": "5992",
+          "name": "Inferno",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/qYvea0kmgLc",
+          "start": "5992",
+          "end": "",
+          "name": "Anubis",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/32f5vZeZ7kM"
+    },
+    "lp-6d4a846c96": {
+      "maps": [
+        {
+          "video": "https://youtu.be/I60qBEscz58",
+          "start": "40",
+          "end": "3266",
+          "name": "Inferno",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/I60qBEscz58",
+          "start": "3266",
+          "end": "5468",
+          "name": "Ancient",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/I60qBEscz58",
+          "start": "5468",
+          "end": "",
+          "name": "Cache",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/BymvKIVA8QU"
+    },
+    "lp-eeb7034544": {
+      "maps": [
+        {
           "video": "",
           "start": "",
           "end": "",
-          "name": "",
+          "name": "Inferno",
           "notPlayed": false
         },
         {
           "video": "",
           "start": "",
           "end": "",
-          "name": "",
+          "name": "Dust II",
           "notPlayed": false
         },
         {
           "video": "",
           "start": "",
           "end": "",
-          "name": "",
-          "notPlayed": false
+          "name": "Mirage",
+          "notPlayed": true
         }
       ]
     },
@@ -15648,6 +15751,31 @@
           "video": "",
           "start": "",
           "end": "",
+          "name": "Inferno",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Ancient",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-163c968e23": {
+      "maps": [
+        {
+          "video": "",
+          "start": "",
+          "end": "",
           "name": "",
           "notPlayed": false
         },
@@ -15667,7 +15795,82 @@
         }
       ]
     },
-    "lp-eeb7034544": {
+    "lp-f4a515e80f": {
+      "maps": [
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-879b7ac427": {
+      "maps": [
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-455574158e": {
+      "maps": [
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-c96e45cf95": {
       "maps": [
         {
           "video": "",
@@ -15693,6 +15896,6 @@
       ]
     }
   },
-  "updatedAt": "2026-11-29T16:28:53.954Z",
+  "updatedAt": "2026-11-30T16:05:55.592Z",
   "featured": "pgl-major-singapore-2026"
 }
