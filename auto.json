@@ -15723,15 +15723,15 @@
     "lp-eeb7034544": {
       "maps": [
         {
-          "video": "",
-          "start": "",
-          "end": "",
+          "video": "https://youtu.be/U7QVVFXgBdk",
+          "start": "37",
+          "end": "3752",
           "name": "Inferno",
           "notPlayed": false
         },
         {
-          "video": "",
-          "start": "",
+          "video": "https://youtu.be/U7QVVFXgBdk",
+          "start": "3752",
           "end": "",
           "name": "Dust II",
           "notPlayed": false
@@ -15748,22 +15748,22 @@
     "lp-c39767d4e1": {
       "maps": [
         {
-          "video": "",
-          "start": "",
-          "end": "",
+          "video": "https://youtu.be/YimKXhjE71w",
+          "start": "23",
+          "end": "2199",
           "name": "Inferno",
           "notPlayed": false
         },
         {
-          "video": "",
-          "start": "",
-          "end": "",
+          "video": "https://youtu.be/YimKXhjE71w",
+          "start": "2199",
+          "end": "5099",
           "name": "Mirage",
           "notPlayed": false
         },
         {
-          "video": "",
-          "start": "",
+          "video": "https://youtu.be/YimKXhjE71w",
+          "start": "5099",
           "end": "",
           "name": "Ancient",
           "notPlayed": false
@@ -15776,21 +15776,21 @@
           "video": "",
           "start": "",
           "end": "",
-          "name": "",
+          "name": "Anubis",
           "notPlayed": false
         },
         {
           "video": "",
           "start": "",
           "end": "",
-          "name": "",
+          "name": "Ancient",
           "notPlayed": false
         },
         {
           "video": "",
           "start": "",
           "end": "",
-          "name": "",
+          "name": "Cache",
           "notPlayed": false
         }
       ]
@@ -15896,6 +15896,6 @@
       ]
     }
   },
-  "updatedAt": "2026-11-30T16:05:55.592Z",
+  "updatedAt": "2026-12-01T06:47:04.333Z",
   "featured": "pgl-major-singapore-2026"
 }

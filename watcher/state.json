@@ -54,7 +54,7 @@
       "result": "13 matches, 33 map videos"
     },
     "PGL/2026/Singapore": {
-      "revid": 3477125,
+      "revid": 3477313,
       "subpages": [
         "PGL/2026/Singapore/Stage 1",
         "PGL/2026/Singapore/Stage 2",
@@ -63,12 +63,12 @@
       ],
       "subRevids": {
         "PGL/2026/Singapore/Stage 1": 3476157,
-        "PGL/2026/Singapore/Stage 2": 3477147,
+        "PGL/2026/Singapore/Stage 2": 3477301,
         "PGL/2026/Singapore/Playoffs": 3473943,
-        "PGL/2026/Singapore/Stage 3": 3477150
+        "PGL/2026/Singapore/Stage 3": 3477257
       },
-      "fetchedAt": "2026-11-30T16:05:55.592Z",
-      "result": "68 matches, 93 map videos"
+      "fetchedAt": "2026-12-01T06:47:04.333Z",
+      "result": "68 matches, 98 map videos"
     },
     "BLAST/Bounty/2026/Summer": {
       "revid": 3454780,
@@ -2201,42 +2201,42 @@
     "twMlSwT9qeI": {
       "ok": true,
       "seconds": 9264,
-      "checkedAt": "2026-11-16T19:49:05.456Z"
+      "checkedAt": "2026-12-01T06:47:04.333Z"
     },
     "NnKkX0H49tY": {
       "ok": true,
       "seconds": 4971,
-      "checkedAt": "2026-11-16T19:49:05.456Z"
+      "checkedAt": "2026-12-01T06:47:04.333Z"
     },
     "v2Is7NUPTBk": {
       "ok": true,
       "seconds": 4478,
-      "checkedAt": "2026-11-16T19:49:05.456Z"
+      "checkedAt": "2026-12-01T06:47:04.333Z"
     },
     "JuP9R4l0r6A": {
       "ok": true,
       "seconds": 7477,
-      "checkedAt": "2026-11-16T19:49:05.456Z"
+      "checkedAt": "2026-12-01T06:47:04.333Z"
     },
     "rHFwWNsahxE": {
       "ok": true,
       "seconds": 7918,
-      "checkedAt": "2026-11-16T19:49:05.456Z"
+      "checkedAt": "2026-12-01T06:47:04.333Z"
     },
     "ErMfFjclihw": {
       "ok": true,
       "seconds": 5219,
-      "checkedAt": "2026-11-16T19:49:05.456Z"
+      "checkedAt": "2026-12-01T06:47:04.333Z"
     },
     "jGjLsrSWvgc": {
       "ok": true,
       "seconds": 5571,
-      "checkedAt": "2026-11-16T19:49:05.456Z"
+      "checkedAt": "2026-12-01T06:47:04.333Z"
     },
     "aOy8w4XeOvs": {
       "ok": true,
       "seconds": 8969,
-      "checkedAt": "2026-11-16T19:49:05.456Z"
+      "checkedAt": "2026-12-01T06:47:04.333Z"
     },
     "9O18QW0gaQQ": {
       "ok": true,
@@ -2952,6 +2952,16 @@
       "ok": true,
       "seconds": 3244,
       "checkedAt": "2026-11-30T16:05:55.592Z"
+    },
+    "U7QVVFXgBdk": {
+      "ok": true,
+      "seconds": 7815,
+      "checkedAt": "2026-12-01T06:47:04.333Z"
+    },
+    "YimKXhjE71w": {
+      "ok": true,
+      "seconds": 8132,
+      "checkedAt": "2026-12-01T06:47:04.333Z"
     }
   },
   "parserVersion": 6,
@@ -4702,7 +4712,7 @@
       "YaLLa Compass/2026/Summer",
       "YaLLa Compass/2026/UAE"
     ],
-    "checkedAt": "2026-11-30T16:05:55.592Z",
+    "checkedAt": "2026-12-01T06:47:04.333Z",
     "key": "{\"categories\":[\"Category:S-Tier Tournaments\"],\"from\":\"2026-06-01\",\"to\":\"2027-12-31\",\"exclude\":[\"FISSURE/\"]}"
   },
   "images": {
@@ -4947,19 +4957,19 @@
       "@pgl": "UU5jpxDZx4yoBo324pMQ91Ww",
       "@Counter_Strike_Highlights": "UU3y-TwdfrUfm7Iindvvxsjg"
     },
-    "checkedAt": "2026-11-30T16:05:55.592Z",
+    "checkedAt": "2026-12-01T06:47:04.333Z",
     "key": "{\"channels\":[\"@ESLCS\",\"@BLASTPremier\",\"@pgl\",\"@Counter_Strike_Highlights\"],\"everyHours\":3,\"pages\":4,\"firstPages\":10,\"anyTitle\":[\"@Counter_Strike_Highlights\"],\"aliases\":{\"lp-mouz\":[\"mousesports\"]},\"maxDaysAfter\":4,\"lookBackDays\":21}",
     "last": {
-      "matchesLookedFor": 34,
+      "matchesLookedFor": 31,
       "matchesFrom": "2026-11-11",
       "matchesTo": "2026-12-01",
-      "found": 3,
+      "found": 0,
       "channels": {
         "@ESLCS": {
           "uploads": 200,
           "sayHighlights": 0,
-          "oldest": "2026-10-06T07:05:40Z",
-          "newest": "2026-11-29T19:54:25Z"
+          "oldest": "2026-10-06T13:05:32Z",
+          "newest": "2026-11-30T18:58:38Z"
         },
         "@BLASTPremier": {
           "uploads": 200,
@@ -4970,14 +4980,14 @@
         "@pgl": {
           "uploads": 200,
           "sayHighlights": 0,
-          "oldest": "2026-03-08T00:17:18Z",
-          "newest": "2026-11-30T15:46:07Z"
+          "oldest": "2026-03-08T22:09:30Z",
+          "newest": "2026-12-01T05:16:30Z"
         },
         "@Counter_Strike_Highlights": {
           "uploads": 200,
-          "sayHighlights": 65,
-          "oldest": "2026-10-31T09:53:49Z",
-          "newest": "2026-11-30T15:39:53Z"
+          "sayHighlights": 64,
+          "oldest": "2026-10-31T12:37:02Z",
+          "newest": "2026-12-01T06:46:36Z"
         }
       },
       "samples": [
@@ -5033,6 +5043,16 @@
         },
         {
           "channel": "@Counter_Strike_Highlights",
+          "at": "2026-12-01T06:46",
+          "title": "KaiR0N- wipes the ENTIRE TEAM with a USP on pistol #pgl #MajorSingapore #cs2"
+        },
+        {
+          "channel": "@Counter_Strike_Highlights",
+          "at": "2026-12-01T06:25",
+          "title": "nqz delivers PINPOINT accuracy when it matters most #pgl #MajorSingapore #cs2"
+        },
+        {
+          "channel": "@Counter_Strike_Highlights",
           "at": "2026-11-30T15:39",
           "title": "WINNER TO STAGE 3! NiP vs <team> - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 2 | CS2"
         },
@@ -5070,16 +5090,6 @@
           "channel": "@Counter_Strike_Highlights",
           "at": "2026-11-30T13:14",
           "title": "<team> almost threw a round they thought was WON #pgl #MajorSingapore #cs2"
-        },
-        {
-          "channel": "@Counter_Strike_Highlights",
-          "at": "2026-11-30T12:26",
-          "title": "WINNER TO STAGE 3! <team> vs The<team> - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 2 | CS2"
-        },
-        {
-          "channel": "@Counter_Strike_Highlights",
-          "at": "2026-11-30T11:43",
-          "title": "LOSER IS OUT! <team> vs <team> - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 2 | CS2"
         }
       ]
     }
