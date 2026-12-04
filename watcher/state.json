@@ -54,7 +54,7 @@
       "result": "13 matches, 33 map videos"
     },
     "PGL/2026/Singapore": {
-      "revid": 3477989,
+      "revid": 3478181,
       "subpages": [
         "PGL/2026/Singapore/Stage 1",
         "PGL/2026/Singapore/Stage 3",
@@ -63,11 +63,11 @@
       ],
       "subRevids": {
         "PGL/2026/Singapore/Stage 1": 3476157,
-        "PGL/2026/Singapore/Stage 3": 3478166,
+        "PGL/2026/Singapore/Stage 3": 3478398,
         "PGL/2026/Singapore/Stage 2": 3477634,
         "PGL/2026/Singapore/Playoffs": 3473943
       },
-      "fetchedAt": "2026-12-04T05:31:43.304Z",
+      "fetchedAt": "2026-12-04T14:05:07.932Z",
       "result": "90 matches, 145 map videos"
     },
     "BLAST/Bounty/2026/Summer": {
@@ -3122,6 +3122,21 @@
       "ok": true,
       "seconds": 8276,
       "checkedAt": "2026-12-04T05:31:43.304Z"
+    },
+    "H7TVDuBYu_M": {
+      "ok": true,
+      "seconds": 3244,
+      "checkedAt": "2026-12-04T14:05:07.932Z"
+    },
+    "-uk48ukFP7k": {
+      "ok": true,
+      "seconds": 2852,
+      "checkedAt": "2026-12-04T14:05:07.932Z"
+    },
+    "Df_LF-NKJyE": {
+      "ok": true,
+      "seconds": 4317,
+      "checkedAt": "2026-12-04T14:05:07.932Z"
     }
   },
   "parserVersion": 6,
@@ -5117,13 +5132,13 @@
       "@pgl": "UU5jpxDZx4yoBo324pMQ91Ww",
       "@Counter_Strike_Highlights": "UU3y-TwdfrUfm7Iindvvxsjg"
     },
-    "checkedAt": "2026-12-04T05:31:43.304Z",
+    "checkedAt": "2026-12-04T14:05:07.932Z",
     "key": "{\"channels\":[\"@ESLCS\",\"@BLASTPremier\",\"@pgl\",\"@Counter_Strike_Highlights\"],\"everyHours\":3,\"pages\":4,\"firstPages\":10,\"anyTitle\":[\"@Counter_Strike_Highlights\"],\"aliases\":{\"lp-mouz\":[\"mousesports\"]},\"maxDaysAfter\":4,\"lookBackDays\":21}",
     "last": {
-      "matchesLookedFor": 41,
+      "matchesLookedFor": 36,
       "matchesFrom": "2026-11-24",
       "matchesTo": "2026-12-04",
-      "found": 5,
+      "found": 3,
       "channels": {
         "@ESLCS": {
           "uploads": 200,
@@ -5145,9 +5160,9 @@
         },
         "@Counter_Strike_Highlights": {
           "uploads": 200,
-          "sayHighlights": 58,
-          "oldest": "2026-11-26T06:17:04Z",
-          "newest": "2026-12-04T04:19:53Z"
+          "sayHighlights": 59,
+          "oldest": "2026-11-26T13:06:54Z",
+          "newest": "2026-12-04T13:31:22Z"
         }
       },
       "samples": [
@@ -5203,53 +5218,53 @@
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-04T04:19",
-          "title": "syph0 starts the game with a PERFECT ACE #pgl #MajorSingapore #cs2"
+          "at": "2026-12-04T13:31",
+          "title": "SunPayus pulls off an unbelievable clutch on 8 HP #pgl #MajorSingapore #cs2"
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-03T16:50",
+          "at": "2026-12-04T12:56",
+          "title": "LOSER IS OUT! <team> vs BB Team - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
+        },
+        {
+          "channel": "@Counter_Strike_Highlights",
+          "at": "2026-12-04T12:19",
+          "title": "ryu Completely Outplays Three Players In This Insane 1v3 #pgl #MajorSingapore #cs2"
+        },
+        {
+          "channel": "@Counter_Strike_Highlights",
+          "at": "2026-12-04T11:31",
+          "title": "xfl0ud destroys FOUR players with insane Deagle headshots #pgl #MajorSingapore #cs2"
+        },
+        {
+          "channel": "@Counter_Strike_Highlights",
+          "at": "2026-12-04T11:04",
+          "title": "ZywOo closes out the match against <team> with a 1v3 #pgl #MajorSingapore #cs2"
+        },
+        {
+          "channel": "@Counter_Strike_Highlights",
+          "at": "2026-12-04T11:00",
+          "title": "<team> vs <team> - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
+        },
+        {
+          "channel": "@Counter_Strike_Highlights",
+          "at": "2026-12-04T09:59",
           "title": "<team> vs NiP - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-03T16:42",
-          "title": "xKacpersky pulls off an INSANE quad kill #pgl #MajorSingapore #cs2"
+          "at": "2026-12-04T09:25",
+          "title": "makazze somehow misses apEX right below him #pgl #MajorSingapore #cs2"
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-03T14:34",
-          "title": "That Deagle shot was simply DISGUSTING #clutch #pgl #MajorSingapore #cs2"
+          "at": "2026-12-04T08:47",
+          "title": "kyousuke Somehow Wins A 1v2 Without Leaving The Smoke #pgl #MajorSingapore #cs2"
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-03T14:34",
-          "title": "<team> vs <team> - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
-        },
-        {
-          "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-03T14:19",
-          "title": "Krimbo TAKES THE 1v3 INTO HIS OWN HANDS #pgl #MajorSingapore #cs2"
-        },
-        {
-          "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-03T13:57",
-          "title": "Wicadia STARTS THE MAP WITH AN ACE! #ace #pgl #MajorSingapore #cs2"
-        },
-        {
-          "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-03T13:42",
-          "title": "KSCERATO Turns An Impossible 1v3 Into A Perfect Smoke Clutch #pgl #MajorSingapore #cs2"
-        },
-        {
-          "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-03T13:28",
-          "title": "<team> vs <team> - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
-        },
-        {
-          "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-03T13:22",
-          "title": "ryu TAKES DOWN <team> in an incredible 1v3 #clutch #pgl #MajorSingapore #cs2"
+          "at": "2026-12-04T07:41",
+          "title": "G2 vs <team> - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
         }
       ]
     }
@@ -5356,7 +5371,10 @@
     "lp-a60af1c7c5": "8gSPPrYGMR8",
     "lp-2d8244aaf7": "MChjTO7Qr-4",
     "lp-b37a570a9e": "WKF61xWNX1E",
-    "lp-66c9431e86": "npZIOaRTkBY"
+    "lp-66c9431e86": "npZIOaRTkBY",
+    "lp-a395d4262d": "Df_LF-NKJyE",
+    "lp-18c4e1eff3": "H7TVDuBYu_M",
+    "lp-a573b3f9bd": "-uk48ukFP7k"
   },
   "teamLogos": {
     "lp-fut-esports": {
