@@ -54,7 +54,7 @@
       "result": "13 matches, 33 map videos"
     },
     "PGL/2026/Singapore": {
-      "revid": 3477776,
+      "revid": 3477989,
       "subpages": [
         "PGL/2026/Singapore/Stage 1",
         "PGL/2026/Singapore/Stage 3",
@@ -63,12 +63,12 @@
       ],
       "subRevids": {
         "PGL/2026/Singapore/Stage 1": 3476157,
-        "PGL/2026/Singapore/Stage 3": 3477854,
+        "PGL/2026/Singapore/Stage 3": 3478166,
         "PGL/2026/Singapore/Stage 2": 3477634,
         "PGL/2026/Singapore/Playoffs": 3473943
       },
-      "fetchedAt": "2026-12-03T04:14:56.421Z",
-      "result": "82 matches, 121 map videos"
+      "fetchedAt": "2026-12-04T05:31:43.304Z",
+      "result": "90 matches, 145 map videos"
     },
     "BLAST/Bounty/2026/Summer": {
       "revid": 3454780,
@@ -3047,6 +3047,81 @@
       "ok": true,
       "seconds": 2649,
       "checkedAt": "2026-12-03T04:14:56.421Z"
+    },
+    "bS_4DuVBupw": {
+      "ok": true,
+      "seconds": 8812,
+      "checkedAt": "2026-12-04T05:31:43.304Z"
+    },
+    "YdLDHh60imE": {
+      "ok": true,
+      "seconds": 6514,
+      "checkedAt": "2026-12-04T05:31:43.304Z"
+    },
+    "z8BEyvg5BLs": {
+      "ok": true,
+      "seconds": 6440,
+      "checkedAt": "2026-12-04T05:31:43.304Z"
+    },
+    "npZIOaRTkBY": {
+      "ok": true,
+      "seconds": 3370,
+      "checkedAt": "2026-12-04T05:31:43.304Z"
+    },
+    "nGo5kLRtGQQ": {
+      "ok": true,
+      "seconds": 7805,
+      "checkedAt": "2026-12-04T05:31:43.304Z"
+    },
+    "WKF61xWNX1E": {
+      "ok": true,
+      "seconds": 3032,
+      "checkedAt": "2026-12-04T05:31:43.304Z"
+    },
+    "vaT97miDH2U": {
+      "ok": true,
+      "seconds": 4539,
+      "checkedAt": "2026-12-04T05:31:43.304Z"
+    },
+    "MChjTO7Qr-4": {
+      "ok": true,
+      "seconds": 2829,
+      "checkedAt": "2026-12-04T05:31:43.304Z"
+    },
+    "BeL7_S7sqTo": {
+      "ok": true,
+      "seconds": 8767,
+      "checkedAt": "2026-12-04T05:31:43.304Z"
+    },
+    "HTtZDzChYAY": {
+      "ok": true,
+      "seconds": 7611,
+      "checkedAt": "2026-12-04T05:31:43.304Z"
+    },
+    "fJ1m4XA_IIU": {
+      "ok": true,
+      "seconds": 7795,
+      "checkedAt": "2026-12-04T05:31:43.304Z"
+    },
+    "8gSPPrYGMR8": {
+      "ok": true,
+      "seconds": 4525,
+      "checkedAt": "2026-12-04T05:31:43.304Z"
+    },
+    "1hQT01zY6GQ": {
+      "ok": true,
+      "seconds": 8152,
+      "checkedAt": "2026-12-04T05:31:43.304Z"
+    },
+    "GV4uB4qyU7s": {
+      "ok": true,
+      "seconds": 2553,
+      "checkedAt": "2026-12-04T05:31:43.304Z"
+    },
+    "r-IdHwUeghI": {
+      "ok": true,
+      "seconds": 8276,
+      "checkedAt": "2026-12-04T05:31:43.304Z"
     }
   },
   "parserVersion": 6,
@@ -4797,7 +4872,7 @@
       "YaLLa Compass/2026/Summer",
       "YaLLa Compass/2026/UAE"
     ],
-    "checkedAt": "2026-12-03T04:14:56.421Z",
+    "checkedAt": "2026-12-04T05:31:43.304Z",
     "key": "{\"categories\":[\"Category:S-Tier Tournaments\"],\"from\":\"2026-06-01\",\"to\":\"2027-12-31\",\"exclude\":[\"FISSURE/\"]}"
   },
   "images": {
@@ -5042,37 +5117,37 @@
       "@pgl": "UU5jpxDZx4yoBo324pMQ91Ww",
       "@Counter_Strike_Highlights": "UU3y-TwdfrUfm7Iindvvxsjg"
     },
-    "checkedAt": "2026-12-03T04:14:56.421Z",
+    "checkedAt": "2026-12-04T05:31:43.304Z",
     "key": "{\"channels\":[\"@ESLCS\",\"@BLASTPremier\",\"@pgl\",\"@Counter_Strike_Highlights\"],\"everyHours\":3,\"pages\":4,\"firstPages\":10,\"anyTitle\":[\"@Counter_Strike_Highlights\"],\"aliases\":{\"lp-mouz\":[\"mousesports\"]},\"maxDaysAfter\":4,\"lookBackDays\":21}",
     "last": {
-      "matchesLookedFor": 39,
-      "matchesFrom": "2026-11-12",
-      "matchesTo": "2026-12-03",
+      "matchesLookedFor": 41,
+      "matchesFrom": "2026-11-24",
+      "matchesTo": "2026-12-04",
       "found": 5,
       "channels": {
         "@ESLCS": {
           "uploads": 200,
           "sayHighlights": 0,
-          "oldest": "2026-10-06T14:05:21Z",
-          "newest": "2026-12-02T16:50:15Z"
+          "oldest": "2026-10-06T14:12:19Z",
+          "newest": "2026-12-03T14:35:07Z"
         },
         "@BLASTPremier": {
           "uploads": 200,
           "sayHighlights": 11,
-          "oldest": "2026-08-30T18:36:58Z",
-          "newest": "2026-12-01T15:00:38Z"
+          "oldest": "2026-08-30T19:30:30Z",
+          "newest": "2026-12-03T14:57:04Z"
         },
         "@pgl": {
           "uploads": 200,
           "sayHighlights": 0,
-          "oldest": "2026-03-13T18:05:00Z",
-          "newest": "2026-12-03T03:20:32Z"
+          "oldest": "2026-03-14T18:45:01Z",
+          "newest": "2026-12-04T04:05:19Z"
         },
         "@Counter_Strike_Highlights": {
           "uploads": 200,
-          "sayHighlights": 63,
-          "oldest": "2026-11-24T10:55:00Z",
-          "newest": "2026-12-02T15:26:14Z"
+          "sayHighlights": 58,
+          "oldest": "2026-11-26T06:17:04Z",
+          "newest": "2026-12-04T04:19:53Z"
         }
       },
       "samples": [
@@ -5128,53 +5203,53 @@
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-02T15:26",
+          "at": "2026-12-04T04:19",
+          "title": "syph0 starts the game with a PERFECT ACE #pgl #MajorSingapore #cs2"
+        },
+        {
+          "channel": "@Counter_Strike_Highlights",
+          "at": "2026-12-03T16:50",
           "title": "<team> vs NiP - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-02T15:14",
-          "title": "YEKINDAR ends the MATCH with a PERFECT ACE #pgl #MajorSingapore #cs2"
+          "at": "2026-12-03T16:42",
+          "title": "xKacpersky pulls off an INSANE quad kill #pgl #MajorSingapore #cs2"
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-02T15:01",
-          "title": "molodoy opens the round with a DISGUSTING AWP FLICK #pgl #MajorSingapore #cs2"
+          "at": "2026-12-03T14:34",
+          "title": "That Deagle shot was simply DISGUSTING #clutch #pgl #MajorSingapore #cs2"
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-02T14:50",
-          "title": "<team> vs The One - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
+          "at": "2026-12-03T14:34",
+          "title": "<team> vs <team> - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-02T14:20",
-          "title": "FOUR kills, one Glock, zero hesitation #pgl #MajorSingapore #cs2"
+          "at": "2026-12-03T14:19",
+          "title": "Krimbo TAKES THE 1v3 INTO HIS OWN HANDS #pgl #MajorSingapore #cs2"
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-02T13:46",
-          "title": "KSCERATO wins the clutch with ICE COLD patience #pgl #MajorSingapore #cs2"
+          "at": "2026-12-03T13:57",
+          "title": "Wicadia STARTS THE MAP WITH AN ACE! #ace #pgl #MajorSingapore #cs2"
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-02T13:39",
-          "title": "molodoy wins the ENTIRE PISTOL ROUND with a SOLO ACE #pgl #MajorSingapore #cs2"
+          "at": "2026-12-03T13:42",
+          "title": "KSCERATO Turns An Impossible 1v3 Into A Perfect Smoke Clutch #pgl #MajorSingapore #cs2"
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-02T12:51",
-          "title": "FULL BLIND and Wicadia takes down THREE #pgl #MajorSingapore #cs2"
+          "at": "2026-12-03T13:28",
+          "title": "<team> vs <team> - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-02T12:50",
-          "title": "<team> vs G2 - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
-        },
-        {
-          "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-02T12:07",
-          "title": "B site becomes a GRAVEYARD after ZywOo's insane QUADRA #pgl #MajorSingapore #cs2"
+          "at": "2026-12-03T13:22",
+          "title": "ryu TAKES DOWN <team> in an incredible 1v3 #clutch #pgl #MajorSingapore #cs2"
         }
       ]
     }
@@ -5276,7 +5351,12 @@
     "lp-8b525d3674": "7mX0rap1K4U",
     "lp-689baf7a23": "fAsLOnpK260",
     "lp-4d514146dc": "vtcfr_wyDOc",
-    "lp-c96e45cf95": "yw0qXj-CQsE"
+    "lp-c96e45cf95": "yw0qXj-CQsE",
+    "lp-49ce1439b3": "GV4uB4qyU7s",
+    "lp-a60af1c7c5": "8gSPPrYGMR8",
+    "lp-2d8244aaf7": "MChjTO7Qr-4",
+    "lp-b37a570a9e": "WKF61xWNX1E",
+    "lp-66c9431e86": "npZIOaRTkBY"
   },
   "teamLogos": {
     "lp-fut-esports": {
