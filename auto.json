@@ -3951,1446 +3951,6 @@
       "page": "Intel Extreme Masters/2026/Cologne/Playoffs"
     },
     {
-      "id": "lp-71005fa8b2",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 1",
-      "roundOrder": 1,
-      "a": "lp-heroic",
-      "b": "lp-imperial-esports",
-      "bo": 1,
-      "date": "24 Nov",
-      "time": "2026-11-24T04:05:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-5cd3e9cb08",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 1",
-      "roundOrder": 1,
-      "a": "lp-9z-team",
-      "b": "lp-lynn-vision-gaming",
-      "bo": 1,
-      "date": "24 Nov",
-      "time": "2026-11-24T04:05:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-a88a8cd426",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 1",
-      "roundOrder": 1,
-      "a": "lp-ninjas-in-pyjamas",
-      "b": "lp-m80",
-      "bo": 1,
-      "date": "24 Nov",
-      "time": "2026-11-24T05:05:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-e0e6dd857c",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 1",
-      "roundOrder": 1,
-      "a": "lp-100-thieves",
-      "b": "lp-chinggis-warriors",
-      "bo": 1,
-      "date": "24 Nov",
-      "time": "2026-11-24T05:25:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-23866a5cb2",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 1",
-      "roundOrder": 1,
-      "a": "lp-team-liquid",
-      "b": "lp-bc-game-esports",
-      "bo": 1,
-      "date": "24 Nov",
-      "time": "2026-11-24T06:10:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-dd5ab64f51",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 1",
-      "roundOrder": 1,
-      "a": "lp-parivision",
-      "b": "lp-dendele-cs",
-      "bo": 1,
-      "date": "24 Nov",
-      "time": "2026-11-24T06:25:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-cd03c8d221",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 1",
-      "roundOrder": 1,
-      "a": "lp-faze-clan",
-      "b": "lp-wildcard",
-      "bo": 1,
-      "date": "24 Nov",
-      "time": "2026-11-24T07:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-502bac73c2",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 1",
-      "roundOrder": 1,
-      "a": "lp-eternal-fire",
-      "b": "lp-flyquest",
-      "bo": 1,
-      "date": "24 Nov",
-      "time": "2026-11-24T07:20:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-1aec116ef4",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 2",
-      "roundOrder": 2,
-      "a": "lp-ninjas-in-pyjamas",
-      "b": "lp-lynn-vision-gaming",
-      "bo": 1,
-      "date": "24 Nov",
-      "time": "2026-11-24T08:45:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-718a28cf6a",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 2",
-      "roundOrder": 2,
-      "a": "lp-heroic",
-      "b": "lp-chinggis-warriors",
-      "bo": 1,
-      "date": "24 Nov",
-      "time": "2026-11-24T08:45:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-e63a86f0a3",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 2",
-      "roundOrder": 2,
-      "a": "lp-9z-team",
-      "b": "lp-m80",
-      "bo": 1,
-      "date": "24 Nov",
-      "time": "2026-11-24T09:40:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-de15a6cbf7",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 2",
-      "roundOrder": 2,
-      "a": "lp-100-thieves",
-      "b": "lp-imperial-esports",
-      "bo": 1,
-      "date": "24 Nov",
-      "time": "2026-11-24T09:50:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-a11ab059ef",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 2",
-      "roundOrder": 2,
-      "a": "lp-eternal-fire",
-      "b": "lp-dendele-cs",
-      "bo": 1,
-      "date": "24 Nov",
-      "time": "2026-11-24T10:45:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-bb0a49cf77",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 2",
-      "roundOrder": 2,
-      "a": "lp-parivision",
-      "b": "lp-flyquest",
-      "bo": 1,
-      "date": "24 Nov",
-      "time": "2026-11-24T11:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-9c78a9f201",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 2",
-      "roundOrder": 2,
-      "a": "lp-team-liquid",
-      "b": "lp-wildcard",
-      "bo": 1,
-      "date": "24 Nov",
-      "time": "2026-11-24T11:55:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-10cb7c47f3",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 2",
-      "roundOrder": 2,
-      "a": "lp-faze-clan",
-      "b": "lp-bc-game-esports",
-      "bo": 1,
-      "date": "24 Nov",
-      "time": "2026-11-24T12:10:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-8369e4c9f4",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 3",
-      "roundOrder": 3,
-      "a": "lp-heroic",
-      "b": "lp-m80",
-      "bo": 1,
-      "date": "25 Nov",
-      "time": "2026-11-25T06:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-201d0b6433",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 3",
-      "roundOrder": 3,
-      "a": "lp-eternal-fire",
-      "b": "lp-100-thieves",
-      "bo": 1,
-      "date": "25 Nov",
-      "time": "2026-11-25T06:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-47285582b4",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 3",
-      "roundOrder": 3,
-      "a": "lp-wildcard",
-      "b": "lp-lynn-vision-gaming",
-      "bo": 1,
-      "date": "25 Nov",
-      "time": "2026-11-25T07:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-96d590729f",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 3",
-      "roundOrder": 3,
-      "a": "lp-parivision",
-      "b": "lp-faze-clan",
-      "bo": 1,
-      "date": "25 Nov",
-      "time": "2026-11-25T07:10:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-a5deeabb2b",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 3",
-      "roundOrder": 3,
-      "a": "lp-9z-team",
-      "b": "lp-dendele-cs",
-      "bo": 3,
-      "date": "25 Nov",
-      "time": "2026-11-25T08:05:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-1e4599c601",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 3",
-      "roundOrder": 3,
-      "a": "lp-imperial-esports",
-      "b": "lp-flyquest",
-      "bo": 3,
-      "date": "25 Nov",
-      "time": "2026-11-25T08:30:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-e443be6136",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 3",
-      "roundOrder": 3,
-      "a": "lp-bc-game-esports",
-      "b": "lp-chinggis-warriors",
-      "bo": 3,
-      "date": "25 Nov",
-      "time": "2026-11-25T10:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-f73955c266",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 3",
-      "roundOrder": 3,
-      "a": "lp-ninjas-in-pyjamas",
-      "b": "lp-team-liquid",
-      "bo": 3,
-      "date": "25 Nov",
-      "time": "2026-11-25T11:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-632d346518",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 4",
-      "roundOrder": 4,
-      "a": "lp-m80",
-      "b": "lp-eternal-fire",
-      "bo": 3,
-      "date": "26 Nov",
-      "time": "2026-11-26T06:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-1f671014ef",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 4",
-      "roundOrder": 4,
-      "a": "lp-heroic",
-      "b": "lp-faze-clan",
-      "bo": 3,
-      "date": "26 Nov",
-      "time": "2026-11-26T06:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-87acf02c50",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 4",
-      "roundOrder": 4,
-      "a": "lp-lynn-vision-gaming",
-      "b": "lp-parivision",
-      "bo": 3,
-      "date": "26 Nov",
-      "time": "2026-11-26T08:50:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-1251cbe41f",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 4",
-      "roundOrder": 4,
-      "a": "lp-100-thieves",
-      "b": "lp-9z-team",
-      "bo": 3,
-      "date": "26 Nov",
-      "time": "2026-11-26T09:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-0de58ae701",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 4",
-      "roundOrder": 4,
-      "a": "lp-imperial-esports",
-      "b": "lp-team-liquid",
-      "bo": 3,
-      "date": "26 Nov",
-      "time": "2026-11-26T11:20:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-dfae821e10",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 4",
-      "roundOrder": 4,
-      "a": "lp-wildcard",
-      "b": "lp-chinggis-warriors",
-      "bo": 3,
-      "date": "26 Nov",
-      "time": "2026-11-26T12:05:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-debf80dd13",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 5",
-      "roundOrder": 5,
-      "a": "lp-lynn-vision-gaming",
-      "b": "lp-heroic",
-      "bo": 3,
-      "date": "27 Nov",
-      "time": "2026-11-27T06:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-4f370eaff7",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 5",
-      "roundOrder": 5,
-      "a": "lp-imperial-esports",
-      "b": "lp-wildcard",
-      "bo": 3,
-      "date": "27 Nov",
-      "time": "2026-11-27T08:30:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-2b4a6a25ad",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 1",
-      "stageOrder": 0,
-      "round": "Round 5",
-      "roundOrder": 5,
-      "a": "lp-m80",
-      "b": "lp-100-thieves",
-      "bo": 3,
-      "date": "27 Nov",
-      "time": "2026-11-27T12:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 1"
-    },
-    {
-      "id": "lp-3e371f41f9",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 1",
-      "roundOrder": 6,
-      "a": "lp-fut-esports",
-      "b": "lp-flyquest",
-      "bo": 1,
-      "date": "28 Nov",
-      "time": "2026-11-28T04:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-f7eea586a0",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 1",
-      "roundOrder": 6,
-      "a": "lp-the-mongolz",
-      "b": "lp-lynn-vision-gaming",
-      "bo": 1,
-      "date": "28 Nov",
-      "time": "2026-11-28T04:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-2b73ba1d97",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 1",
-      "roundOrder": 6,
-      "a": "lp-nemiga-gaming",
-      "b": "lp-ninjas-in-pyjamas",
-      "bo": 1,
-      "date": "28 Nov",
-      "time": "2026-11-28T05:10:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-dafcf97254",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 1",
-      "roundOrder": 6,
-      "a": "lp-astralis",
-      "b": "lp-imperial-esports",
-      "bo": 1,
-      "date": "28 Nov",
-      "time": "2026-11-28T05:10:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-cb15acfc49",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 1",
-      "roundOrder": 6,
-      "a": "lp-g2-esports",
-      "b": "lp-team-liquid",
-      "bo": 1,
-      "date": "28 Nov",
-      "time": "2026-11-28T06:15:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-56211ed4bc",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 1",
-      "roundOrder": 6,
-      "a": "lp-1w-team",
-      "b": "lp-eternal-fire",
-      "bo": 1,
-      "date": "28 Nov",
-      "time": "2026-11-28T06:15:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-c2b7a83e91",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 1",
-      "roundOrder": 6,
-      "a": "lp-natus-vincere",
-      "b": "lp-parivision",
-      "bo": 1,
-      "date": "28 Nov",
-      "time": "2026-11-28T07:20:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-10c6ca58ed",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 1",
-      "roundOrder": 6,
-      "a": "lp-mibr",
-      "b": "lp-100-thieves",
-      "bo": 1,
-      "date": "28 Nov",
-      "time": "2026-11-28T07:25:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-513e81e7c2",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 2",
-      "roundOrder": 7,
-      "a": "lp-g2-esports",
-      "b": "lp-ninjas-in-pyjamas",
-      "bo": 1,
-      "date": "28 Nov",
-      "time": "2026-11-28T09:25:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-ea622d9b0d",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 2",
-      "roundOrder": 7,
-      "a": "lp-nemiga-gaming",
-      "b": "lp-lynn-vision-gaming",
-      "bo": 1,
-      "date": "28 Nov",
-      "time": "2026-11-28T09:25:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-06f84b8f61",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 2",
-      "roundOrder": 7,
-      "a": "lp-team-liquid",
-      "b": "lp-eternal-fire",
-      "bo": 1,
-      "date": "28 Nov",
-      "time": "2026-11-28T10:15:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-3a1073716b",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 2",
-      "roundOrder": 7,
-      "a": "lp-1w-team",
-      "b": "lp-the-mongolz",
-      "bo": 1,
-      "date": "28 Nov",
-      "time": "2026-11-28T10:30:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-2e6e58c1de",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 2",
-      "roundOrder": 7,
-      "a": "lp-fut-esports",
-      "b": "lp-100-thieves",
-      "bo": 1,
-      "date": "28 Nov",
-      "time": "2026-11-28T11:40:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-f6931bd9b1",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 2",
-      "roundOrder": 7,
-      "a": "lp-mibr",
-      "b": "lp-imperial-esports",
-      "bo": 1,
-      "date": "28 Nov",
-      "time": "2026-11-28T12:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-5462f287df",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 2",
-      "roundOrder": 7,
-      "a": "lp-natus-vincere",
-      "b": "lp-astralis",
-      "bo": 1,
-      "date": "28 Nov",
-      "time": "2026-11-28T12:45:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-d410d20459",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 2",
-      "roundOrder": 7,
-      "a": "lp-flyquest",
-      "b": "lp-parivision",
-      "bo": 1,
-      "date": "28 Nov",
-      "time": "2026-11-28T13:30:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-41c8cd0fa1",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 3",
-      "roundOrder": 8,
-      "a": "lp-ninjas-in-pyjamas",
-      "b": "lp-mibr",
-      "bo": 1,
-      "date": "29 Nov",
-      "time": "2026-11-29T06:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-fd23c9d7b5",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 3",
-      "roundOrder": 8,
-      "a": "lp-100-thieves",
-      "b": "lp-nemiga-gaming",
-      "bo": 1,
-      "date": "29 Nov",
-      "time": "2026-11-29T06:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-45d96d86d3",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 3",
-      "roundOrder": 8,
-      "a": "lp-natus-vincere",
-      "b": "lp-team-liquid",
-      "bo": 1,
-      "date": "29 Nov",
-      "time": "2026-11-29T07:10:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-6293f67e22",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 3",
-      "roundOrder": 8,
-      "a": "lp-the-mongolz",
-      "b": "lp-flyquest",
-      "bo": 1,
-      "date": "29 Nov",
-      "time": "2026-11-29T07:10:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-d8cde29205",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 3",
-      "roundOrder": 8,
-      "a": "lp-g2-esports",
-      "b": "lp-1w-team",
-      "bo": 3,
-      "date": "29 Nov",
-      "time": "2026-11-29T08:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-b557cdd4f7",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 3",
-      "roundOrder": 8,
-      "a": "lp-eternal-fire",
-      "b": "lp-lynn-vision-gaming",
-      "bo": 3,
-      "date": "29 Nov",
-      "time": "2026-11-29T08:20:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-e41d7c2e3c",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 3",
-      "roundOrder": 8,
-      "a": "lp-imperial-esports",
-      "b": "lp-parivision",
-      "bo": 3,
-      "date": "29 Nov",
-      "time": "2026-11-29T10:10:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-29058a8d20",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 3",
-      "roundOrder": 8,
-      "a": "lp-fut-esports",
-      "b": "lp-astralis",
-      "bo": 3,
-      "date": "29 Nov",
-      "time": "2026-11-29T10:20:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-1feacc97eb",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 4",
-      "roundOrder": 9,
-      "a": "lp-1w-team",
-      "b": "lp-nemiga-gaming",
-      "bo": 3,
-      "date": "30 Nov",
-      "time": "2026-11-30T06:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-9e143eb88c",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 4",
-      "roundOrder": 9,
-      "a": "lp-team-liquid",
-      "b": "lp-mibr",
-      "bo": 3,
-      "date": "30 Nov",
-      "time": "2026-11-30T06:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-d93cfb33c8",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 4",
-      "roundOrder": 9,
-      "a": "lp-flyquest",
-      "b": "lp-eternal-fire",
-      "bo": 3,
-      "date": "30 Nov",
-      "time": "2026-11-30T08:10:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-6d4a846c96",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 4",
-      "roundOrder": 9,
-      "a": "lp-astralis",
-      "b": "lp-the-mongolz",
-      "bo": 3,
-      "date": "30 Nov",
-      "time": "2026-11-30T09:10:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-eeb7034544",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 4",
-      "roundOrder": 9,
-      "a": "lp-100-thieves",
-      "b": "lp-parivision",
-      "bo": 3,
-      "date": "30 Nov",
-      "time": "2026-11-30T11:50:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-c39767d4e1",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 4",
-      "roundOrder": 9,
-      "a": "lp-ninjas-in-pyjamas",
-      "b": "lp-natus-vincere",
-      "bo": 3,
-      "date": "30 Nov",
-      "time": "2026-11-30T12:35:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-163c968e23",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 5",
-      "roundOrder": 10,
-      "a": "lp-nemiga-gaming",
-      "b": "lp-mibr",
-      "bo": 3,
-      "date": "1 Dec",
-      "time": "2026-12-01T06:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-f4a515e80f",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 5",
-      "roundOrder": 10,
-      "a": "lp-100-thieves",
-      "b": "lp-flyquest",
-      "bo": 3,
-      "date": "1 Dec",
-      "time": "2026-12-01T08:20:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-879b7ac427",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 2",
-      "stageOrder": 1,
-      "round": "Round 5",
-      "roundOrder": 10,
-      "a": "lp-the-mongolz",
-      "b": "lp-natus-vincere",
-      "bo": 3,
-      "date": "1 Dec",
-      "time": "2026-12-01T11:20:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 2"
-    },
-    {
-      "id": "lp-455574158e",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 1",
-      "roundOrder": 11,
-      "a": "lp-betboom-team",
-      "b": "lp-nemiga-gaming",
-      "bo": 3,
-      "date": "2 Dec",
-      "time": "2026-12-02T04:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-c96e45cf95",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 1",
-      "roundOrder": 11,
-      "a": "lp-team-falcons",
-      "b": "lp-100-thieves",
-      "bo": 3,
-      "date": "2 Dec",
-      "time": "2026-12-02T04:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-4d514146dc",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 1",
-      "roundOrder": 11,
-      "a": "lp-mouz",
-      "b": "lp-fut-esports",
-      "bo": 3,
-      "date": "2 Dec",
-      "time": "2026-12-02T07:15:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-689baf7a23",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 1",
-      "roundOrder": 11,
-      "a": "lp-team-spirit",
-      "b": "lp-astralis",
-      "bo": 3,
-      "date": "2 Dec",
-      "time": "2026-12-02T07:20:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-8b525d3674",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 1",
-      "roundOrder": 11,
-      "a": "lp-legacy",
-      "b": "lp-natus-vincere",
-      "bo": 3,
-      "date": "2 Dec",
-      "time": "2026-12-02T09:25:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-d4f51a6226",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 1",
-      "roundOrder": 11,
-      "a": "lp-team-vitality",
-      "b": "lp-g2-esports",
-      "bo": 3,
-      "date": "2 Dec",
-      "time": "2026-12-02T09:30:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-eebffd3421",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 1",
-      "roundOrder": 11,
-      "a": "lp-aurora-gaming",
-      "b": "lp-1w-team",
-      "bo": 3,
-      "date": "2 Dec",
-      "time": "2026-12-02T11:40:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-f74b339498",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 1",
-      "roundOrder": 11,
-      "a": "lp-furia",
-      "b": "lp-ninjas-in-pyjamas",
-      "bo": 3,
-      "date": "2 Dec",
-      "time": "2026-12-02T13:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-66c9431e86",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 2",
-      "roundOrder": 12,
-      "a": "lp-team-spirit",
-      "b": "lp-nemiga-gaming",
-      "bo": 3,
-      "date": "3 Dec",
-      "time": "2026-12-03T04:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-b37a570a9e",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 2",
-      "roundOrder": 12,
-      "a": "lp-mouz",
-      "b": "lp-100-thieves",
-      "bo": 3,
-      "date": "3 Dec",
-      "time": "2026-12-03T04:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-2d8244aaf7",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 2",
-      "roundOrder": 12,
-      "a": "lp-fut-esports",
-      "b": "lp-g2-esports",
-      "bo": 3,
-      "date": "3 Dec",
-      "time": "2026-12-03T06:30:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-dce3174a78",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 2",
-      "roundOrder": 12,
-      "a": "lp-betboom-team",
-      "b": "lp-legacy",
-      "bo": 3,
-      "date": "3 Dec",
-      "time": "2026-12-03T07:10:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-112a9500ad",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 2",
-      "roundOrder": 12,
-      "a": "lp-team-falcons",
-      "b": "lp-1w-team",
-      "bo": 3,
-      "date": "3 Dec",
-      "time": "2026-12-03T08:35:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-a60af1c7c5",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 2",
-      "roundOrder": 12,
-      "a": "lp-team-vitality",
-      "b": "lp-astralis",
-      "bo": 3,
-      "date": "3 Dec",
-      "time": "2026-12-03T10:45:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-49ce1439b3",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 2",
-      "roundOrder": 12,
-      "a": "lp-furia",
-      "b": "lp-natus-vincere",
-      "bo": 3,
-      "date": "3 Dec",
-      "time": "2026-12-03T11:25:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-12a9f4f551",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 2",
-      "roundOrder": 12,
-      "a": "lp-aurora-gaming",
-      "b": "lp-ninjas-in-pyjamas",
-      "bo": 3,
-      "date": "3 Dec",
-      "time": "2026-12-03T13:35:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-18c4e1eff3",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 3",
-      "roundOrder": 13,
-      "a": "lp-g2-esports",
-      "b": "lp-legacy",
-      "bo": 3,
-      "date": "4 Dec",
-      "time": "2026-12-04T04:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-a573b3f9bd",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 3",
-      "roundOrder": 13,
-      "a": "lp-mouz",
-      "b": "lp-nemiga-gaming",
-      "bo": 3,
-      "date": "4 Dec",
-      "time": "2026-12-04T04:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-a395d4262d",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 3",
-      "roundOrder": 13,
-      "a": "lp-natus-vincere",
-      "b": "lp-team-vitality",
-      "bo": 3,
-      "date": "4 Dec",
-      "time": "2026-12-04T06:30:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-8bfcc7a90c",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 3",
-      "roundOrder": 13,
-      "a": "lp-team-falcons",
-      "b": "lp-ninjas-in-pyjamas",
-      "bo": 3,
-      "date": "4 Dec",
-      "time": "2026-12-04T06:30:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-b87e8d6b01",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 3",
-      "roundOrder": 13,
-      "a": "lp-astralis",
-      "b": "lp-betboom-team",
-      "bo": 3,
-      "date": "4 Dec",
-      "time": "2026-12-04T10:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-606767a6a6",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 3",
-      "roundOrder": 13,
-      "a": "lp-fut-esports",
-      "b": "lp-team-spirit",
-      "bo": 3,
-      "date": "4 Dec",
-      "time": "2026-12-04T11:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-9fe58719e4",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 3",
-      "roundOrder": 13,
-      "a": "lp-aurora-gaming",
-      "b": "lp-100-thieves",
-      "bo": 3,
-      "date": "4 Dec",
-      "time": "2026-12-04T13:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-889d744788",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 3",
-      "roundOrder": 13,
-      "a": "lp-furia",
-      "b": "lp-1w-team",
-      "bo": 3,
-      "date": "4 Dec",
-      "time": "2026-12-04T14:20:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-67f76b2a91",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 4",
-      "roundOrder": 14,
-      "a": "lp-ninjas-in-pyjamas",
-      "b": "lp-team-vitality",
-      "bo": 3,
-      "date": "5 Dec",
-      "time": "2026-12-05T06:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-73b4349b64",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 4",
-      "roundOrder": 14,
-      "a": "lp-nemiga-gaming",
-      "b": "lp-legacy",
-      "bo": 3,
-      "date": "5 Dec",
-      "time": "2026-12-05T06:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-4dca4f7ab0",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 4",
-      "roundOrder": 14,
-      "a": "lp-1w-team",
-      "b": "lp-mouz",
-      "bo": 3,
-      "date": "5 Dec",
-      "time": "2026-12-05T08:30:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-aca4411c3a",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 4",
-      "roundOrder": 14,
-      "a": "lp-natus-vincere",
-      "b": "lp-betboom-team",
-      "bo": 3,
-      "date": "5 Dec",
-      "time": "2026-12-05T08:30:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-b6a10050d0",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 4",
-      "roundOrder": 14,
-      "a": "lp-g2-esports",
-      "b": "lp-team-spirit",
-      "bo": 3,
-      "date": "5 Dec",
-      "time": "2026-12-05T11:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
-      "id": "lp-17be4ee0be",
-      "tournamentId": "pgl-major-singapore-2026",
-      "tournament": "PGL Major Singapore 2026",
-      "stage": "Stage 3",
-      "stageOrder": 2,
-      "round": "Round 4",
-      "roundOrder": 14,
-      "a": "lp-aurora-gaming",
-      "b": "lp-team-falcons",
-      "bo": 3,
-      "date": "5 Dec",
-      "time": "2026-12-05T11:00:00.000Z",
-      "page": "PGL/2026/Singapore/Stage 3"
-    },
-    {
       "id": "lp-e017aaea27",
       "tournamentId": "pgl-masters-bucharest-2026",
       "tournament": "PGL Masters Bucharest 2026",
@@ -7321,6 +5881,1446 @@
       "bo": 5,
       "date": "23 Aug",
       "time": "2026-08-23T12:15:00.000Z"
+    },
+    {
+      "id": "lp-71005fa8b2",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 1",
+      "roundOrder": 1,
+      "a": "lp-heroic",
+      "b": "lp-imperial-esports",
+      "bo": 1,
+      "date": "24 Nov",
+      "time": "2026-11-24T04:05:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-5cd3e9cb08",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 1",
+      "roundOrder": 1,
+      "a": "lp-9z-team",
+      "b": "lp-lynn-vision-gaming",
+      "bo": 1,
+      "date": "24 Nov",
+      "time": "2026-11-24T04:05:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-a88a8cd426",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 1",
+      "roundOrder": 1,
+      "a": "lp-ninjas-in-pyjamas",
+      "b": "lp-m80",
+      "bo": 1,
+      "date": "24 Nov",
+      "time": "2026-11-24T05:05:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-e0e6dd857c",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 1",
+      "roundOrder": 1,
+      "a": "lp-100-thieves",
+      "b": "lp-chinggis-warriors",
+      "bo": 1,
+      "date": "24 Nov",
+      "time": "2026-11-24T05:25:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-23866a5cb2",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 1",
+      "roundOrder": 1,
+      "a": "lp-team-liquid",
+      "b": "lp-bc-game-esports",
+      "bo": 1,
+      "date": "24 Nov",
+      "time": "2026-11-24T06:10:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-dd5ab64f51",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 1",
+      "roundOrder": 1,
+      "a": "lp-parivision",
+      "b": "lp-dendele-cs",
+      "bo": 1,
+      "date": "24 Nov",
+      "time": "2026-11-24T06:25:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-cd03c8d221",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 1",
+      "roundOrder": 1,
+      "a": "lp-faze-clan",
+      "b": "lp-wildcard",
+      "bo": 1,
+      "date": "24 Nov",
+      "time": "2026-11-24T07:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-502bac73c2",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 1",
+      "roundOrder": 1,
+      "a": "lp-eternal-fire",
+      "b": "lp-flyquest",
+      "bo": 1,
+      "date": "24 Nov",
+      "time": "2026-11-24T07:20:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-1aec116ef4",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 2",
+      "roundOrder": 2,
+      "a": "lp-ninjas-in-pyjamas",
+      "b": "lp-lynn-vision-gaming",
+      "bo": 1,
+      "date": "24 Nov",
+      "time": "2026-11-24T08:45:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-718a28cf6a",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 2",
+      "roundOrder": 2,
+      "a": "lp-heroic",
+      "b": "lp-chinggis-warriors",
+      "bo": 1,
+      "date": "24 Nov",
+      "time": "2026-11-24T08:45:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-e63a86f0a3",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 2",
+      "roundOrder": 2,
+      "a": "lp-9z-team",
+      "b": "lp-m80",
+      "bo": 1,
+      "date": "24 Nov",
+      "time": "2026-11-24T09:40:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-de15a6cbf7",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 2",
+      "roundOrder": 2,
+      "a": "lp-100-thieves",
+      "b": "lp-imperial-esports",
+      "bo": 1,
+      "date": "24 Nov",
+      "time": "2026-11-24T09:50:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-a11ab059ef",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 2",
+      "roundOrder": 2,
+      "a": "lp-eternal-fire",
+      "b": "lp-dendele-cs",
+      "bo": 1,
+      "date": "24 Nov",
+      "time": "2026-11-24T10:45:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-bb0a49cf77",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 2",
+      "roundOrder": 2,
+      "a": "lp-parivision",
+      "b": "lp-flyquest",
+      "bo": 1,
+      "date": "24 Nov",
+      "time": "2026-11-24T11:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-9c78a9f201",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 2",
+      "roundOrder": 2,
+      "a": "lp-team-liquid",
+      "b": "lp-wildcard",
+      "bo": 1,
+      "date": "24 Nov",
+      "time": "2026-11-24T11:55:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-10cb7c47f3",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 2",
+      "roundOrder": 2,
+      "a": "lp-faze-clan",
+      "b": "lp-bc-game-esports",
+      "bo": 1,
+      "date": "24 Nov",
+      "time": "2026-11-24T12:10:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-8369e4c9f4",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 3",
+      "roundOrder": 3,
+      "a": "lp-heroic",
+      "b": "lp-m80",
+      "bo": 1,
+      "date": "25 Nov",
+      "time": "2026-11-25T06:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-201d0b6433",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 3",
+      "roundOrder": 3,
+      "a": "lp-eternal-fire",
+      "b": "lp-100-thieves",
+      "bo": 1,
+      "date": "25 Nov",
+      "time": "2026-11-25T06:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-47285582b4",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 3",
+      "roundOrder": 3,
+      "a": "lp-wildcard",
+      "b": "lp-lynn-vision-gaming",
+      "bo": 1,
+      "date": "25 Nov",
+      "time": "2026-11-25T07:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-96d590729f",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 3",
+      "roundOrder": 3,
+      "a": "lp-parivision",
+      "b": "lp-faze-clan",
+      "bo": 1,
+      "date": "25 Nov",
+      "time": "2026-11-25T07:10:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-a5deeabb2b",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 3",
+      "roundOrder": 3,
+      "a": "lp-9z-team",
+      "b": "lp-dendele-cs",
+      "bo": 3,
+      "date": "25 Nov",
+      "time": "2026-11-25T08:05:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-1e4599c601",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 3",
+      "roundOrder": 3,
+      "a": "lp-imperial-esports",
+      "b": "lp-flyquest",
+      "bo": 3,
+      "date": "25 Nov",
+      "time": "2026-11-25T08:30:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-e443be6136",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 3",
+      "roundOrder": 3,
+      "a": "lp-bc-game-esports",
+      "b": "lp-chinggis-warriors",
+      "bo": 3,
+      "date": "25 Nov",
+      "time": "2026-11-25T10:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-f73955c266",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 3",
+      "roundOrder": 3,
+      "a": "lp-ninjas-in-pyjamas",
+      "b": "lp-team-liquid",
+      "bo": 3,
+      "date": "25 Nov",
+      "time": "2026-11-25T11:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-632d346518",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 4",
+      "roundOrder": 4,
+      "a": "lp-m80",
+      "b": "lp-eternal-fire",
+      "bo": 3,
+      "date": "26 Nov",
+      "time": "2026-11-26T06:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-1f671014ef",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 4",
+      "roundOrder": 4,
+      "a": "lp-heroic",
+      "b": "lp-faze-clan",
+      "bo": 3,
+      "date": "26 Nov",
+      "time": "2026-11-26T06:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-87acf02c50",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 4",
+      "roundOrder": 4,
+      "a": "lp-lynn-vision-gaming",
+      "b": "lp-parivision",
+      "bo": 3,
+      "date": "26 Nov",
+      "time": "2026-11-26T08:50:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-1251cbe41f",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 4",
+      "roundOrder": 4,
+      "a": "lp-100-thieves",
+      "b": "lp-9z-team",
+      "bo": 3,
+      "date": "26 Nov",
+      "time": "2026-11-26T09:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-0de58ae701",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 4",
+      "roundOrder": 4,
+      "a": "lp-imperial-esports",
+      "b": "lp-team-liquid",
+      "bo": 3,
+      "date": "26 Nov",
+      "time": "2026-11-26T11:20:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-dfae821e10",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 4",
+      "roundOrder": 4,
+      "a": "lp-wildcard",
+      "b": "lp-chinggis-warriors",
+      "bo": 3,
+      "date": "26 Nov",
+      "time": "2026-11-26T12:05:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-debf80dd13",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 5",
+      "roundOrder": 5,
+      "a": "lp-lynn-vision-gaming",
+      "b": "lp-heroic",
+      "bo": 3,
+      "date": "27 Nov",
+      "time": "2026-11-27T06:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-4f370eaff7",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 5",
+      "roundOrder": 5,
+      "a": "lp-imperial-esports",
+      "b": "lp-wildcard",
+      "bo": 3,
+      "date": "27 Nov",
+      "time": "2026-11-27T08:30:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-2b4a6a25ad",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 1",
+      "stageOrder": 0,
+      "round": "Round 5",
+      "roundOrder": 5,
+      "a": "lp-m80",
+      "b": "lp-100-thieves",
+      "bo": 3,
+      "date": "27 Nov",
+      "time": "2026-11-27T12:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 1"
+    },
+    {
+      "id": "lp-3e371f41f9",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 1",
+      "roundOrder": 6,
+      "a": "lp-fut-esports",
+      "b": "lp-flyquest",
+      "bo": 1,
+      "date": "28 Nov",
+      "time": "2026-11-28T04:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-f7eea586a0",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 1",
+      "roundOrder": 6,
+      "a": "lp-the-mongolz",
+      "b": "lp-lynn-vision-gaming",
+      "bo": 1,
+      "date": "28 Nov",
+      "time": "2026-11-28T04:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-2b73ba1d97",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 1",
+      "roundOrder": 6,
+      "a": "lp-nemiga-gaming",
+      "b": "lp-ninjas-in-pyjamas",
+      "bo": 1,
+      "date": "28 Nov",
+      "time": "2026-11-28T05:10:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-dafcf97254",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 1",
+      "roundOrder": 6,
+      "a": "lp-astralis",
+      "b": "lp-imperial-esports",
+      "bo": 1,
+      "date": "28 Nov",
+      "time": "2026-11-28T05:10:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-cb15acfc49",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 1",
+      "roundOrder": 6,
+      "a": "lp-g2-esports",
+      "b": "lp-team-liquid",
+      "bo": 1,
+      "date": "28 Nov",
+      "time": "2026-11-28T06:15:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-56211ed4bc",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 1",
+      "roundOrder": 6,
+      "a": "lp-1w-team",
+      "b": "lp-eternal-fire",
+      "bo": 1,
+      "date": "28 Nov",
+      "time": "2026-11-28T06:15:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-c2b7a83e91",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 1",
+      "roundOrder": 6,
+      "a": "lp-natus-vincere",
+      "b": "lp-parivision",
+      "bo": 1,
+      "date": "28 Nov",
+      "time": "2026-11-28T07:20:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-10c6ca58ed",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 1",
+      "roundOrder": 6,
+      "a": "lp-mibr",
+      "b": "lp-100-thieves",
+      "bo": 1,
+      "date": "28 Nov",
+      "time": "2026-11-28T07:25:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-513e81e7c2",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 2",
+      "roundOrder": 7,
+      "a": "lp-g2-esports",
+      "b": "lp-ninjas-in-pyjamas",
+      "bo": 1,
+      "date": "28 Nov",
+      "time": "2026-11-28T09:25:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-ea622d9b0d",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 2",
+      "roundOrder": 7,
+      "a": "lp-nemiga-gaming",
+      "b": "lp-lynn-vision-gaming",
+      "bo": 1,
+      "date": "28 Nov",
+      "time": "2026-11-28T09:25:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-06f84b8f61",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 2",
+      "roundOrder": 7,
+      "a": "lp-team-liquid",
+      "b": "lp-eternal-fire",
+      "bo": 1,
+      "date": "28 Nov",
+      "time": "2026-11-28T10:15:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-3a1073716b",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 2",
+      "roundOrder": 7,
+      "a": "lp-1w-team",
+      "b": "lp-the-mongolz",
+      "bo": 1,
+      "date": "28 Nov",
+      "time": "2026-11-28T10:30:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-2e6e58c1de",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 2",
+      "roundOrder": 7,
+      "a": "lp-fut-esports",
+      "b": "lp-100-thieves",
+      "bo": 1,
+      "date": "28 Nov",
+      "time": "2026-11-28T11:40:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-f6931bd9b1",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 2",
+      "roundOrder": 7,
+      "a": "lp-mibr",
+      "b": "lp-imperial-esports",
+      "bo": 1,
+      "date": "28 Nov",
+      "time": "2026-11-28T12:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-5462f287df",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 2",
+      "roundOrder": 7,
+      "a": "lp-natus-vincere",
+      "b": "lp-astralis",
+      "bo": 1,
+      "date": "28 Nov",
+      "time": "2026-11-28T12:45:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-d410d20459",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 2",
+      "roundOrder": 7,
+      "a": "lp-flyquest",
+      "b": "lp-parivision",
+      "bo": 1,
+      "date": "28 Nov",
+      "time": "2026-11-28T13:30:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-41c8cd0fa1",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 3",
+      "roundOrder": 8,
+      "a": "lp-ninjas-in-pyjamas",
+      "b": "lp-mibr",
+      "bo": 1,
+      "date": "29 Nov",
+      "time": "2026-11-29T06:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-fd23c9d7b5",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 3",
+      "roundOrder": 8,
+      "a": "lp-100-thieves",
+      "b": "lp-nemiga-gaming",
+      "bo": 1,
+      "date": "29 Nov",
+      "time": "2026-11-29T06:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-45d96d86d3",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 3",
+      "roundOrder": 8,
+      "a": "lp-natus-vincere",
+      "b": "lp-team-liquid",
+      "bo": 1,
+      "date": "29 Nov",
+      "time": "2026-11-29T07:10:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-6293f67e22",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 3",
+      "roundOrder": 8,
+      "a": "lp-the-mongolz",
+      "b": "lp-flyquest",
+      "bo": 1,
+      "date": "29 Nov",
+      "time": "2026-11-29T07:10:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-d8cde29205",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 3",
+      "roundOrder": 8,
+      "a": "lp-g2-esports",
+      "b": "lp-1w-team",
+      "bo": 3,
+      "date": "29 Nov",
+      "time": "2026-11-29T08:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-b557cdd4f7",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 3",
+      "roundOrder": 8,
+      "a": "lp-eternal-fire",
+      "b": "lp-lynn-vision-gaming",
+      "bo": 3,
+      "date": "29 Nov",
+      "time": "2026-11-29T08:20:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-e41d7c2e3c",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 3",
+      "roundOrder": 8,
+      "a": "lp-imperial-esports",
+      "b": "lp-parivision",
+      "bo": 3,
+      "date": "29 Nov",
+      "time": "2026-11-29T10:10:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-29058a8d20",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 3",
+      "roundOrder": 8,
+      "a": "lp-fut-esports",
+      "b": "lp-astralis",
+      "bo": 3,
+      "date": "29 Nov",
+      "time": "2026-11-29T10:20:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-1feacc97eb",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 4",
+      "roundOrder": 9,
+      "a": "lp-1w-team",
+      "b": "lp-nemiga-gaming",
+      "bo": 3,
+      "date": "30 Nov",
+      "time": "2026-11-30T06:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-9e143eb88c",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 4",
+      "roundOrder": 9,
+      "a": "lp-team-liquid",
+      "b": "lp-mibr",
+      "bo": 3,
+      "date": "30 Nov",
+      "time": "2026-11-30T06:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-d93cfb33c8",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 4",
+      "roundOrder": 9,
+      "a": "lp-flyquest",
+      "b": "lp-eternal-fire",
+      "bo": 3,
+      "date": "30 Nov",
+      "time": "2026-11-30T08:10:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-6d4a846c96",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 4",
+      "roundOrder": 9,
+      "a": "lp-astralis",
+      "b": "lp-the-mongolz",
+      "bo": 3,
+      "date": "30 Nov",
+      "time": "2026-11-30T09:10:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-eeb7034544",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 4",
+      "roundOrder": 9,
+      "a": "lp-100-thieves",
+      "b": "lp-parivision",
+      "bo": 3,
+      "date": "30 Nov",
+      "time": "2026-11-30T11:50:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-c39767d4e1",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 4",
+      "roundOrder": 9,
+      "a": "lp-ninjas-in-pyjamas",
+      "b": "lp-natus-vincere",
+      "bo": 3,
+      "date": "30 Nov",
+      "time": "2026-11-30T12:35:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-163c968e23",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 5",
+      "roundOrder": 10,
+      "a": "lp-nemiga-gaming",
+      "b": "lp-mibr",
+      "bo": 3,
+      "date": "1 Dec",
+      "time": "2026-12-01T06:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-f4a515e80f",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 5",
+      "roundOrder": 10,
+      "a": "lp-100-thieves",
+      "b": "lp-flyquest",
+      "bo": 3,
+      "date": "1 Dec",
+      "time": "2026-12-01T08:20:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-879b7ac427",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 2",
+      "stageOrder": 1,
+      "round": "Round 5",
+      "roundOrder": 10,
+      "a": "lp-the-mongolz",
+      "b": "lp-natus-vincere",
+      "bo": 3,
+      "date": "1 Dec",
+      "time": "2026-12-01T11:20:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 2"
+    },
+    {
+      "id": "lp-455574158e",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 1",
+      "roundOrder": 11,
+      "a": "lp-betboom-team",
+      "b": "lp-nemiga-gaming",
+      "bo": 3,
+      "date": "2 Dec",
+      "time": "2026-12-02T04:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-c96e45cf95",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 1",
+      "roundOrder": 11,
+      "a": "lp-team-falcons",
+      "b": "lp-100-thieves",
+      "bo": 3,
+      "date": "2 Dec",
+      "time": "2026-12-02T04:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-4d514146dc",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 1",
+      "roundOrder": 11,
+      "a": "lp-mouz",
+      "b": "lp-fut-esports",
+      "bo": 3,
+      "date": "2 Dec",
+      "time": "2026-12-02T07:15:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-689baf7a23",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 1",
+      "roundOrder": 11,
+      "a": "lp-team-spirit",
+      "b": "lp-astralis",
+      "bo": 3,
+      "date": "2 Dec",
+      "time": "2026-12-02T07:20:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-8b525d3674",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 1",
+      "roundOrder": 11,
+      "a": "lp-legacy",
+      "b": "lp-natus-vincere",
+      "bo": 3,
+      "date": "2 Dec",
+      "time": "2026-12-02T09:25:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-d4f51a6226",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 1",
+      "roundOrder": 11,
+      "a": "lp-team-vitality",
+      "b": "lp-g2-esports",
+      "bo": 3,
+      "date": "2 Dec",
+      "time": "2026-12-02T09:30:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-eebffd3421",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 1",
+      "roundOrder": 11,
+      "a": "lp-aurora-gaming",
+      "b": "lp-1w-team",
+      "bo": 3,
+      "date": "2 Dec",
+      "time": "2026-12-02T11:40:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-f74b339498",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 1",
+      "roundOrder": 11,
+      "a": "lp-furia",
+      "b": "lp-ninjas-in-pyjamas",
+      "bo": 3,
+      "date": "2 Dec",
+      "time": "2026-12-02T13:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-66c9431e86",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 2",
+      "roundOrder": 12,
+      "a": "lp-team-spirit",
+      "b": "lp-nemiga-gaming",
+      "bo": 3,
+      "date": "3 Dec",
+      "time": "2026-12-03T04:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-b37a570a9e",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 2",
+      "roundOrder": 12,
+      "a": "lp-mouz",
+      "b": "lp-100-thieves",
+      "bo": 3,
+      "date": "3 Dec",
+      "time": "2026-12-03T04:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-2d8244aaf7",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 2",
+      "roundOrder": 12,
+      "a": "lp-fut-esports",
+      "b": "lp-g2-esports",
+      "bo": 3,
+      "date": "3 Dec",
+      "time": "2026-12-03T06:30:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-dce3174a78",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 2",
+      "roundOrder": 12,
+      "a": "lp-betboom-team",
+      "b": "lp-legacy",
+      "bo": 3,
+      "date": "3 Dec",
+      "time": "2026-12-03T07:10:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-112a9500ad",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 2",
+      "roundOrder": 12,
+      "a": "lp-team-falcons",
+      "b": "lp-1w-team",
+      "bo": 3,
+      "date": "3 Dec",
+      "time": "2026-12-03T08:35:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-a60af1c7c5",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 2",
+      "roundOrder": 12,
+      "a": "lp-team-vitality",
+      "b": "lp-astralis",
+      "bo": 3,
+      "date": "3 Dec",
+      "time": "2026-12-03T10:45:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-49ce1439b3",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 2",
+      "roundOrder": 12,
+      "a": "lp-furia",
+      "b": "lp-natus-vincere",
+      "bo": 3,
+      "date": "3 Dec",
+      "time": "2026-12-03T11:25:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-12a9f4f551",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 2",
+      "roundOrder": 12,
+      "a": "lp-aurora-gaming",
+      "b": "lp-ninjas-in-pyjamas",
+      "bo": 3,
+      "date": "3 Dec",
+      "time": "2026-12-03T13:35:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-18c4e1eff3",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 3",
+      "roundOrder": 13,
+      "a": "lp-g2-esports",
+      "b": "lp-legacy",
+      "bo": 3,
+      "date": "4 Dec",
+      "time": "2026-12-04T04:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-a573b3f9bd",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 3",
+      "roundOrder": 13,
+      "a": "lp-mouz",
+      "b": "lp-nemiga-gaming",
+      "bo": 3,
+      "date": "4 Dec",
+      "time": "2026-12-04T04:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-a395d4262d",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 3",
+      "roundOrder": 13,
+      "a": "lp-natus-vincere",
+      "b": "lp-team-vitality",
+      "bo": 3,
+      "date": "4 Dec",
+      "time": "2026-12-04T06:30:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-8bfcc7a90c",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 3",
+      "roundOrder": 13,
+      "a": "lp-team-falcons",
+      "b": "lp-ninjas-in-pyjamas",
+      "bo": 3,
+      "date": "4 Dec",
+      "time": "2026-12-04T06:30:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-b87e8d6b01",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 3",
+      "roundOrder": 13,
+      "a": "lp-astralis",
+      "b": "lp-betboom-team",
+      "bo": 3,
+      "date": "4 Dec",
+      "time": "2026-12-04T10:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-606767a6a6",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 3",
+      "roundOrder": 13,
+      "a": "lp-fut-esports",
+      "b": "lp-team-spirit",
+      "bo": 3,
+      "date": "4 Dec",
+      "time": "2026-12-04T11:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-9fe58719e4",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 3",
+      "roundOrder": 13,
+      "a": "lp-aurora-gaming",
+      "b": "lp-100-thieves",
+      "bo": 3,
+      "date": "4 Dec",
+      "time": "2026-12-04T13:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-889d744788",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 3",
+      "roundOrder": 13,
+      "a": "lp-furia",
+      "b": "lp-1w-team",
+      "bo": 3,
+      "date": "4 Dec",
+      "time": "2026-12-04T14:20:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-67f76b2a91",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 4",
+      "roundOrder": 14,
+      "a": "lp-ninjas-in-pyjamas",
+      "b": "lp-team-vitality",
+      "bo": 3,
+      "date": "5 Dec",
+      "time": "2026-12-05T06:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-73b4349b64",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 4",
+      "roundOrder": 14,
+      "a": "lp-nemiga-gaming",
+      "b": "lp-legacy",
+      "bo": 3,
+      "date": "5 Dec",
+      "time": "2026-12-05T06:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-4dca4f7ab0",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 4",
+      "roundOrder": 14,
+      "a": "lp-1w-team",
+      "b": "lp-mouz",
+      "bo": 3,
+      "date": "5 Dec",
+      "time": "2026-12-05T08:00:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-aca4411c3a",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 4",
+      "roundOrder": 14,
+      "a": "lp-natus-vincere",
+      "b": "lp-betboom-team",
+      "bo": 3,
+      "date": "5 Dec",
+      "time": "2026-12-05T08:25:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-17be4ee0be",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 4",
+      "roundOrder": 14,
+      "a": "lp-aurora-gaming",
+      "b": "lp-team-falcons",
+      "bo": 3,
+      "date": "5 Dec",
+      "time": "2026-12-05T10:50:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
+    },
+    {
+      "id": "lp-b6a10050d0",
+      "tournamentId": "pgl-major-singapore-2026",
+      "tournament": "PGL Major Singapore 2026",
+      "stage": "Stage 3",
+      "stageOrder": 2,
+      "round": "Round 4",
+      "roundOrder": 14,
+      "a": "lp-g2-esports",
+      "b": "lp-team-spirit",
+      "bo": 3,
+      "date": "5 Dec",
+      "time": "2026-12-05T11:25:00.000Z",
+      "page": "PGL/2026/Singapore/Stage 3"
     }
   ],
   "videos": {
@@ -11830,1905 +11830,6 @@
         }
       ]
     },
-    "lp-71005fa8b2": {
-      "maps": [
-        {
-          "video": "https://youtu.be/RDZVqR1EmT4",
-          "start": "13",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/pmLz6nuhEtY"
-    },
-    "lp-5cd3e9cb08": {
-      "maps": [
-        {
-          "video": "https://youtu.be/UZFr8PSMvjk",
-          "start": "37",
-          "end": "",
-          "name": "Inferno",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/xVuqtSNyV-M"
-    },
-    "lp-a88a8cd426": {
-      "maps": [
-        {
-          "video": "https://youtu.be/_goOJ02CAuM",
-          "start": "32",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-e0e6dd857c": {
-      "maps": [
-        {
-          "video": "https://youtu.be/PsrUzYqzcVk",
-          "start": "39",
-          "end": "",
-          "name": "Dust II",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/adebboUAJBg"
-    },
-    "lp-23866a5cb2": {
-      "maps": [
-        {
-          "video": "https://youtu.be/1M0N_FZk1zo",
-          "start": "43",
-          "end": "",
-          "name": "Nuke",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-dd5ab64f51": {
-      "maps": [
-        {
-          "video": "https://youtu.be/KJjF9OdrUHg",
-          "start": "44",
-          "end": "",
-          "name": "Ancient",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-cd03c8d221": {
-      "maps": [
-        {
-          "video": "https://youtu.be/5g-cMIdKdOM",
-          "start": "44",
-          "end": "",
-          "name": "Nuke",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/STJeNyRTA3g"
-    },
-    "lp-502bac73c2": {
-      "maps": [
-        {
-          "video": "https://youtu.be/RduM9Yjydlg",
-          "start": "44",
-          "end": "",
-          "name": "Dust II",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/jLdoFOnRWAY"
-    },
-    "lp-1aec116ef4": {
-      "maps": [
-        {
-          "video": "https://youtu.be/wNIDbCmvoNI",
-          "start": "8",
-          "end": "",
-          "name": "Ancient",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-718a28cf6a": {
-      "maps": [
-        {
-          "video": "https://youtu.be/eF8yk3TiwBo",
-          "start": "41",
-          "end": "",
-          "name": "Nuke",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/Jl_tqiyj9zg"
-    },
-    "lp-e63a86f0a3": {
-      "maps": [
-        {
-          "video": "https://youtu.be/XQuLTW9aBeM",
-          "start": "123",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/DT1V-u-o1w8"
-    },
-    "lp-de15a6cbf7": {
-      "maps": [
-        {
-          "video": "https://youtu.be/0exAGjTwl3I",
-          "start": "41",
-          "end": "",
-          "name": "Nuke",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/KvhK2afRkkw"
-    },
-    "lp-a11ab059ef": {
-      "maps": [
-        {
-          "video": "https://youtu.be/7DtJSohMhXU",
-          "start": "31",
-          "end": "",
-          "name": "Anubis",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/FXLQkf4AlSY"
-    },
-    "lp-bb0a49cf77": {
-      "maps": [
-        {
-          "video": "https://youtu.be/ivYA0jhe36g",
-          "start": "27",
-          "end": "",
-          "name": "Dust II",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-9c78a9f201": {
-      "maps": [
-        {
-          "video": "https://youtu.be/aTrHsuiK_B4",
-          "start": "42",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/6gn8_j5F93A"
-    },
-    "lp-10cb7c47f3": {
-      "maps": [
-        {
-          "video": "https://youtu.be/sRwExqSXBUs",
-          "start": "95",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-8369e4c9f4": {
-      "maps": [
-        {
-          "video": "https://youtu.be/XWC3l6l1Agk",
-          "start": "21",
-          "end": "",
-          "name": "Inferno",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/fOpCo7DG0EI"
-    },
-    "lp-201d0b6433": {
-      "maps": [
-        {
-          "video": "https://youtu.be/Xw2AJ3mU2Q8",
-          "start": "46",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/fWbAN1f_ljM"
-    },
-    "lp-47285582b4": {
-      "maps": [
-        {
-          "video": "https://youtu.be/0-aHOjCVKc8",
-          "start": "49",
-          "end": "",
-          "name": "Dust II",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/5PpMrPbLKMw"
-    },
-    "lp-96d590729f": {
-      "maps": [
-        {
-          "video": "https://youtu.be/zz_1DdYXoL0",
-          "start": "31",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-a5deeabb2b": {
-      "maps": [
-        {
-          "video": "https://youtu.be/MhUMnhXn55Q",
-          "start": "44",
-          "end": "2016",
-          "name": "Mirage",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/MhUMnhXn55Q",
-          "start": "2016",
-          "end": "",
-          "name": "Cache",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Nuke",
-          "notPlayed": true
-        }
-      ],
-      "highlight": "https://youtu.be/Vj00mEpXW1s"
-    },
-    "lp-1e4599c601": {
-      "maps": [
-        {
-          "video": "https://youtu.be/yLF2UqLeMGI",
-          "start": "38",
-          "end": "3372",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/yLF2UqLeMGI",
-          "start": "3372",
-          "end": "",
-          "name": "Cache",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Inferno",
-          "notPlayed": true
-        }
-      ],
-      "highlight": "https://youtu.be/1vhW3Q_MltE"
-    },
-    "lp-e443be6136": {
-      "maps": [
-        {
-          "video": "https://youtu.be/YpmvYFZnuGI",
-          "start": "48",
-          "end": "2923",
-          "name": "Ancient",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/YpmvYFZnuGI",
-          "start": "2923",
-          "end": "5323",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/YpmvYFZnuGI",
-          "start": "5323",
-          "end": "",
-          "name": "Nuke",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-f73955c266": {
-      "maps": [
-        {
-          "video": "https://youtu.be/xXE-22NJDyQ",
-          "start": "14",
-          "end": "1905",
-          "name": "Inferno",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/xXE-22NJDyQ",
-          "start": "1905",
-          "end": "",
-          "name": "Ancient",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Nuke",
-          "notPlayed": true
-        }
-      ]
-    },
-    "lp-632d346518": {
-      "maps": [
-        {
-          "video": "https://youtu.be/8vfVDQjOWbs",
-          "start": "33",
-          "end": "2784",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/8vfVDQjOWbs",
-          "start": "2784",
-          "end": "4673",
-          "name": "Anubis",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/8vfVDQjOWbs",
-          "start": "4673",
-          "end": "",
-          "name": "Cache",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/MfXyPAtGU5Q"
-    },
-    "lp-1f671014ef": {
-      "maps": [
-        {
-          "video": "https://youtu.be/0C-EFwM7YEs",
-          "start": "47",
-          "end": "2232",
-          "name": "Mirage",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/0C-EFwM7YEs",
-          "start": "2232",
-          "end": "5244",
-          "name": "Ancient",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/0C-EFwM7YEs",
-          "start": "5244",
-          "end": "",
-          "name": "Nuke",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/qegpJpeSztw"
-    },
-    "lp-87acf02c50": {
-      "maps": [
-        {
-          "video": "https://youtu.be/M5-PVludFUw",
-          "start": "30",
-          "end": "2816",
-          "name": "Ancient",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/M5-PVludFUw",
-          "start": "2816",
-          "end": "",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Inferno",
-          "notPlayed": true
-        }
-      ]
-    },
-    "lp-1251cbe41f": {
-      "maps": [
-        {
-          "video": "https://youtu.be/FDDDQRmIauw",
-          "start": "24",
-          "end": "2404",
-          "name": "Nuke",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/FDDDQRmIauw",
-          "start": "2404",
-          "end": "4817",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/FDDDQRmIauw",
-          "start": "4817",
-          "end": "",
-          "name": "Ancient",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/4qH9DXl4aP0"
-    },
-    "lp-0de58ae701": {
-      "maps": [
-        {
-          "video": "https://youtu.be/DdBe6iciD1g",
-          "start": "34",
-          "end": "2691",
-          "name": "Anubis",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/DdBe6iciD1g",
-          "start": "2691",
-          "end": "",
-          "name": "Cache",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": true
-        }
-      ],
-      "highlight": "https://youtu.be/JLbZOWHX5wU"
-    },
-    "lp-dfae821e10": {
-      "maps": [
-        {
-          "video": "https://youtu.be/BdqsHOUy_fo",
-          "start": "46",
-          "end": "2656",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/BdqsHOUy_fo",
-          "start": "2656",
-          "end": "5628",
-          "name": "Cache",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/BdqsHOUy_fo",
-          "start": "5628",
-          "end": "",
-          "name": "Nuke",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/tggZpDk-lfg"
-    },
-    "lp-debf80dd13": {
-      "maps": [
-        {
-          "video": "https://youtu.be/X1aL1O4i1kA",
-          "start": "32",
-          "end": "2955",
-          "name": "Nuke",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/X1aL1O4i1kA",
-          "start": "2955",
-          "end": "",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Ancient",
-          "notPlayed": true
-        }
-      ],
-      "highlight": "https://youtu.be/De70DnsAVpg"
-    },
-    "lp-4f370eaff7": {
-      "maps": [
-        {
-          "video": "https://youtu.be/1NrYLuoQ5Rc",
-          "start": "41",
-          "end": "3523",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/1NrYLuoQ5Rc",
-          "start": "3523",
-          "end": "6465",
-          "name": "Mirage",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/1NrYLuoQ5Rc",
-          "start": "6465",
-          "end": "",
-          "name": "Cache",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/_0KoKXZe4Q0"
-    },
-    "lp-2b4a6a25ad": {
-      "maps": [
-        {
-          "video": "https://youtu.be/EtYz0yez64c",
-          "start": "7",
-          "end": "2450",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/EtYz0yez64c",
-          "start": "2450",
-          "end": "5592",
-          "name": "Inferno",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/EtYz0yez64c",
-          "start": "5592",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/IV96vv75bzw"
-    },
-    "lp-3e371f41f9": {
-      "maps": [
-        {
-          "video": "https://youtu.be/H6Hjs2MdwjM",
-          "start": "123",
-          "end": "",
-          "name": "Cache",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/x7DbogQS--o"
-    },
-    "lp-f7eea586a0": {
-      "maps": [
-        {
-          "video": "https://youtu.be/jpYIEwz3SGs",
-          "start": "34",
-          "end": "",
-          "name": "Inferno",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/AbL4YnnnMPw"
-    },
-    "lp-2b73ba1d97": {
-      "maps": [
-        {
-          "video": "https://youtu.be/8mvX-sQ3xnk",
-          "start": "42",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-dafcf97254": {
-      "maps": [
-        {
-          "video": "https://youtu.be/c78Mdl56xMY",
-          "start": "16",
-          "end": "",
-          "name": "Inferno",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/R4jvc7urqNE"
-    },
-    "lp-cb15acfc49": {
-      "maps": [
-        {
-          "video": "https://youtu.be/oBgYeVetIcU",
-          "start": "39",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/mysZsQuRJkk"
-    },
-    "lp-56211ed4bc": {
-      "maps": [
-        {
-          "video": "https://youtu.be/u2Vq_OL5YnY",
-          "start": "49",
-          "end": "",
-          "name": "Cache",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-c2b7a83e91": {
-      "maps": [
-        {
-          "video": "https://youtu.be/XFok7ZNv_7c",
-          "start": "18",
-          "end": "",
-          "name": "Ancient",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-10c6ca58ed": {
-      "maps": [
-        {
-          "video": "https://youtu.be/l0iElcaLMOI",
-          "start": "53",
-          "end": "",
-          "name": "Cache",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/gu9Wy2opyT4"
-    },
-    "lp-513e81e7c2": {
-      "maps": [
-        {
-          "video": "https://youtu.be/bl8XGDYQITc",
-          "start": "30",
-          "end": "",
-          "name": "Ancient",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-ea622d9b0d": {
-      "maps": [
-        {
-          "video": "https://youtu.be/pXOxEWc2__I",
-          "start": "44",
-          "end": "",
-          "name": "Ancient",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/8N_M58d1jMY"
-    },
-    "lp-06f84b8f61": {
-      "maps": [
-        {
-          "video": "https://youtu.be/Y7bfhaRmmlU",
-          "start": "45",
-          "end": "",
-          "name": "Anubis",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/q-uTnlfa-Ls"
-    },
-    "lp-3a1073716b": {
-      "maps": [
-        {
-          "video": "https://youtu.be/XgdsUyM5L84",
-          "start": "7",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-2e6e58c1de": {
-      "maps": [
-        {
-          "video": "https://youtu.be/RSx4c69yJNI",
-          "start": "36",
-          "end": "",
-          "name": "Cache",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/FLoAFr4r8qk"
-    },
-    "lp-f6931bd9b1": {
-      "maps": [
-        {
-          "video": "https://youtu.be/u_zZWV4ekqE",
-          "start": "40",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/mDet2JsuELo"
-    },
-    "lp-5462f287df": {
-      "maps": [
-        {
-          "video": "https://youtu.be/ov4x3HW80S4",
-          "start": "37",
-          "end": "",
-          "name": "Ancient",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/_DKXMJcGl0Q"
-    },
-    "lp-d410d20459": {
-      "maps": [
-        {
-          "video": "https://youtu.be/_dMrxZUwX5s",
-          "start": "46",
-          "end": "",
-          "name": "Inferno",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-41c8cd0fa1": {
-      "maps": [
-        {
-          "video": "https://youtu.be/7uWzgF6oQTQ",
-          "start": "22",
-          "end": "",
-          "name": "Nuke",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-fd23c9d7b5": {
-      "maps": [
-        {
-          "video": "https://youtu.be/REvABUlDh_Y",
-          "start": "42",
-          "end": "",
-          "name": "Nuke",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/aRcCue_PiFo"
-    },
-    "lp-45d96d86d3": {
-      "maps": [
-        {
-          "video": "https://youtu.be/rIaD4A3jl4g",
-          "start": "22",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/4G0LsWFUYz0"
-    },
-    "lp-6293f67e22": {
-      "maps": [
-        {
-          "video": "https://youtu.be/t3J17t7Mnbc",
-          "start": "48",
-          "end": "",
-          "name": "Inferno",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/H-NRT_Ths0c"
-    },
-    "lp-d8cde29205": {
-      "maps": [
-        {
-          "video": "https://youtu.be/yr-HVK0JJ1I",
-          "start": "34",
-          "end": "2605",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/yr-HVK0JJ1I",
-          "start": "2605",
-          "end": "",
-          "name": "Inferno",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": true
-        }
-      ]
-    },
-    "lp-b557cdd4f7": {
-      "maps": [
-        {
-          "video": "https://youtu.be/2D-A4vwhSzU",
-          "start": "38",
-          "end": "2025",
-          "name": "Ancient",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/2D-A4vwhSzU",
-          "start": "2025",
-          "end": "",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Cache",
-          "notPlayed": true
-        }
-      ],
-      "highlight": "https://youtu.be/jMAPz-ZUSqw"
-    },
-    "lp-e41d7c2e3c": {
-      "maps": [
-        {
-          "video": "https://youtu.be/OfDHJbUJMko",
-          "start": "42",
-          "end": "3027",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/OfDHJbUJMko",
-          "start": "3027",
-          "end": "5906",
-          "name": "Cache",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/OfDHJbUJMko",
-          "start": "5906",
-          "end": "",
-          "name": "Inferno",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-29058a8d20": {
-      "maps": [
-        {
-          "video": "https://youtu.be/k9-p7uC0iPk",
-          "start": "43",
-          "end": "3093",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/k9-p7uC0iPk",
-          "start": "3093",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Ancient",
-          "notPlayed": true
-        }
-      ],
-      "highlight": "https://youtu.be/7ej4Wq3DyjQ"
-    },
-    "lp-1feacc97eb": {
-      "maps": [
-        {
-          "video": "https://youtu.be/KSeutqlUcBg",
-          "start": "32",
-          "end": "2677",
-          "name": "Ancient",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/KSeutqlUcBg",
-          "start": "2677",
-          "end": "5142",
-          "name": "Cache",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/KSeutqlUcBg",
-          "start": "5142",
-          "end": "",
-          "name": "Dust II",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-9e143eb88c": {
-      "maps": [
-        {
-          "video": "https://youtu.be/q5WtBsroqNM",
-          "start": "46",
-          "end": "2556",
-          "name": "Cache",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/q5WtBsroqNM",
-          "start": "2556",
-          "end": "",
-          "name": "Anubis",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": true
-        }
-      ],
-      "highlight": "https://youtu.be/icoh4bh1jzo"
-    },
-    "lp-d93cfb33c8": {
-      "maps": [
-        {
-          "video": "https://youtu.be/qYvea0kmgLc",
-          "start": "31",
-          "end": "2561",
-          "name": "Ancient",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/qYvea0kmgLc",
-          "start": "2561",
-          "end": "5992",
-          "name": "Inferno",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/qYvea0kmgLc",
-          "start": "5992",
-          "end": "",
-          "name": "Anubis",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/32f5vZeZ7kM"
-    },
-    "lp-6d4a846c96": {
-      "maps": [
-        {
-          "video": "https://youtu.be/I60qBEscz58",
-          "start": "40",
-          "end": "3266",
-          "name": "Inferno",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/I60qBEscz58",
-          "start": "3266",
-          "end": "5468",
-          "name": "Ancient",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/I60qBEscz58",
-          "start": "5468",
-          "end": "",
-          "name": "Cache",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/BymvKIVA8QU"
-    },
-    "lp-eeb7034544": {
-      "maps": [
-        {
-          "video": "https://youtu.be/U7QVVFXgBdk",
-          "start": "37",
-          "end": "3752",
-          "name": "Inferno",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/U7QVVFXgBdk",
-          "start": "3752",
-          "end": "",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": true
-        }
-      ]
-    },
-    "lp-c39767d4e1": {
-      "maps": [
-        {
-          "video": "https://youtu.be/YimKXhjE71w",
-          "start": "23",
-          "end": "2199",
-          "name": "Inferno",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/YimKXhjE71w",
-          "start": "2199",
-          "end": "5099",
-          "name": "Mirage",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/YimKXhjE71w",
-          "start": "5099",
-          "end": "",
-          "name": "Ancient",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-163c968e23": {
-      "maps": [
-        {
-          "video": "https://youtu.be/AR3TL6LOOdw",
-          "start": "32",
-          "end": "2501",
-          "name": "Anubis",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/AR3TL6LOOdw",
-          "start": "2501",
-          "end": "",
-          "name": "Ancient",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Cache",
-          "notPlayed": true
-        }
-      ],
-      "highlight": "https://youtu.be/V10f0jtyfgg"
-    },
-    "lp-f4a515e80f": {
-      "maps": [
-        {
-          "video": "https://youtu.be/WJ5b38J6v_8",
-          "start": "46",
-          "end": "2390",
-          "name": "Cache",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/WJ5b38J6v_8",
-          "start": "2390",
-          "end": "5422",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/WJ5b38J6v_8",
-          "start": "5422",
-          "end": "",
-          "name": "Ancient",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/-M1KOGgBOGM"
-    },
-    "lp-879b7ac427": {
-      "maps": [
-        {
-          "video": "https://youtu.be/ePA3SH-21Bw",
-          "start": "36",
-          "end": "2498",
-          "name": "Cache",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/ePA3SH-21Bw",
-          "start": "2498",
-          "end": "7321",
-          "name": "Nuke",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/ePA3SH-21Bw",
-          "start": "7321",
-          "end": "",
-          "name": "Inferno",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/UT83v_dFvRU"
-    },
-    "lp-455574158e": {
-      "maps": [
-        {
-          "video": "https://youtu.be/YIhCU2c0m9E",
-          "start": "26",
-          "end": "2659",
-          "name": "Inferno",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/YIhCU2c0m9E",
-          "start": "2659",
-          "end": "5216",
-          "name": "Nuke",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/YIhCU2c0m9E",
-          "start": "5216",
-          "end": "",
-          "name": "Dust II",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-c96e45cf95": {
-      "maps": [
-        {
-          "video": "https://youtu.be/Vlt852e_4mY",
-          "start": "27",
-          "end": "2214",
-          "name": "Cache",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/Vlt852e_4mY",
-          "start": "2214",
-          "end": "5329",
-          "name": "Mirage",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/Vlt852e_4mY",
-          "start": "5329",
-          "end": "",
-          "name": "Nuke",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/yw0qXj-CQsE"
-    },
-    "lp-4d514146dc": {
-      "maps": [
-        {
-          "video": "https://youtu.be/BeXTSjCgI-w",
-          "start": "41",
-          "end": "2590",
-          "name": "Ancient",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/BeXTSjCgI-w",
-          "start": "2590",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Dust II",
-          "notPlayed": true
-        }
-      ],
-      "highlight": "https://youtu.be/vtcfr_wyDOc"
-    },
-    "lp-689baf7a23": {
-      "maps": [
-        {
-          "video": "https://youtu.be/Qar3Sbib7wo",
-          "start": "22",
-          "end": "2089",
-          "name": "Ancient",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/Qar3Sbib7wo",
-          "start": "2089",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Nuke",
-          "notPlayed": true
-        }
-      ],
-      "highlight": "https://youtu.be/fAsLOnpK260"
-    },
-    "lp-8b525d3674": {
-      "maps": [
-        {
-          "video": "https://youtu.be/66OwTDRt1lY",
-          "start": "46",
-          "end": "3876",
-          "name": "Ancient",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/66OwTDRt1lY",
-          "start": "3876",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Inferno",
-          "notPlayed": true
-        }
-      ],
-      "highlight": "https://youtu.be/7mX0rap1K4U"
-    },
-    "lp-d4f51a6226": {
-      "maps": [
-        {
-          "video": "https://youtu.be/O188JNDpbu8",
-          "start": "40",
-          "end": "2302",
-          "name": "Mirage",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/O188JNDpbu8",
-          "start": "2302",
-          "end": "5091",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/O188JNDpbu8",
-          "start": "5091",
-          "end": "",
-          "name": "Inferno",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/wmVFRx0mMkM"
-    },
-    "lp-eebffd3421": {
-      "maps": [
-        {
-          "video": "https://youtu.be/bS_4DuVBupw",
-          "start": "45",
-          "end": "5625",
-          "name": "Cache",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/bS_4DuVBupw",
-          "start": "5625",
-          "end": "",
-          "name": "Anubis",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Dust II",
-          "notPlayed": true
-        }
-      ]
-    },
-    "lp-f74b339498": {
-      "maps": [
-        {
-          "video": "https://youtu.be/YdLDHh60imE",
-          "start": "36",
-          "end": "3101",
-          "name": "Ancient",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/YdLDHh60imE",
-          "start": "3101",
-          "end": "",
-          "name": "Inferno",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Cache",
-          "notPlayed": true
-        }
-      ]
-    },
-    "lp-66c9431e86": {
-      "maps": [
-        {
-          "video": "https://youtu.be/z8BEyvg5BLs",
-          "start": "15",
-          "end": "2706",
-          "name": "Cache",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/z8BEyvg5BLs",
-          "start": "2706",
-          "end": "",
-          "name": "Nuke",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Dust II",
-          "notPlayed": true
-        }
-      ],
-      "highlight": "https://youtu.be/npZIOaRTkBY"
-    },
-    "lp-b37a570a9e": {
-      "maps": [
-        {
-          "video": "https://youtu.be/nGo5kLRtGQQ",
-          "start": "43",
-          "end": "2963",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/nGo5kLRtGQQ",
-          "start": "2963",
-          "end": "5302",
-          "name": "Mirage",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/nGo5kLRtGQQ",
-          "start": "5302",
-          "end": "",
-          "name": "Inferno",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/WKF61xWNX1E"
-    },
-    "lp-2d8244aaf7": {
-      "maps": [
-        {
-          "video": "https://youtu.be/vaT97miDH2U",
-          "start": "37",
-          "end": "2236",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/vaT97miDH2U",
-          "start": "2236",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Ancient",
-          "notPlayed": true
-        }
-      ],
-      "highlight": "https://youtu.be/MChjTO7Qr-4"
-    },
-    "lp-dce3174a78": {
-      "maps": [
-        {
-          "video": "https://youtu.be/BeL7_S7sqTo",
-          "start": "37",
-          "end": "2915",
-          "name": "Cache",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/BeL7_S7sqTo",
-          "start": "2915",
-          "end": "5556",
-          "name": "Nuke",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/BeL7_S7sqTo",
-          "start": "5556",
-          "end": "",
-          "name": "Ancient",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-112a9500ad": {
-      "maps": [
-        {
-          "video": "https://youtu.be/HTtZDzChYAY",
-          "start": "35",
-          "end": "3264",
-          "name": "Mirage",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/HTtZDzChYAY",
-          "start": "3264",
-          "end": "",
-          "name": "Anubis",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Dust II",
-          "notPlayed": true
-        }
-      ]
-    },
-    "lp-a60af1c7c5": {
-      "maps": [
-        {
-          "video": "https://youtu.be/fJ1m4XA_IIU",
-          "start": "48",
-          "end": "3834",
-          "name": "Cache",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/fJ1m4XA_IIU",
-          "start": "3834",
-          "end": "",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Nuke",
-          "notPlayed": true
-        }
-      ],
-      "highlight": "https://youtu.be/8gSPPrYGMR8"
-    },
-    "lp-49ce1439b3": {
-      "maps": [
-        {
-          "video": "https://youtu.be/1hQT01zY6GQ",
-          "start": "34",
-          "end": "3086",
-          "name": "Ancient",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/1hQT01zY6GQ",
-          "start": "3086",
-          "end": "6247",
-          "name": "Inferno",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/1hQT01zY6GQ",
-          "start": "6247",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/GV4uB4qyU7s"
-    },
-    "lp-12a9f4f551": {
-      "maps": [
-        {
-          "video": "https://youtu.be/r-IdHwUeghI",
-          "start": "27",
-          "end": "2929",
-          "name": "Mirage",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/r-IdHwUeghI",
-          "start": "2929",
-          "end": "5907",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/r-IdHwUeghI",
-          "start": "5907",
-          "end": "",
-          "name": "Nuke",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-18c4e1eff3": {
-      "maps": [
-        {
-          "video": "https://youtu.be/hmk1GEhSNFY",
-          "start": "33",
-          "end": "3435",
-          "name": "Mirage",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/hmk1GEhSNFY",
-          "start": "3435",
-          "end": "7336",
-          "name": "Inferno",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/hmk1GEhSNFY",
-          "start": "7336",
-          "end": "",
-          "name": "Dust II",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/H7TVDuBYu_M"
-    },
-    "lp-a573b3f9bd": {
-      "maps": [
-        {
-          "video": "https://youtu.be/fgC8F_L92d4",
-          "start": "36",
-          "end": "2944",
-          "name": "Ancient",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/fgC8F_L92d4",
-          "start": "2944",
-          "end": "4894",
-          "name": "Nuke",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/fgC8F_L92d4",
-          "start": "4894",
-          "end": "",
-          "name": "Dust II",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/-uk48ukFP7k"
-    },
-    "lp-a395d4262d": {
-      "maps": [
-        {
-          "video": "https://youtu.be/m8aKgqS5XlI",
-          "start": "31",
-          "end": "3299",
-          "name": "Inferno",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/m8aKgqS5XlI",
-          "start": "3299",
-          "end": "6689",
-          "name": "Anubis",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/m8aKgqS5XlI",
-          "start": "6689",
-          "end": "",
-          "name": "Cache",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/Df_LF-NKJyE"
-    },
-    "lp-8bfcc7a90c": {
-      "maps": [
-        {
-          "video": "https://youtu.be/RsQbgjqqQoM",
-          "start": "40",
-          "end": "2946",
-          "name": "Ancient",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/RsQbgjqqQoM",
-          "start": "2946",
-          "end": "",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": true
-        }
-      ]
-    },
-    "lp-b87e8d6b01": {
-      "maps": [
-        {
-          "video": "https://youtu.be/zRish2PpbO8",
-          "start": "44",
-          "end": "2046",
-          "name": "Mirage",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/zRish2PpbO8",
-          "start": "2046",
-          "end": "3918",
-          "name": "Cache",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/zRish2PpbO8",
-          "start": "3918",
-          "end": "",
-          "name": "Dust II",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-606767a6a6": {
-      "maps": [
-        {
-          "video": "https://youtu.be/6EviZkVqT4Y",
-          "start": "34",
-          "end": "2890",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/6EviZkVqT4Y",
-          "start": "2890",
-          "end": "5144",
-          "name": "Cache",
-          "notPlayed": false
-        },
-        {
-          "video": "https://youtu.be/6EviZkVqT4Y",
-          "start": "5144",
-          "end": "",
-          "name": "Anubis",
-          "notPlayed": false
-        }
-      ],
-      "highlight": "https://youtu.be/T6GQ1VmGHXQ"
-    },
-    "lp-9fe58719e4": {
-      "maps": [
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Nuke",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Inferno",
-          "notPlayed": true
-        }
-      ],
-      "highlight": "https://youtu.be/67lLvqRCNd8"
-    },
-    "lp-889d744788": {
-      "maps": [
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Cache",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Dust II",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "Mirage",
-          "notPlayed": true
-        }
-      ]
-    },
-    "lp-67f76b2a91": {
-      "maps": [
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-73b4349b64": {
-      "maps": [
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-4dca4f7ab0": {
-      "maps": [
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-aca4411c3a": {
-      "maps": [
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-b6a10050d0": {
-      "maps": [
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
-        }
-      ]
-    },
-    "lp-17be4ee0be": {
-      "maps": [
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
-        },
-        {
-          "video": "",
-          "start": "",
-          "end": "",
-          "name": "",
-          "notPlayed": false
-        }
-      ]
-    },
     "lp-e017aaea27": {
       "maps": [
         {
@@ -17037,8 +15138,1908 @@
           "notPlayed": true
         }
       ]
+    },
+    "lp-71005fa8b2": {
+      "maps": [
+        {
+          "video": "https://youtu.be/RDZVqR1EmT4",
+          "start": "13",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/pmLz6nuhEtY"
+    },
+    "lp-5cd3e9cb08": {
+      "maps": [
+        {
+          "video": "https://youtu.be/UZFr8PSMvjk",
+          "start": "37",
+          "end": "",
+          "name": "Inferno",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/xVuqtSNyV-M"
+    },
+    "lp-a88a8cd426": {
+      "maps": [
+        {
+          "video": "https://youtu.be/_goOJ02CAuM",
+          "start": "32",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-e0e6dd857c": {
+      "maps": [
+        {
+          "video": "https://youtu.be/PsrUzYqzcVk",
+          "start": "39",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/adebboUAJBg"
+    },
+    "lp-23866a5cb2": {
+      "maps": [
+        {
+          "video": "https://youtu.be/1M0N_FZk1zo",
+          "start": "43",
+          "end": "",
+          "name": "Nuke",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-dd5ab64f51": {
+      "maps": [
+        {
+          "video": "https://youtu.be/KJjF9OdrUHg",
+          "start": "44",
+          "end": "",
+          "name": "Ancient",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-cd03c8d221": {
+      "maps": [
+        {
+          "video": "https://youtu.be/5g-cMIdKdOM",
+          "start": "44",
+          "end": "",
+          "name": "Nuke",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/STJeNyRTA3g"
+    },
+    "lp-502bac73c2": {
+      "maps": [
+        {
+          "video": "https://youtu.be/RduM9Yjydlg",
+          "start": "44",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/jLdoFOnRWAY"
+    },
+    "lp-1aec116ef4": {
+      "maps": [
+        {
+          "video": "https://youtu.be/wNIDbCmvoNI",
+          "start": "8",
+          "end": "",
+          "name": "Ancient",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-718a28cf6a": {
+      "maps": [
+        {
+          "video": "https://youtu.be/eF8yk3TiwBo",
+          "start": "41",
+          "end": "",
+          "name": "Nuke",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/Jl_tqiyj9zg"
+    },
+    "lp-e63a86f0a3": {
+      "maps": [
+        {
+          "video": "https://youtu.be/XQuLTW9aBeM",
+          "start": "123",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/DT1V-u-o1w8"
+    },
+    "lp-de15a6cbf7": {
+      "maps": [
+        {
+          "video": "https://youtu.be/0exAGjTwl3I",
+          "start": "41",
+          "end": "",
+          "name": "Nuke",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/KvhK2afRkkw"
+    },
+    "lp-a11ab059ef": {
+      "maps": [
+        {
+          "video": "https://youtu.be/7DtJSohMhXU",
+          "start": "31",
+          "end": "",
+          "name": "Anubis",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/FXLQkf4AlSY"
+    },
+    "lp-bb0a49cf77": {
+      "maps": [
+        {
+          "video": "https://youtu.be/ivYA0jhe36g",
+          "start": "27",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-9c78a9f201": {
+      "maps": [
+        {
+          "video": "https://youtu.be/aTrHsuiK_B4",
+          "start": "42",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/6gn8_j5F93A"
+    },
+    "lp-10cb7c47f3": {
+      "maps": [
+        {
+          "video": "https://youtu.be/sRwExqSXBUs",
+          "start": "95",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-8369e4c9f4": {
+      "maps": [
+        {
+          "video": "https://youtu.be/XWC3l6l1Agk",
+          "start": "21",
+          "end": "",
+          "name": "Inferno",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/fOpCo7DG0EI"
+    },
+    "lp-201d0b6433": {
+      "maps": [
+        {
+          "video": "https://youtu.be/Xw2AJ3mU2Q8",
+          "start": "46",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/fWbAN1f_ljM"
+    },
+    "lp-47285582b4": {
+      "maps": [
+        {
+          "video": "https://youtu.be/0-aHOjCVKc8",
+          "start": "49",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/5PpMrPbLKMw"
+    },
+    "lp-96d590729f": {
+      "maps": [
+        {
+          "video": "https://youtu.be/zz_1DdYXoL0",
+          "start": "31",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-a5deeabb2b": {
+      "maps": [
+        {
+          "video": "https://youtu.be/MhUMnhXn55Q",
+          "start": "44",
+          "end": "2016",
+          "name": "Mirage",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/MhUMnhXn55Q",
+          "start": "2016",
+          "end": "",
+          "name": "Cache",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Nuke",
+          "notPlayed": true
+        }
+      ],
+      "highlight": "https://youtu.be/Vj00mEpXW1s"
+    },
+    "lp-1e4599c601": {
+      "maps": [
+        {
+          "video": "https://youtu.be/yLF2UqLeMGI",
+          "start": "38",
+          "end": "3372",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/yLF2UqLeMGI",
+          "start": "3372",
+          "end": "",
+          "name": "Cache",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Inferno",
+          "notPlayed": true
+        }
+      ],
+      "highlight": "https://youtu.be/1vhW3Q_MltE"
+    },
+    "lp-e443be6136": {
+      "maps": [
+        {
+          "video": "https://youtu.be/YpmvYFZnuGI",
+          "start": "48",
+          "end": "2923",
+          "name": "Ancient",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/YpmvYFZnuGI",
+          "start": "2923",
+          "end": "5323",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/YpmvYFZnuGI",
+          "start": "5323",
+          "end": "",
+          "name": "Nuke",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-f73955c266": {
+      "maps": [
+        {
+          "video": "https://youtu.be/xXE-22NJDyQ",
+          "start": "14",
+          "end": "1905",
+          "name": "Inferno",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/xXE-22NJDyQ",
+          "start": "1905",
+          "end": "",
+          "name": "Ancient",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Nuke",
+          "notPlayed": true
+        }
+      ]
+    },
+    "lp-632d346518": {
+      "maps": [
+        {
+          "video": "https://youtu.be/8vfVDQjOWbs",
+          "start": "33",
+          "end": "2784",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/8vfVDQjOWbs",
+          "start": "2784",
+          "end": "4673",
+          "name": "Anubis",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/8vfVDQjOWbs",
+          "start": "4673",
+          "end": "",
+          "name": "Cache",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/MfXyPAtGU5Q"
+    },
+    "lp-1f671014ef": {
+      "maps": [
+        {
+          "video": "https://youtu.be/0C-EFwM7YEs",
+          "start": "47",
+          "end": "2232",
+          "name": "Mirage",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/0C-EFwM7YEs",
+          "start": "2232",
+          "end": "5244",
+          "name": "Ancient",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/0C-EFwM7YEs",
+          "start": "5244",
+          "end": "",
+          "name": "Nuke",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/qegpJpeSztw"
+    },
+    "lp-87acf02c50": {
+      "maps": [
+        {
+          "video": "https://youtu.be/M5-PVludFUw",
+          "start": "30",
+          "end": "2816",
+          "name": "Ancient",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/M5-PVludFUw",
+          "start": "2816",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Inferno",
+          "notPlayed": true
+        }
+      ]
+    },
+    "lp-1251cbe41f": {
+      "maps": [
+        {
+          "video": "https://youtu.be/FDDDQRmIauw",
+          "start": "24",
+          "end": "2404",
+          "name": "Nuke",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/FDDDQRmIauw",
+          "start": "2404",
+          "end": "4817",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/FDDDQRmIauw",
+          "start": "4817",
+          "end": "",
+          "name": "Ancient",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/4qH9DXl4aP0"
+    },
+    "lp-0de58ae701": {
+      "maps": [
+        {
+          "video": "https://youtu.be/DdBe6iciD1g",
+          "start": "34",
+          "end": "2691",
+          "name": "Anubis",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/DdBe6iciD1g",
+          "start": "2691",
+          "end": "",
+          "name": "Cache",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": true
+        }
+      ],
+      "highlight": "https://youtu.be/JLbZOWHX5wU"
+    },
+    "lp-dfae821e10": {
+      "maps": [
+        {
+          "video": "https://youtu.be/BdqsHOUy_fo",
+          "start": "46",
+          "end": "2656",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/BdqsHOUy_fo",
+          "start": "2656",
+          "end": "5628",
+          "name": "Cache",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/BdqsHOUy_fo",
+          "start": "5628",
+          "end": "",
+          "name": "Nuke",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/tggZpDk-lfg"
+    },
+    "lp-debf80dd13": {
+      "maps": [
+        {
+          "video": "https://youtu.be/X1aL1O4i1kA",
+          "start": "32",
+          "end": "2955",
+          "name": "Nuke",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/X1aL1O4i1kA",
+          "start": "2955",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Ancient",
+          "notPlayed": true
+        }
+      ],
+      "highlight": "https://youtu.be/De70DnsAVpg"
+    },
+    "lp-4f370eaff7": {
+      "maps": [
+        {
+          "video": "https://youtu.be/1NrYLuoQ5Rc",
+          "start": "41",
+          "end": "3523",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/1NrYLuoQ5Rc",
+          "start": "3523",
+          "end": "6465",
+          "name": "Mirage",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/1NrYLuoQ5Rc",
+          "start": "6465",
+          "end": "",
+          "name": "Cache",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/_0KoKXZe4Q0"
+    },
+    "lp-2b4a6a25ad": {
+      "maps": [
+        {
+          "video": "https://youtu.be/EtYz0yez64c",
+          "start": "7",
+          "end": "2450",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/EtYz0yez64c",
+          "start": "2450",
+          "end": "5592",
+          "name": "Inferno",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/EtYz0yez64c",
+          "start": "5592",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/IV96vv75bzw"
+    },
+    "lp-3e371f41f9": {
+      "maps": [
+        {
+          "video": "https://youtu.be/H6Hjs2MdwjM",
+          "start": "123",
+          "end": "",
+          "name": "Cache",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/x7DbogQS--o"
+    },
+    "lp-f7eea586a0": {
+      "maps": [
+        {
+          "video": "https://youtu.be/jpYIEwz3SGs",
+          "start": "34",
+          "end": "",
+          "name": "Inferno",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/AbL4YnnnMPw"
+    },
+    "lp-2b73ba1d97": {
+      "maps": [
+        {
+          "video": "https://youtu.be/8mvX-sQ3xnk",
+          "start": "42",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-dafcf97254": {
+      "maps": [
+        {
+          "video": "https://youtu.be/c78Mdl56xMY",
+          "start": "16",
+          "end": "",
+          "name": "Inferno",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/R4jvc7urqNE"
+    },
+    "lp-cb15acfc49": {
+      "maps": [
+        {
+          "video": "https://youtu.be/oBgYeVetIcU",
+          "start": "39",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/mysZsQuRJkk"
+    },
+    "lp-56211ed4bc": {
+      "maps": [
+        {
+          "video": "https://youtu.be/u2Vq_OL5YnY",
+          "start": "49",
+          "end": "",
+          "name": "Cache",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-c2b7a83e91": {
+      "maps": [
+        {
+          "video": "https://youtu.be/XFok7ZNv_7c",
+          "start": "18",
+          "end": "",
+          "name": "Ancient",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-10c6ca58ed": {
+      "maps": [
+        {
+          "video": "https://youtu.be/l0iElcaLMOI",
+          "start": "53",
+          "end": "",
+          "name": "Cache",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/gu9Wy2opyT4"
+    },
+    "lp-513e81e7c2": {
+      "maps": [
+        {
+          "video": "https://youtu.be/bl8XGDYQITc",
+          "start": "30",
+          "end": "",
+          "name": "Ancient",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-ea622d9b0d": {
+      "maps": [
+        {
+          "video": "https://youtu.be/pXOxEWc2__I",
+          "start": "44",
+          "end": "",
+          "name": "Ancient",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/8N_M58d1jMY"
+    },
+    "lp-06f84b8f61": {
+      "maps": [
+        {
+          "video": "https://youtu.be/Y7bfhaRmmlU",
+          "start": "45",
+          "end": "",
+          "name": "Anubis",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/q-uTnlfa-Ls"
+    },
+    "lp-3a1073716b": {
+      "maps": [
+        {
+          "video": "https://youtu.be/XgdsUyM5L84",
+          "start": "7",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-2e6e58c1de": {
+      "maps": [
+        {
+          "video": "https://youtu.be/RSx4c69yJNI",
+          "start": "36",
+          "end": "",
+          "name": "Cache",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/FLoAFr4r8qk"
+    },
+    "lp-f6931bd9b1": {
+      "maps": [
+        {
+          "video": "https://youtu.be/u_zZWV4ekqE",
+          "start": "40",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/mDet2JsuELo"
+    },
+    "lp-5462f287df": {
+      "maps": [
+        {
+          "video": "https://youtu.be/ov4x3HW80S4",
+          "start": "37",
+          "end": "",
+          "name": "Ancient",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/_DKXMJcGl0Q"
+    },
+    "lp-d410d20459": {
+      "maps": [
+        {
+          "video": "https://youtu.be/_dMrxZUwX5s",
+          "start": "46",
+          "end": "",
+          "name": "Inferno",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-41c8cd0fa1": {
+      "maps": [
+        {
+          "video": "https://youtu.be/7uWzgF6oQTQ",
+          "start": "22",
+          "end": "",
+          "name": "Nuke",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-fd23c9d7b5": {
+      "maps": [
+        {
+          "video": "https://youtu.be/REvABUlDh_Y",
+          "start": "42",
+          "end": "",
+          "name": "Nuke",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/aRcCue_PiFo"
+    },
+    "lp-45d96d86d3": {
+      "maps": [
+        {
+          "video": "https://youtu.be/rIaD4A3jl4g",
+          "start": "22",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/4G0LsWFUYz0"
+    },
+    "lp-6293f67e22": {
+      "maps": [
+        {
+          "video": "https://youtu.be/t3J17t7Mnbc",
+          "start": "48",
+          "end": "",
+          "name": "Inferno",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/H-NRT_Ths0c"
+    },
+    "lp-d8cde29205": {
+      "maps": [
+        {
+          "video": "https://youtu.be/yr-HVK0JJ1I",
+          "start": "34",
+          "end": "2605",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/yr-HVK0JJ1I",
+          "start": "2605",
+          "end": "",
+          "name": "Inferno",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": true
+        }
+      ]
+    },
+    "lp-b557cdd4f7": {
+      "maps": [
+        {
+          "video": "https://youtu.be/2D-A4vwhSzU",
+          "start": "38",
+          "end": "2025",
+          "name": "Ancient",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/2D-A4vwhSzU",
+          "start": "2025",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Cache",
+          "notPlayed": true
+        }
+      ],
+      "highlight": "https://youtu.be/jMAPz-ZUSqw"
+    },
+    "lp-e41d7c2e3c": {
+      "maps": [
+        {
+          "video": "https://youtu.be/OfDHJbUJMko",
+          "start": "42",
+          "end": "3027",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/OfDHJbUJMko",
+          "start": "3027",
+          "end": "5906",
+          "name": "Cache",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/OfDHJbUJMko",
+          "start": "5906",
+          "end": "",
+          "name": "Inferno",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-29058a8d20": {
+      "maps": [
+        {
+          "video": "https://youtu.be/k9-p7uC0iPk",
+          "start": "43",
+          "end": "3093",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/k9-p7uC0iPk",
+          "start": "3093",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Ancient",
+          "notPlayed": true
+        }
+      ],
+      "highlight": "https://youtu.be/7ej4Wq3DyjQ"
+    },
+    "lp-1feacc97eb": {
+      "maps": [
+        {
+          "video": "https://youtu.be/KSeutqlUcBg",
+          "start": "32",
+          "end": "2677",
+          "name": "Ancient",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/KSeutqlUcBg",
+          "start": "2677",
+          "end": "5142",
+          "name": "Cache",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/KSeutqlUcBg",
+          "start": "5142",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-9e143eb88c": {
+      "maps": [
+        {
+          "video": "https://youtu.be/q5WtBsroqNM",
+          "start": "46",
+          "end": "2556",
+          "name": "Cache",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/q5WtBsroqNM",
+          "start": "2556",
+          "end": "",
+          "name": "Anubis",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": true
+        }
+      ],
+      "highlight": "https://youtu.be/icoh4bh1jzo"
+    },
+    "lp-d93cfb33c8": {
+      "maps": [
+        {
+          "video": "https://youtu.be/qYvea0kmgLc",
+          "start": "31",
+          "end": "2561",
+          "name": "Ancient",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/qYvea0kmgLc",
+          "start": "2561",
+          "end": "5992",
+          "name": "Inferno",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/qYvea0kmgLc",
+          "start": "5992",
+          "end": "",
+          "name": "Anubis",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/32f5vZeZ7kM"
+    },
+    "lp-6d4a846c96": {
+      "maps": [
+        {
+          "video": "https://youtu.be/I60qBEscz58",
+          "start": "40",
+          "end": "3266",
+          "name": "Inferno",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/I60qBEscz58",
+          "start": "3266",
+          "end": "5468",
+          "name": "Ancient",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/I60qBEscz58",
+          "start": "5468",
+          "end": "",
+          "name": "Cache",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/BymvKIVA8QU"
+    },
+    "lp-eeb7034544": {
+      "maps": [
+        {
+          "video": "https://youtu.be/U7QVVFXgBdk",
+          "start": "37",
+          "end": "3752",
+          "name": "Inferno",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/U7QVVFXgBdk",
+          "start": "3752",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": true
+        }
+      ]
+    },
+    "lp-c39767d4e1": {
+      "maps": [
+        {
+          "video": "https://youtu.be/YimKXhjE71w",
+          "start": "23",
+          "end": "2199",
+          "name": "Inferno",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/YimKXhjE71w",
+          "start": "2199",
+          "end": "5099",
+          "name": "Mirage",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/YimKXhjE71w",
+          "start": "5099",
+          "end": "",
+          "name": "Ancient",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-163c968e23": {
+      "maps": [
+        {
+          "video": "https://youtu.be/AR3TL6LOOdw",
+          "start": "32",
+          "end": "2501",
+          "name": "Anubis",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/AR3TL6LOOdw",
+          "start": "2501",
+          "end": "",
+          "name": "Ancient",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Cache",
+          "notPlayed": true
+        }
+      ],
+      "highlight": "https://youtu.be/V10f0jtyfgg"
+    },
+    "lp-f4a515e80f": {
+      "maps": [
+        {
+          "video": "https://youtu.be/WJ5b38J6v_8",
+          "start": "46",
+          "end": "2390",
+          "name": "Cache",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/WJ5b38J6v_8",
+          "start": "2390",
+          "end": "5422",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/WJ5b38J6v_8",
+          "start": "5422",
+          "end": "",
+          "name": "Ancient",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/-M1KOGgBOGM"
+    },
+    "lp-879b7ac427": {
+      "maps": [
+        {
+          "video": "https://youtu.be/ePA3SH-21Bw",
+          "start": "36",
+          "end": "2498",
+          "name": "Cache",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/ePA3SH-21Bw",
+          "start": "2498",
+          "end": "7321",
+          "name": "Nuke",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/ePA3SH-21Bw",
+          "start": "7321",
+          "end": "",
+          "name": "Inferno",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/UT83v_dFvRU"
+    },
+    "lp-455574158e": {
+      "maps": [
+        {
+          "video": "https://youtu.be/YIhCU2c0m9E",
+          "start": "26",
+          "end": "2659",
+          "name": "Inferno",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/YIhCU2c0m9E",
+          "start": "2659",
+          "end": "5216",
+          "name": "Nuke",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/YIhCU2c0m9E",
+          "start": "5216",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-c96e45cf95": {
+      "maps": [
+        {
+          "video": "https://youtu.be/Vlt852e_4mY",
+          "start": "27",
+          "end": "2214",
+          "name": "Cache",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/Vlt852e_4mY",
+          "start": "2214",
+          "end": "5329",
+          "name": "Mirage",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/Vlt852e_4mY",
+          "start": "5329",
+          "end": "",
+          "name": "Nuke",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/yw0qXj-CQsE"
+    },
+    "lp-4d514146dc": {
+      "maps": [
+        {
+          "video": "https://youtu.be/BeXTSjCgI-w",
+          "start": "41",
+          "end": "2590",
+          "name": "Ancient",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/BeXTSjCgI-w",
+          "start": "2590",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": true
+        }
+      ],
+      "highlight": "https://youtu.be/vtcfr_wyDOc"
+    },
+    "lp-689baf7a23": {
+      "maps": [
+        {
+          "video": "https://youtu.be/Qar3Sbib7wo",
+          "start": "22",
+          "end": "2089",
+          "name": "Ancient",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/Qar3Sbib7wo",
+          "start": "2089",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Nuke",
+          "notPlayed": true
+        }
+      ],
+      "highlight": "https://youtu.be/fAsLOnpK260"
+    },
+    "lp-8b525d3674": {
+      "maps": [
+        {
+          "video": "https://youtu.be/66OwTDRt1lY",
+          "start": "46",
+          "end": "3876",
+          "name": "Ancient",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/66OwTDRt1lY",
+          "start": "3876",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Inferno",
+          "notPlayed": true
+        }
+      ],
+      "highlight": "https://youtu.be/7mX0rap1K4U"
+    },
+    "lp-d4f51a6226": {
+      "maps": [
+        {
+          "video": "https://youtu.be/O188JNDpbu8",
+          "start": "40",
+          "end": "2302",
+          "name": "Mirage",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/O188JNDpbu8",
+          "start": "2302",
+          "end": "5091",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/O188JNDpbu8",
+          "start": "5091",
+          "end": "",
+          "name": "Inferno",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/wmVFRx0mMkM"
+    },
+    "lp-eebffd3421": {
+      "maps": [
+        {
+          "video": "https://youtu.be/bS_4DuVBupw",
+          "start": "45",
+          "end": "5625",
+          "name": "Cache",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/bS_4DuVBupw",
+          "start": "5625",
+          "end": "",
+          "name": "Anubis",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": true
+        }
+      ]
+    },
+    "lp-f74b339498": {
+      "maps": [
+        {
+          "video": "https://youtu.be/YdLDHh60imE",
+          "start": "36",
+          "end": "3101",
+          "name": "Ancient",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/YdLDHh60imE",
+          "start": "3101",
+          "end": "",
+          "name": "Inferno",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Cache",
+          "notPlayed": true
+        }
+      ]
+    },
+    "lp-66c9431e86": {
+      "maps": [
+        {
+          "video": "https://youtu.be/z8BEyvg5BLs",
+          "start": "15",
+          "end": "2706",
+          "name": "Cache",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/z8BEyvg5BLs",
+          "start": "2706",
+          "end": "",
+          "name": "Nuke",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": true
+        }
+      ],
+      "highlight": "https://youtu.be/npZIOaRTkBY"
+    },
+    "lp-b37a570a9e": {
+      "maps": [
+        {
+          "video": "https://youtu.be/nGo5kLRtGQQ",
+          "start": "43",
+          "end": "2963",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/nGo5kLRtGQQ",
+          "start": "2963",
+          "end": "5302",
+          "name": "Mirage",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/nGo5kLRtGQQ",
+          "start": "5302",
+          "end": "",
+          "name": "Inferno",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/WKF61xWNX1E"
+    },
+    "lp-2d8244aaf7": {
+      "maps": [
+        {
+          "video": "https://youtu.be/vaT97miDH2U",
+          "start": "37",
+          "end": "2236",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/vaT97miDH2U",
+          "start": "2236",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Ancient",
+          "notPlayed": true
+        }
+      ],
+      "highlight": "https://youtu.be/MChjTO7Qr-4"
+    },
+    "lp-dce3174a78": {
+      "maps": [
+        {
+          "video": "https://youtu.be/BeL7_S7sqTo",
+          "start": "37",
+          "end": "2915",
+          "name": "Cache",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/BeL7_S7sqTo",
+          "start": "2915",
+          "end": "5556",
+          "name": "Nuke",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/BeL7_S7sqTo",
+          "start": "5556",
+          "end": "",
+          "name": "Ancient",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-112a9500ad": {
+      "maps": [
+        {
+          "video": "https://youtu.be/HTtZDzChYAY",
+          "start": "35",
+          "end": "3264",
+          "name": "Mirage",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/HTtZDzChYAY",
+          "start": "3264",
+          "end": "",
+          "name": "Anubis",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": true
+        }
+      ]
+    },
+    "lp-a60af1c7c5": {
+      "maps": [
+        {
+          "video": "https://youtu.be/fJ1m4XA_IIU",
+          "start": "48",
+          "end": "3834",
+          "name": "Cache",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/fJ1m4XA_IIU",
+          "start": "3834",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Nuke",
+          "notPlayed": true
+        }
+      ],
+      "highlight": "https://youtu.be/8gSPPrYGMR8"
+    },
+    "lp-49ce1439b3": {
+      "maps": [
+        {
+          "video": "https://youtu.be/1hQT01zY6GQ",
+          "start": "34",
+          "end": "3086",
+          "name": "Ancient",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/1hQT01zY6GQ",
+          "start": "3086",
+          "end": "6247",
+          "name": "Inferno",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/1hQT01zY6GQ",
+          "start": "6247",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/GV4uB4qyU7s"
+    },
+    "lp-12a9f4f551": {
+      "maps": [
+        {
+          "video": "https://youtu.be/r-IdHwUeghI",
+          "start": "27",
+          "end": "2929",
+          "name": "Mirage",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/r-IdHwUeghI",
+          "start": "2929",
+          "end": "5907",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/r-IdHwUeghI",
+          "start": "5907",
+          "end": "",
+          "name": "Nuke",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-18c4e1eff3": {
+      "maps": [
+        {
+          "video": "https://youtu.be/hmk1GEhSNFY",
+          "start": "33",
+          "end": "3435",
+          "name": "Mirage",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/hmk1GEhSNFY",
+          "start": "3435",
+          "end": "7336",
+          "name": "Inferno",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/hmk1GEhSNFY",
+          "start": "7336",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/H7TVDuBYu_M"
+    },
+    "lp-a573b3f9bd": {
+      "maps": [
+        {
+          "video": "https://youtu.be/fgC8F_L92d4",
+          "start": "36",
+          "end": "2944",
+          "name": "Ancient",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/fgC8F_L92d4",
+          "start": "2944",
+          "end": "4894",
+          "name": "Nuke",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/fgC8F_L92d4",
+          "start": "4894",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/-uk48ukFP7k"
+    },
+    "lp-a395d4262d": {
+      "maps": [
+        {
+          "video": "https://youtu.be/m8aKgqS5XlI",
+          "start": "31",
+          "end": "3299",
+          "name": "Inferno",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/m8aKgqS5XlI",
+          "start": "3299",
+          "end": "6689",
+          "name": "Anubis",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/m8aKgqS5XlI",
+          "start": "6689",
+          "end": "",
+          "name": "Cache",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/Df_LF-NKJyE"
+    },
+    "lp-8bfcc7a90c": {
+      "maps": [
+        {
+          "video": "https://youtu.be/RsQbgjqqQoM",
+          "start": "40",
+          "end": "2946",
+          "name": "Ancient",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/RsQbgjqqQoM",
+          "start": "2946",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": true
+        }
+      ]
+    },
+    "lp-b87e8d6b01": {
+      "maps": [
+        {
+          "video": "https://youtu.be/zRish2PpbO8",
+          "start": "44",
+          "end": "2046",
+          "name": "Mirage",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/zRish2PpbO8",
+          "start": "2046",
+          "end": "3918",
+          "name": "Cache",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/zRish2PpbO8",
+          "start": "3918",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-606767a6a6": {
+      "maps": [
+        {
+          "video": "https://youtu.be/6EviZkVqT4Y",
+          "start": "34",
+          "end": "2890",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/6EviZkVqT4Y",
+          "start": "2890",
+          "end": "5144",
+          "name": "Cache",
+          "notPlayed": false
+        },
+        {
+          "video": "https://youtu.be/6EviZkVqT4Y",
+          "start": "5144",
+          "end": "",
+          "name": "Anubis",
+          "notPlayed": false
+        }
+      ],
+      "highlight": "https://youtu.be/T6GQ1VmGHXQ"
+    },
+    "lp-9fe58719e4": {
+      "maps": [
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Nuke",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Inferno",
+          "notPlayed": true
+        }
+      ],
+      "highlight": "https://youtu.be/67lLvqRCNd8"
+    },
+    "lp-889d744788": {
+      "maps": [
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Cache",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": true
+        }
+      ]
+    },
+    "lp-67f76b2a91": {
+      "maps": [
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Nuke",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Cache",
+          "notPlayed": true
+        }
+      ]
+    },
+    "lp-73b4349b64": {
+      "maps": [
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Ancient",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": true
+        }
+      ],
+      "highlight": "https://youtu.be/lfy-EYWSD88"
+    },
+    "lp-4dca4f7ab0": {
+      "maps": [
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Inferno",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Cache",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-aca4411c3a": {
+      "maps": [
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Mirage",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Ancient",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Anubis",
+          "notPlayed": true
+        }
+      ]
+    },
+    "lp-17be4ee0be": {
+      "maps": [
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Inferno",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Cache",
+          "notPlayed": false
+        }
+      ]
+    },
+    "lp-b6a10050d0": {
+      "maps": [
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Nuke",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Ancient",
+          "notPlayed": false
+        },
+        {
+          "video": "",
+          "start": "",
+          "end": "",
+          "name": "Dust II",
+          "notPlayed": false
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-05T03:35:20.351Z",
+  "updatedAt": "2026-12-05T12:35:36.233Z",
   "featured": "pgl-major-singapore-2026"
 }
