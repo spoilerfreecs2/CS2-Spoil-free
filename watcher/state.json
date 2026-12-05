@@ -2,17 +2,17 @@
   "version": 2,
   "pages": {
     "PGL/2026/Masters": {
-      "revid": 3469387,
+      "revid": 3478569,
       "subpages": [],
       "subRevids": {},
-      "fetchedAt": "2026-11-12T06:39:27.917Z",
+      "fetchedAt": "2026-12-05T03:35:20.351Z",
       "result": "41 matches, 97 map videos"
     },
     "ESL/Pro League/Season 24": {
-      "revid": 3468088,
+      "revid": 3478556,
       "subpages": [],
       "subRevids": {},
-      "fetchedAt": "2026-11-09T16:40:02.236Z",
+      "fetchedAt": "2026-12-05T03:35:20.351Z",
       "result": "41 matches, 99 map videos"
     },
     "BLAST/Open/2026/Fall": {
@@ -134,10 +134,10 @@
       "result": "coming up, no matches drawn yet"
     },
     "Esports World Cup/2026": {
-      "revid": 3472483,
+      "revid": 3478557,
       "subpages": [],
       "subRevids": {},
-      "fetchedAt": "2026-11-20T23:56:47.642Z",
+      "fetchedAt": "2026-12-05T03:35:20.351Z",
       "result": "56 matches, 115 map videos"
     },
     "Esports World Cup/2027": {
@@ -2326,7 +2326,7 @@
     "lwjvtUp-ets": {
       "ok": true,
       "seconds": 9690,
-      "checkedAt": "2026-11-20T23:56:47.642Z"
+      "checkedAt": "2026-12-05T03:35:20.351Z"
     },
     "xieUDAz7D1E": {
       "ok": true,
@@ -5172,13 +5172,13 @@
       "@pgl": "UU5jpxDZx4yoBo324pMQ91Ww",
       "@Counter_Strike_Highlights": "UU3y-TwdfrUfm7Iindvvxsjg"
     },
-    "checkedAt": "2026-12-04T21:58:21.994Z",
+    "checkedAt": "2026-12-05T03:35:20.351Z",
     "key": "{\"channels\":[\"@ESLCS\",\"@BLASTPremier\",\"@pgl\",\"@Counter_Strike_Highlights\"],\"everyHours\":3,\"pages\":4,\"firstPages\":10,\"anyTitle\":[\"@Counter_Strike_Highlights\"],\"aliases\":{\"lp-mouz\":[\"mousesports\"]},\"maxDaysAfter\":4,\"lookBackDays\":21}",
     "last": {
-      "matchesLookedFor": 39,
+      "matchesLookedFor": 37,
       "matchesFrom": "2026-11-24",
       "matchesTo": "2026-12-05",
-      "found": 2,
+      "found": 0,
       "channels": {
         "@ESLCS": {
           "uploads": 200,
@@ -5284,7 +5284,7 @@
         {
           "channel": "@Counter_Strike_Highlights",
           "at": "2026-12-04T14:18",
-          "title": "WINNER TO PLAYOFFS! <team> vs <team> - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
+          "title": "WINNER TO PLAYOFFS! FUT vs <team> - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
         },
         {
           "channel": "@Counter_Strike_Highlights",
