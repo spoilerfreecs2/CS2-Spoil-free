@@ -63,12 +63,12 @@
       ],
       "subRevids": {
         "PGL/2026/Singapore/Stage 1": 3476157,
-        "PGL/2026/Singapore/Stage 3": 3478751,
+        "PGL/2026/Singapore/Stage 3": 3478791,
         "PGL/2026/Singapore/Stage 2": 3477634,
         "PGL/2026/Singapore/Playoffs": 3473943
       },
-      "fetchedAt": "2026-12-05T12:35:36.233Z",
-      "result": "96 matches, 162 map videos"
+      "fetchedAt": "2026-12-05T20:53:06.121Z",
+      "result": "99 matches, 176 map videos"
     },
     "BLAST/Bounty/2026/Summer": {
       "revid": 3454780,
@@ -162,31 +162,31 @@
       "result": "no matches, not on the site"
     },
     "Intel Extreme Masters/2027/Brazil": {
-      "revid": 3454014,
+      "revid": 3478800,
       "subpages": [],
       "subRevids": {},
-      "fetchedAt": "2026-11-07T07:19:44.395Z",
+      "fetchedAt": "2026-12-05T20:53:06.121Z",
       "result": "coming up, no matches drawn yet"
     },
     "Intel Extreme Masters/2027/Cologne": {
-      "revid": 3454005,
+      "revid": 3478801,
       "subpages": [],
       "subRevids": {},
-      "fetchedAt": "2026-11-09T16:40:02.236Z",
+      "fetchedAt": "2026-12-05T20:53:06.121Z",
       "result": "coming up, no matches drawn yet"
     },
     "Intel Extreme Masters/2027/Kraków": {
-      "revid": 3454006,
+      "revid": 3478798,
       "subpages": [],
       "subRevids": {},
-      "fetchedAt": "2026-11-09T16:40:02.236Z",
+      "fetchedAt": "2026-12-05T20:53:06.121Z",
       "result": "coming up, no matches drawn yet"
     },
     "Intel Extreme Masters/2027/United States": {
-      "revid": 3454013,
+      "revid": 3478802,
       "subpages": [],
       "subRevids": {},
-      "fetchedAt": "2026-11-09T16:40:02.236Z",
+      "fetchedAt": "2026-12-05T20:53:06.121Z",
       "result": "coming up, no matches drawn yet"
     },
     "PGL/2026/Fall": {
@@ -3182,6 +3182,46 @@
       "ok": true,
       "seconds": 3442,
       "checkedAt": "2026-12-05T12:35:36.233Z"
+    },
+    "M84sGvy1gnM": {
+      "ok": true,
+      "seconds": 4719,
+      "checkedAt": "2026-12-05T20:53:06.121Z"
+    },
+    "aCJ1KevCzLQ": {
+      "ok": true,
+      "seconds": 6053,
+      "checkedAt": "2026-12-05T20:53:06.121Z"
+    },
+    "NmorC5I298c": {
+      "ok": true,
+      "seconds": 7992,
+      "checkedAt": "2026-12-05T20:53:06.121Z"
+    },
+    "ZcSPVCXDp3c": {
+      "ok": true,
+      "seconds": 6374,
+      "checkedAt": "2026-12-05T20:53:06.121Z"
+    },
+    "BVeds44TGzI": {
+      "ok": true,
+      "seconds": 11330,
+      "checkedAt": "2026-12-05T20:53:06.121Z"
+    },
+    "M9Tp-EirGbg": {
+      "ok": true,
+      "seconds": 4044,
+      "checkedAt": "2026-12-05T20:53:06.121Z"
+    },
+    "EOPK_JTDNPg": {
+      "ok": true,
+      "seconds": 7531,
+      "checkedAt": "2026-12-05T20:53:06.121Z"
+    },
+    "beTQMNNb-cE": {
+      "ok": true,
+      "seconds": 3867,
+      "checkedAt": "2026-12-05T20:53:06.121Z"
     }
   },
   "parserVersion": 6,
@@ -5177,19 +5217,19 @@
       "@pgl": "UU5jpxDZx4yoBo324pMQ91Ww",
       "@Counter_Strike_Highlights": "UU3y-TwdfrUfm7Iindvvxsjg"
     },
-    "checkedAt": "2026-12-05T12:35:36.233Z",
+    "checkedAt": "2026-12-05T20:53:06.121Z",
     "key": "{\"channels\":[\"@ESLCS\",\"@BLASTPremier\",\"@pgl\",\"@Counter_Strike_Highlights\"],\"everyHours\":3,\"pages\":4,\"firstPages\":10,\"anyTitle\":[\"@Counter_Strike_Highlights\"],\"aliases\":{\"lp-mouz\":[\"mousesports\"]},\"maxDaysAfter\":4,\"lookBackDays\":21}",
     "last": {
-      "matchesLookedFor": 37,
+      "matchesLookedFor": 39,
       "matchesFrom": "2026-11-24",
-      "matchesTo": "2026-12-05",
-      "found": 1,
+      "matchesTo": "2026-12-06",
+      "found": 2,
       "channels": {
         "@ESLCS": {
           "uploads": 200,
           "sayHighlights": 0,
-          "oldest": "2026-10-06T14:56:56Z",
-          "newest": "2026-12-04T21:09:10Z"
+          "oldest": "2026-10-06T16:04:58Z",
+          "newest": "2026-12-05T20:46:40Z"
         },
         "@BLASTPremier": {
           "uploads": 200,
@@ -5201,13 +5241,13 @@
           "uploads": 200,
           "sayHighlights": 0,
           "oldest": "2026-03-15T08:42:09Z",
-          "newest": "2026-12-05T05:27:42Z"
+          "newest": "2026-12-05T15:29:48Z"
         },
         "@Counter_Strike_Highlights": {
           "uploads": 200,
-          "sayHighlights": 57,
-          "oldest": "2026-11-28T06:09:07Z",
-          "newest": "2026-12-05T11:27:27Z"
+          "sayHighlights": 56,
+          "oldest": "2026-11-28T08:30:06Z",
+          "newest": "2026-12-05T14:56:01Z"
         }
       },
       "samples": [
@@ -5263,6 +5303,41 @@
         },
         {
           "channel": "@Counter_Strike_Highlights",
+          "at": "2026-12-05T14:56",
+          "title": "LOSER IS OUT! <team> vs <team> - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
+        },
+        {
+          "channel": "@Counter_Strike_Highlights",
+          "at": "2026-12-05T14:10",
+          "title": "sh1ro WITH A BEAUTIFUL AWP TRIPLE! #pgl #MajorSingapore #cs2"
+        },
+        {
+          "channel": "@Counter_Strike_Highlights",
+          "at": "2026-12-05T14:04",
+          "title": "r1nkle crushes Team <team> hopes in a 1v2! #clutch  #pgl #MajorSingapore #cs2"
+        },
+        {
+          "channel": "@Counter_Strike_Highlights",
+          "at": "2026-12-05T14:03",
+          "title": "WINNER TO PLAYOFFS! G2 vs <team> - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
+        },
+        {
+          "channel": "@Counter_Strike_Highlights",
+          "at": "2026-12-05T13:54",
+          "title": "HeavyGod STOPS THE ENTIRE PUSH WITH ONE SPRAY! #pgl #MajorSingapore #cs2"
+        },
+        {
+          "channel": "@Counter_Strike_Highlights",
+          "at": "2026-12-05T13:25",
+          "title": "FULLY BLINDED and Still Lands the PERFECT AWP FLICK #pgl #MajorSingapore #cs2"
+        },
+        {
+          "channel": "@Counter_Strike_Highlights",
+          "at": "2026-12-05T12:57",
+          "title": "kyxsan DELIVERS a Captain's Clutch on the Force Buy #pgl #MajorSingapore #cs2"
+        },
+        {
+          "channel": "@Counter_Strike_Highlights",
           "at": "2026-12-05T11:27",
           "title": "karrigan LOSES IT After m0NESY Wins the Round #pgl #MajorSingapore #cs2"
         },
@@ -5275,41 +5350,6 @@
           "channel": "@Counter_Strike_Highlights",
           "at": "2026-12-05T10:57",
           "title": "Spinx SOLO DEFENDS B AND GETS THE QUAD KILL! #pgl #MajorSingapore #cs2"
-        },
-        {
-          "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-05T10:44",
-          "title": "LOSER IS OUT! <team> vs BB Team - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
-        },
-        {
-          "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-05T10:40",
-          "title": "xelex WINS THE CLOSEST 1v2 CLUTCH! #clutch #pgl #MajorSingapore #cs2"
-        },
-        {
-          "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-05T10:34",
-          "title": "b1t HOLDS the Site with Perfect Support from makazze #pgl #MajorSingapore #cs2"
-        },
-        {
-          "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-05T10:23",
-          "title": "Ax1Le SHUTS DOWN the entire push! #pgl #MajorSingapore #cs2"
-        },
-        {
-          "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-05T10:02",
-          "title": "flameZ hits the MOST RANDOM shot ever #pgl #MajorSingapore #cs2"
-        },
-        {
-          "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-05T09:17",
-          "title": "iM wipes the ENTIRE BB roster with a monstrous ACE #pgl #MajorSingapore #cs2"
-        },
-        {
-          "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-05T08:59",
-          "title": "makazze tried the WALLBANG but got WALLBANGED instead #pgl #MajorSingapore #cs2"
         }
       ]
     }
@@ -5422,7 +5462,9 @@
     "lp-a573b3f9bd": "-uk48ukFP7k",
     "lp-9fe58719e4": "67lLvqRCNd8",
     "lp-606767a6a6": "T6GQ1VmGHXQ",
-    "lp-73b4349b64": "lfy-EYWSD88"
+    "lp-73b4349b64": "lfy-EYWSD88",
+    "lp-17be4ee0be": "M9Tp-EirGbg",
+    "lp-b6a10050d0": "beTQMNNb-cE"
   },
   "teamLogos": {
     "lp-fut-esports": {
