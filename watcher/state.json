@@ -54,7 +54,7 @@
       "result": "13 matches, 33 map videos"
     },
     "PGL/2026/Singapore": {
-      "revid": 3478920,
+      "revid": 3478987,
       "subpages": [
         "PGL/2026/Singapore/Stage 1",
         "PGL/2026/Singapore/Stage 2",
@@ -64,11 +64,11 @@
       "subRevids": {
         "PGL/2026/Singapore/Stage 1": 3476157,
         "PGL/2026/Singapore/Stage 2": 3477634,
-        "PGL/2026/Singapore/Stage 3": 3478922,
-        "PGL/2026/Singapore/Playoffs": 3478919
+        "PGL/2026/Singapore/Stage 3": 3479064,
+        "PGL/2026/Singapore/Playoffs": 3479077
       },
-      "fetchedAt": "2026-12-06T10:49:33.687Z",
-      "result": "101 matches, 176 map videos"
+      "fetchedAt": "2026-12-06T19:13:57.464Z",
+      "result": "103 matches, 185 map videos"
     },
     "BLAST/Bounty/2026/Summer": {
       "revid": 3454780,
@@ -3229,6 +3229,36 @@
       "ok": true,
       "seconds": 3867,
       "checkedAt": "2026-12-05T20:53:06.121Z"
+    },
+    "AsTFu71uOeo": {
+      "ok": true,
+      "seconds": 6193,
+      "checkedAt": "2026-12-06T19:13:57.464Z"
+    },
+    "7FpxyX0-UFU": {
+      "ok": true,
+      "seconds": 4529,
+      "checkedAt": "2026-12-06T19:13:57.464Z"
+    },
+    "6bWCEfKxYvA": {
+      "ok": true,
+      "seconds": 10058,
+      "checkedAt": "2026-12-06T19:13:57.464Z"
+    },
+    "o2JcrB9GrlE": {
+      "ok": true,
+      "seconds": 5723,
+      "checkedAt": "2026-12-06T19:13:57.464Z"
+    },
+    "o-WfBO-bdAM": {
+      "ok": true,
+      "seconds": 3071,
+      "checkedAt": "2026-12-06T19:13:57.464Z"
+    },
+    "0n_S4ey_ENM": {
+      "ok": true,
+      "seconds": 2999,
+      "checkedAt": "2026-12-06T19:13:57.464Z"
     }
   },
   "parserVersion": 6,
@@ -4985,7 +5015,7 @@
       "YaLLa Compass/2026/Summer",
       "YaLLa Compass/2026/UAE"
     ],
-    "checkedAt": "2026-12-06T02:15:54.012Z",
+    "checkedAt": "2026-12-06T19:13:57.464Z",
     "key": "{\"categories\":[\"Category:S-Tier Tournaments\"],\"from\":\"2026-06-01\",\"to\":\"2027-12-31\",\"exclude\":[\"FISSURE/\"]}"
   },
   "images": {
@@ -5238,13 +5268,13 @@
       "@pgl": "UU5jpxDZx4yoBo324pMQ91Ww",
       "@Counter_Strike_Highlights": "UU3y-TwdfrUfm7Iindvvxsjg"
     },
-    "checkedAt": "2026-12-06T10:49:33.687Z",
+    "checkedAt": "2026-12-06T19:13:57.464Z",
     "key": "{\"channels\":[\"@ESLCS\",\"@BLASTPremier\",\"@pgl\",\"@Counter_Strike_Highlights\"],\"everyHours\":3,\"pages\":4,\"firstPages\":10,\"anyTitle\":[\"@Counter_Strike_Highlights\"],\"aliases\":{\"lp-mouz\":[\"mousesports\"]},\"maxDaysAfter\":4,\"lookBackDays\":21}",
     "last": {
-      "matchesLookedFor": 37,
+      "matchesLookedFor": 41,
       "matchesFrom": "2026-11-24",
-      "matchesTo": "2026-12-06",
-      "found": 0,
+      "matchesTo": "2026-12-11",
+      "found": 2,
       "channels": {
         "@ESLCS": {
           "uploads": 200,
@@ -5262,13 +5292,13 @@
           "uploads": 200,
           "sayHighlights": 0,
           "oldest": "2026-03-15T10:15:02Z",
-          "newest": "2026-12-06T05:25:27Z"
+          "newest": "2026-12-06T16:33:34Z"
         },
         "@Counter_Strike_Highlights": {
           "uploads": 200,
-          "sayHighlights": 54,
-          "oldest": "2026-11-28T10:46:14Z",
-          "newest": "2026-12-06T09:42:55Z"
+          "sayHighlights": 52,
+          "oldest": "2026-11-28T13:48:48Z",
+          "newest": "2026-12-06T16:33:03Z"
         }
       },
       "samples": [
@@ -5324,53 +5354,53 @@
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-06T09:42",
-          "title": "WINNER TO PLAYOFFS! NiP vs <team> - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
+          "at": "2026-12-06T16:33",
+          "title": "WHAT A FILTHY FLICK FROM tN1R! #pgl #MajorSingapore #cs2"
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-06T09:14",
-          "title": "Krimbo SAVES THE ROUND! #clutch #pgl #MajorSingapore #cs2"
+          "at": "2026-12-06T16:22",
+          "title": "An UNREAL round from Team <team>! #pgl #MajorSingapore #cs2"
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-06T08:19",
-          "title": "ONE PUSH, FOUR KILLS! Krimbo DELIVERS! #pgl #MajorSingapore #cs2"
+          "at": "2026-12-06T16:11",
+          "title": "Best Moments of PGL Major Singapore 2026 Stage 3 | CS2"
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-06T07:42",
-          "title": "A 1v4 THAT dumau SOMEHOW TURNS INTO A WIN! #clutch #pgl #MajorSingapore #cs2"
+          "at": "2026-12-06T16:10",
+          "title": "Best Moments of PGL Major Singapore 2026 Stage 3 - in 3 min"
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-06T07:32",
-          "title": "try CALMLY CLOSES OUT THE 1v2! #clutch #pgl #MajorSingapore #cs2"
+          "at": "2026-12-06T15:23",
+          "title": "WINNER TO PLAYOFFS! <team> vs <team> - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-05T14:56",
-          "title": "LOSER IS OUT! <team> vs <team> - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
+          "at": "2026-12-06T15:10",
+          "title": "NOBODY CAN STOP donk! WHAT A ROUND! #ace #pgl #MajorSingapore #cs2"
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-05T14:10",
-          "title": "sh1ro WITH A BEAUTIFUL AWP TRIPLE! #pgl #MajorSingapore #cs2"
+          "at": "2026-12-06T14:56",
+          "title": "A CRUCIAL 1v2 FROM zont1x! #clutch #pgl #MajorSingapore #cs2"
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-05T14:04",
-          "title": "r1nkle crushes Team <team> hopes in a 1v2! #clutch  #pgl #MajorSingapore #cs2"
+          "at": "2026-12-06T14:02",
+          "title": "donk GOES ABSOLUTELY CRAZY! #pgl #MajorSingapore #cs2"
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-05T14:03",
-          "title": "WINNER TO PLAYOFFS! G2 vs <team> - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
+          "at": "2026-12-06T13:11",
+          "title": "They JUST HANDED PR THE 1v2! #clutch #pgl #MajorSingapore #cs2"
         },
         {
           "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-05T13:54",
-          "title": "HeavyGod STOPS THE ENTIRE PUSH WITH ONE SPRAY! #pgl #MajorSingapore #cs2"
+          "at": "2026-12-06T12:56",
+          "title": "donk TURNS MID INTO A KILLING ZONE! #pgl #MajorSingapore #cs2"
         }
       ]
     }
@@ -5485,7 +5515,9 @@
     "lp-606767a6a6": "T6GQ1VmGHXQ",
     "lp-73b4349b64": "lfy-EYWSD88",
     "lp-17be4ee0be": "M9Tp-EirGbg",
-    "lp-b6a10050d0": "beTQMNNb-cE"
+    "lp-b6a10050d0": "beTQMNNb-cE",
+    "lp-39a4df6801": "0n_S4ey_ENM",
+    "lp-e7039433df": "o-WfBO-bdAM"
   },
   "teamLogos": {
     "lp-fut-esports": {
