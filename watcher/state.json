@@ -286,6 +286,13 @@
       "subRevids": {},
       "fetchedAt": "2026-11-10T17:50:15.338Z",
       "result": "coming up, no matches drawn yet"
+    },
+    "Intel Extreme Masters/2027/Beijing": {
+      "revid": 3478811,
+      "subpages": [],
+      "subRevids": {},
+      "fetchedAt": "2026-12-06T02:15:54.012Z",
+      "result": "coming up, no matches drawn yet"
     }
   },
   "resolved": {
@@ -4461,6 +4468,11 @@
         "name": "PGL Ulaanbaatar 2027",
         "sdate": "2027-04-16",
         "edate": "2027-04-25"
+      },
+      "Intel Extreme Masters/2027/Beijing": {
+        "name": "Intel Extreme Masters Beijing 2027",
+        "sdate": "2027-11-01",
+        "edate": "2027-11-07"
       }
     },
     "titles": [
@@ -4801,6 +4813,7 @@
       "Intel Extreme Masters/2026/Cologne",
       "Intel Extreme Masters/2026/Kraków",
       "Intel Extreme Masters/2026/Rio",
+      "Intel Extreme Masters/2027/Beijing",
       "Intel Extreme Masters/2027/Brazil",
       "Intel Extreme Masters/2027/Cologne",
       "Intel Extreme Masters/2027/Kraków",
@@ -4972,7 +4985,7 @@
       "YaLLa Compass/2026/Summer",
       "YaLLa Compass/2026/UAE"
     ],
-    "checkedAt": "2026-12-05T12:35:36.233Z",
+    "checkedAt": "2026-12-06T02:15:54.012Z",
     "key": "{\"categories\":[\"Category:S-Tier Tournaments\"],\"from\":\"2026-06-01\",\"to\":\"2027-12-31\",\"exclude\":[\"FISSURE/\"]}"
   },
   "images": {
@@ -5207,6 +5220,14 @@
     "pgl-ulaanbaatar-2027": {
       "file": "PGL allmode.png",
       "saved": "pgl-ulaanbaatar-2027.png"
+    },
+    "intel-extreme-masters-beijing-2027": {
+      "file": "Intel Extreme Masters 2022 lightmode.png",
+      "saved": "intel-extreme-masters-beijing-2027.png"
+    },
+    "intel-extreme-masters-beijing-2027-dark": {
+      "file": "Intel Extreme Masters 2022 darkmode.png",
+      "saved": "intel-extreme-masters-beijing-2027-dark.png"
     }
   },
   "buildVersion": 3,
@@ -5217,13 +5238,13 @@
       "@pgl": "UU5jpxDZx4yoBo324pMQ91Ww",
       "@Counter_Strike_Highlights": "UU3y-TwdfrUfm7Iindvvxsjg"
     },
-    "checkedAt": "2026-12-05T20:53:06.121Z",
+    "checkedAt": "2026-12-06T02:15:54.012Z",
     "key": "{\"channels\":[\"@ESLCS\",\"@BLASTPremier\",\"@pgl\",\"@Counter_Strike_Highlights\"],\"everyHours\":3,\"pages\":4,\"firstPages\":10,\"anyTitle\":[\"@Counter_Strike_Highlights\"],\"aliases\":{\"lp-mouz\":[\"mousesports\"]},\"maxDaysAfter\":4,\"lookBackDays\":21}",
     "last": {
-      "matchesLookedFor": 39,
+      "matchesLookedFor": 37,
       "matchesFrom": "2026-11-24",
       "matchesTo": "2026-12-06",
-      "found": 2,
+      "found": 0,
       "channels": {
         "@ESLCS": {
           "uploads": 200,

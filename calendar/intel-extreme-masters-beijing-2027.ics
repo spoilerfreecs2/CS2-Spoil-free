@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Live Again CS//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Intel Extreme Masters Beijing 2027 (spoiler-free)
+X-WR-CALDESC:When each day is ready to watch. No teams\, no results.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:intel-extreme-masters-beijing-2027-20271101@cs2-spoiler-free
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Intel Extreme Masters Beijing 2027: Monday’s matches ready to wat
+ ch
+DESCRIPTION:Videos from Monday’s matches of Intel Extreme Masters Beijing
+  2027 should be up by now. Watch spoiler-free: https://spoilerfreecs2.gith
+ ub.io/CS2-Spoil-free/#/t/intel-extreme-masters-beijing-2027
+URL:https://spoilerfreecs2.github.io/CS2-Spoil-free/#/t/intel-extreme-maste
+ rs-beijing-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Intel Extreme Masters Beijing 2027 is ready to watch
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:intel-extreme-masters-beijing-2027-20271107@cs2-spoiler-free
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Intel Extreme Masters Beijing 2027: final day ready to watch
+DESCRIPTION:Videos from the final day of Intel Extreme Masters Beijing 2027
+  should be up by now. Watch spoiler-free: https://spoilerfreecs2.github.io
+ /CS2-Spoil-free/#/t/intel-extreme-masters-beijing-2027
+URL:https://spoilerfreecs2.github.io/CS2-Spoil-free/#/t/intel-extreme-maste
+ rs-beijing-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Intel Extreme Masters Beijing 2027 is ready to watch
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
