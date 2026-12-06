@@ -54,21 +54,21 @@
       "result": "13 matches, 33 map videos"
     },
     "PGL/2026/Singapore": {
-      "revid": 3478697,
+      "revid": 3478920,
       "subpages": [
         "PGL/2026/Singapore/Stage 1",
-        "PGL/2026/Singapore/Stage 3",
         "PGL/2026/Singapore/Stage 2",
+        "PGL/2026/Singapore/Stage 3",
         "PGL/2026/Singapore/Playoffs"
       ],
       "subRevids": {
         "PGL/2026/Singapore/Stage 1": 3476157,
-        "PGL/2026/Singapore/Stage 3": 3478791,
         "PGL/2026/Singapore/Stage 2": 3477634,
-        "PGL/2026/Singapore/Playoffs": 3473943
+        "PGL/2026/Singapore/Stage 3": 3478922,
+        "PGL/2026/Singapore/Playoffs": 3478919
       },
-      "fetchedAt": "2026-12-05T20:53:06.121Z",
-      "result": "99 matches, 176 map videos"
+      "fetchedAt": "2026-12-06T10:49:33.687Z",
+      "result": "101 matches, 176 map videos"
     },
     "BLAST/Bounty/2026/Summer": {
       "revid": 3454780,
@@ -5238,7 +5238,7 @@
       "@pgl": "UU5jpxDZx4yoBo324pMQ91Ww",
       "@Counter_Strike_Highlights": "UU3y-TwdfrUfm7Iindvvxsjg"
     },
-    "checkedAt": "2026-12-06T02:15:54.012Z",
+    "checkedAt": "2026-12-06T10:49:33.687Z",
     "key": "{\"channels\":[\"@ESLCS\",\"@BLASTPremier\",\"@pgl\",\"@Counter_Strike_Highlights\"],\"everyHours\":3,\"pages\":4,\"firstPages\":10,\"anyTitle\":[\"@Counter_Strike_Highlights\"],\"aliases\":{\"lp-mouz\":[\"mousesports\"]},\"maxDaysAfter\":4,\"lookBackDays\":21}",
     "last": {
       "matchesLookedFor": 37,
@@ -5261,14 +5261,14 @@
         "@pgl": {
           "uploads": 200,
           "sayHighlights": 0,
-          "oldest": "2026-03-15T08:42:09Z",
-          "newest": "2026-12-05T15:29:48Z"
+          "oldest": "2026-03-15T10:15:02Z",
+          "newest": "2026-12-06T05:25:27Z"
         },
         "@Counter_Strike_Highlights": {
           "uploads": 200,
-          "sayHighlights": 56,
-          "oldest": "2026-11-28T08:30:06Z",
-          "newest": "2026-12-05T14:56:01Z"
+          "sayHighlights": 54,
+          "oldest": "2026-11-28T10:46:14Z",
+          "newest": "2026-12-06T09:42:55Z"
         }
       },
       "samples": [
@@ -5324,6 +5324,31 @@
         },
         {
           "channel": "@Counter_Strike_Highlights",
+          "at": "2026-12-06T09:42",
+          "title": "WINNER TO PLAYOFFS! NiP vs <team> - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
+        },
+        {
+          "channel": "@Counter_Strike_Highlights",
+          "at": "2026-12-06T09:14",
+          "title": "Krimbo SAVES THE ROUND! #clutch #pgl #MajorSingapore #cs2"
+        },
+        {
+          "channel": "@Counter_Strike_Highlights",
+          "at": "2026-12-06T08:19",
+          "title": "ONE PUSH, FOUR KILLS! Krimbo DELIVERS! #pgl #MajorSingapore #cs2"
+        },
+        {
+          "channel": "@Counter_Strike_Highlights",
+          "at": "2026-12-06T07:42",
+          "title": "A 1v4 THAT dumau SOMEHOW TURNS INTO A WIN! #clutch #pgl #MajorSingapore #cs2"
+        },
+        {
+          "channel": "@Counter_Strike_Highlights",
+          "at": "2026-12-06T07:32",
+          "title": "try CALMLY CLOSES OUT THE 1v2! #clutch #pgl #MajorSingapore #cs2"
+        },
+        {
+          "channel": "@Counter_Strike_Highlights",
           "at": "2026-12-05T14:56",
           "title": "LOSER IS OUT! <team> vs <team> - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
         },
@@ -5346,31 +5371,6 @@
           "channel": "@Counter_Strike_Highlights",
           "at": "2026-12-05T13:54",
           "title": "HeavyGod STOPS THE ENTIRE PUSH WITH ONE SPRAY! #pgl #MajorSingapore #cs2"
-        },
-        {
-          "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-05T13:25",
-          "title": "FULLY BLINDED and Still Lands the PERFECT AWP FLICK #pgl #MajorSingapore #cs2"
-        },
-        {
-          "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-05T12:57",
-          "title": "kyxsan DELIVERS a Captain's Clutch on the Force Buy #pgl #MajorSingapore #cs2"
-        },
-        {
-          "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-05T11:27",
-          "title": "karrigan LOSES IT After m0NESY Wins the Round #pgl #MajorSingapore #cs2"
-        },
-        {
-          "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-05T11:09",
-          "title": "WINNER TO PLAYOFFS! The One vs <team> - HIGHLIGHTS - PGL Major Singapore 2026 - Stage 3 | CS2"
-        },
-        {
-          "channel": "@Counter_Strike_Highlights",
-          "at": "2026-12-05T10:57",
-          "title": "Spinx SOLO DEFENDS B AND GETS THE QUAD KILL! #pgl #MajorSingapore #cs2"
         }
       ]
     }
