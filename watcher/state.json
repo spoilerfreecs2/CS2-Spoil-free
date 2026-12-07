@@ -57,17 +57,17 @@
       "revid": 3478987,
       "subpages": [
         "PGL/2026/Singapore/Stage 1",
+        "PGL/2026/Singapore/Playoffs",
         "PGL/2026/Singapore/Stage 2",
-        "PGL/2026/Singapore/Stage 3",
-        "PGL/2026/Singapore/Playoffs"
+        "PGL/2026/Singapore/Stage 3"
       ],
       "subRevids": {
-        "PGL/2026/Singapore/Stage 1": 3476157,
+        "PGL/2026/Singapore/Stage 1": 3479208,
+        "PGL/2026/Singapore/Playoffs": 3479077,
         "PGL/2026/Singapore/Stage 2": 3477634,
-        "PGL/2026/Singapore/Stage 3": 3479064,
-        "PGL/2026/Singapore/Playoffs": 3479077
+        "PGL/2026/Singapore/Stage 3": 3479064
       },
-      "fetchedAt": "2026-12-06T19:13:57.464Z",
+      "fetchedAt": "2026-12-07T10:29:11.041Z",
       "result": "103 matches, 185 map videos"
     },
     "BLAST/Bounty/2026/Summer": {
@@ -5015,7 +5015,7 @@
       "YaLLa Compass/2026/Summer",
       "YaLLa Compass/2026/UAE"
     ],
-    "checkedAt": "2026-12-06T19:13:57.464Z",
+    "checkedAt": "2026-12-07T10:29:11.041Z",
     "key": "{\"categories\":[\"Category:S-Tier Tournaments\"],\"from\":\"2026-06-01\",\"to\":\"2027-12-31\",\"exclude\":[\"FISSURE/\"]}"
   },
   "images": {
@@ -5268,7 +5268,7 @@
       "@pgl": "UU5jpxDZx4yoBo324pMQ91Ww",
       "@Counter_Strike_Highlights": "UU3y-TwdfrUfm7Iindvvxsjg"
     },
-    "checkedAt": "2026-12-07T01:28:04.229Z",
+    "checkedAt": "2026-12-07T10:29:11.041Z",
     "key": "{\"channels\":[\"@ESLCS\",\"@BLASTPremier\",\"@pgl\",\"@Counter_Strike_Highlights\"],\"everyHours\":3,\"pages\":4,\"firstPages\":10,\"anyTitle\":[\"@Counter_Strike_Highlights\"],\"aliases\":{\"lp-mouz\":[\"mousesports\"]},\"maxDaysAfter\":4,\"lookBackDays\":21}",
     "last": {
       "matchesLookedFor": 39,
