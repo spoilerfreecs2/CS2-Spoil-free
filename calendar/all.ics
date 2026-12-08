@@ -153,36 +153,36 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pgl-october-2027-20271008@cs2-spoiler-free
+UID:pgl-singapore-2027-20271009@cs2-spoiler-free
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20271009
-DTEND;VALUE=DATE:20271010
-SUMMARY:PGL October 2027: Friday’s matches ready to watch
-DESCRIPTION:Videos from Friday’s matches of PGL October 2027 should be up
-  by now. Watch spoiler-free: https://spoilerfreecs2.github.io/CS2-Spoil-fr
- ee/#/t/pgl-october-2027
-URL:https://spoilerfreecs2.github.io/CS2-Spoil-free/#/t/pgl-october-2027
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:PGL Singapore 2027: Saturday’s matches ready to watch
+DESCRIPTION:Videos from Saturday’s matches of PGL Singapore 2027 should b
+ e up by now. Watch spoiler-free: https://spoilerfreecs2.github.io/CS2-Spoi
+ l-free/#/t/pgl-singapore-2027
+URL:https://spoilerfreecs2.github.io/CS2-Spoil-free/#/t/pgl-singapore-2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:PGL October 2027 is ready to watch
+DESCRIPTION:PGL Singapore 2027 is ready to watch
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pgl-october-2027-20271017@cs2-spoiler-free
+UID:pgl-singapore-2027-20271017@cs2-spoiler-free
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271019
-SUMMARY:PGL October 2027: final day ready to watch
-DESCRIPTION:Videos from the final day of PGL October 2027 should be up by n
- ow. Watch spoiler-free: https://spoilerfreecs2.github.io/CS2-Spoil-free/#/
- t/pgl-october-2027
-URL:https://spoilerfreecs2.github.io/CS2-Spoil-free/#/t/pgl-october-2027
+SUMMARY:PGL Singapore 2027: final day ready to watch
+DESCRIPTION:Videos from the final day of PGL Singapore 2027 should be up by
+  now. Watch spoiler-free: https://spoilerfreecs2.github.io/CS2-Spoil-free/
+ #/t/pgl-singapore-2027
+URL:https://spoilerfreecs2.github.io/CS2-Spoil-free/#/t/pgl-singapore-2027
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:PGL October 2027 is ready to watch
+DESCRIPTION:PGL Singapore 2027 is ready to watch
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT
@@ -619,6 +619,40 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:pgl-odz-2027-20270320@cs2-spoiler-free
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:PGL Łódź 2027: Saturday’s matches ready to watch
+DESCRIPTION:Videos from Saturday’s matches of PGL Łódź 2027 should be 
+ up by now. Watch spoiler-free: https://spoilerfreecs2.github.io/CS2-Spoil-
+ free/#/t/pgl-odz-2027
+URL:https://spoilerfreecs2.github.io/CS2-Spoil-free/#/t/pgl-odz-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PGL Łódź 2027 is ready to watch
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pgl-odz-2027-20270328@cs2-spoiler-free
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:PGL Łódź 2027: final day ready to watch
+DESCRIPTION:Videos from the final day of PGL Łódź 2027 should be up by n
+ ow. Watch spoiler-free: https://spoilerfreecs2.github.io/CS2-Spoil-free/#/
+ t/pgl-odz-2027
+URL:https://spoilerfreecs2.github.io/CS2-Spoil-free/#/t/pgl-odz-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PGL Łódź 2027 is ready to watch
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:blast-open-spring-2027-20270319@cs2-spoiler-free
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270320
@@ -651,40 +685,6 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:BLAST Open Spring 2027 is ready to watch
-TRIGGER:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pgl-odz-2027-20270318@cs2-spoiler-free
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270320
-SUMMARY:PGL Łódź 2027: Thursday’s matches ready to watch
-DESCRIPTION:Videos from Thursday’s matches of PGL Łódź 2027 should be 
- up by now. Watch spoiler-free: https://spoilerfreecs2.github.io/CS2-Spoil-
- free/#/t/pgl-odz-2027
-URL:https://spoilerfreecs2.github.io/CS2-Spoil-free/#/t/pgl-odz-2027
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:PGL Łódź 2027 is ready to watch
-TRIGGER:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pgl-odz-2027-20270328@cs2-spoiler-free
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270329
-DTEND;VALUE=DATE:20270330
-SUMMARY:PGL Łódź 2027: final day ready to watch
-DESCRIPTION:Videos from the final day of PGL Łódź 2027 should be up by n
- ow. Watch spoiler-free: https://spoilerfreecs2.github.io/CS2-Spoil-free/#/
- t/pgl-odz-2027
-URL:https://spoilerfreecs2.github.io/CS2-Spoil-free/#/t/pgl-odz-2027
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:PGL Łódź 2027 is ready to watch
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT
@@ -725,12 +725,12 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:pgl-cluj-napoca-2027-20270211@cs2-spoiler-free
+UID:pgl-cluj-napoca-2027-20270213@cs2-spoiler-free
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
-SUMMARY:PGL Cluj-Napoca 2027: Thursday’s matches ready to watch
-DESCRIPTION:Videos from Thursday’s matches of PGL Cluj-Napoca 2027 should
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:PGL Cluj-Napoca 2027: Saturday’s matches ready to watch
+DESCRIPTION:Videos from Saturday’s matches of PGL Cluj-Napoca 2027 should
   be up by now. Watch spoiler-free: https://spoilerfreecs2.github.io/CS2-Sp
  oil-free/#/t/pgl-cluj-napoca-2027
 URL:https://spoilerfreecs2.github.io/CS2-Spoil-free/#/t/pgl-cluj-napoca-202

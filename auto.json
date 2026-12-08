@@ -87,14 +87,14 @@
       "logoDark": "images/auto/starladder-starseries-fall-2027-dark.png"
     },
     {
-      "id": "pgl-october-2027",
-      "name": "PGL October 2027",
-      "page": "PGL/2027/October",
+      "id": "pgl-singapore-2027",
+      "name": "PGL Singapore 2027",
+      "page": "PGL/2027/Singapore",
       "year": "2027",
-      "sdate": "2027-10-08",
+      "sdate": "2027-10-09",
       "edate": "2027-10-17",
-      "dates": "8–17 October 2027",
-      "location": "World",
+      "dates": "9–17 October 2027",
+      "location": "Kallang, Singapore",
       "teamsText": "16 teams",
       "tier": "S",
       "major": false,
@@ -104,7 +104,7 @@
       "days": [],
       "art": "",
       "trophy": "",
-      "logo": "images/auto/pgl-october-2027.png",
+      "logo": "images/auto/pgl-singapore-2027.png",
       "logoDark": ""
     },
     {
@@ -360,6 +360,27 @@
       "logoDark": "images/auto/intel-extreme-masters-usa-2027-dark.png"
     },
     {
+      "id": "pgl-odz-2027",
+      "name": "PGL Łódź 2027",
+      "page": "PGL/2027/Łódź",
+      "year": "2027",
+      "sdate": "2027-03-20",
+      "edate": "2027-03-28",
+      "dates": "20–28 March 2027",
+      "location": "Łódź, Poland",
+      "teamsText": "16 teams",
+      "tier": "S",
+      "major": false,
+      "prize": "$1,000,000",
+      "image": "PGL allmode.png",
+      "imageDark": "",
+      "days": [],
+      "art": "",
+      "trophy": "",
+      "logo": "images/auto/pgl-odz-2027.png",
+      "logoDark": ""
+    },
+    {
       "id": "blast-open-spring-2027",
       "name": "BLAST Open Spring 2027",
       "page": "BLAST/Open/2027/Spring",
@@ -379,27 +400,6 @@
       "trophy": "",
       "logo": "images/auto/blast-open-spring-2027.png",
       "logoDark": "images/auto/blast-open-spring-2027-dark.png"
-    },
-    {
-      "id": "pgl-odz-2027",
-      "name": "PGL Łódź 2027",
-      "page": "PGL/2027/Łódź",
-      "year": "2027",
-      "sdate": "2027-03-18",
-      "edate": "2027-03-28",
-      "dates": "18–28 March 2027",
-      "location": "Łódź, Poland",
-      "teamsText": "16 teams",
-      "tier": "S",
-      "major": false,
-      "prize": "$1,000,000",
-      "image": "PGL allmode.png",
-      "imageDark": "",
-      "days": [],
-      "art": "",
-      "trophy": "",
-      "logo": "images/auto/pgl-odz-2027.png",
-      "logoDark": ""
     },
     {
       "id": "esl-pro-league-season-25",
@@ -427,9 +427,9 @@
       "name": "PGL Cluj-Napoca 2027",
       "page": "PGL/2027/Cluj-Napoca",
       "year": "2027",
-      "sdate": "2027-02-11",
+      "sdate": "2027-02-13",
       "edate": "2027-02-21",
-      "dates": "11–21 February 2027",
+      "dates": "13–21 February 2027",
       "location": "Cluj-Napoca, Romania",
       "teamsText": "16 teams",
       "tier": "S",
@@ -17224,22 +17224,22 @@
     "lp-39a4df6801": {
       "maps": [
         {
-          "video": "",
-          "start": "",
-          "end": "",
+          "video": "https://youtu.be/cCP74Fpo9Qg",
+          "start": "36",
+          "end": "2798",
           "name": "Ancient",
           "notPlayed": false
         },
         {
-          "video": "",
-          "start": "",
-          "end": "",
+          "video": "https://youtu.be/cCP74Fpo9Qg",
+          "start": "2798",
+          "end": "4702",
           "name": "Mirage",
           "notPlayed": false
         },
         {
-          "video": "",
-          "start": "",
+          "video": "https://youtu.be/cCP74Fpo9Qg",
+          "start": "4702",
           "end": "",
           "name": "Dust II",
           "notPlayed": false
@@ -17348,6 +17348,6 @@
       ]
     }
   },
-  "updatedAt": "2026-12-07T10:29:11.041Z",
+  "updatedAt": "2026-12-07T23:59:57.282Z",
   "featured": "pgl-major-singapore-2026"
 }

@@ -8,12 +8,12 @@ X-WR-CALDESC:When each day is ready to watch. No teams\, no results.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:pgl-odz-2027-20270318@cs2-spoiler-free
+UID:pgl-odz-2027-20270320@cs2-spoiler-free
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270320
-SUMMARY:PGL Łódź 2027: Thursday’s matches ready to watch
-DESCRIPTION:Videos from Thursday’s matches of PGL Łódź 2027 should be 
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:PGL Łódź 2027: Saturday’s matches ready to watch
+DESCRIPTION:Videos from Saturday’s matches of PGL Łódź 2027 should be 
  up by now. Watch spoiler-free: https://spoilerfreecs2.github.io/CS2-Spoil-
  free/#/t/pgl-odz-2027
 URL:https://spoilerfreecs2.github.io/CS2-Spoil-free/#/t/pgl-odz-2027

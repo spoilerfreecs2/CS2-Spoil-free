@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Live Again CS//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PGL Singapore 2027 (spoiler-free)
+X-WR-CALDESC:When each day is ready to watch. No teams\, no results.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:pgl-singapore-2027-20271009@cs2-spoiler-free
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:PGL Singapore 2027: Saturday’s matches ready to watch
+DESCRIPTION:Videos from Saturday’s matches of PGL Singapore 2027 should b
+ e up by now. Watch spoiler-free: https://spoilerfreecs2.github.io/CS2-Spoi
+ l-free/#/t/pgl-singapore-2027
+URL:https://spoilerfreecs2.github.io/CS2-Spoil-free/#/t/pgl-singapore-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PGL Singapore 2027 is ready to watch
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:pgl-singapore-2027-20271017@cs2-spoiler-free
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:PGL Singapore 2027: final day ready to watch
+DESCRIPTION:Videos from the final day of PGL Singapore 2027 should be up by
+  now. Watch spoiler-free: https://spoilerfreecs2.github.io/CS2-Spoil-free/
+ #/t/pgl-singapore-2027
+URL:https://spoilerfreecs2.github.io/CS2-Spoil-free/#/t/pgl-singapore-2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PGL Singapore 2027 is ready to watch
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

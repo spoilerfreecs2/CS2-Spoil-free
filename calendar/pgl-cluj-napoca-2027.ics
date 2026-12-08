@@ -8,12 +8,12 @@ X-WR-CALDESC:When each day is ready to watch. No teams\, no results.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:pgl-cluj-napoca-2027-20270211@cs2-spoiler-free
+UID:pgl-cluj-napoca-2027-20270213@cs2-spoiler-free
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
-SUMMARY:PGL Cluj-Napoca 2027: Thursday’s matches ready to watch
-DESCRIPTION:Videos from Thursday’s matches of PGL Cluj-Napoca 2027 should
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:PGL Cluj-Napoca 2027: Saturday’s matches ready to watch
+DESCRIPTION:Videos from Saturday’s matches of PGL Cluj-Napoca 2027 should
   be up by now. Watch spoiler-free: https://spoilerfreecs2.github.io/CS2-Sp
  oil-free/#/t/pgl-cluj-napoca-2027
 URL:https://spoilerfreecs2.github.io/CS2-Spoil-free/#/t/pgl-cluj-napoca-202

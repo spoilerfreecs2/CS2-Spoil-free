@@ -54,21 +54,21 @@
       "result": "13 matches, 33 map videos"
     },
     "PGL/2026/Singapore": {
-      "revid": 3478987,
+      "revid": 3479363,
       "subpages": [
-        "PGL/2026/Singapore/Stage 1",
         "PGL/2026/Singapore/Playoffs",
         "PGL/2026/Singapore/Stage 2",
-        "PGL/2026/Singapore/Stage 3"
+        "PGL/2026/Singapore/Stage 3",
+        "PGL/2026/Singapore/Stage 1"
       ],
       "subRevids": {
-        "PGL/2026/Singapore/Stage 1": 3479208,
         "PGL/2026/Singapore/Playoffs": 3479077,
         "PGL/2026/Singapore/Stage 2": 3477634,
-        "PGL/2026/Singapore/Stage 3": 3479064
+        "PGL/2026/Singapore/Stage 3": 3479329,
+        "PGL/2026/Singapore/Stage 1": 3479208
       },
-      "fetchedAt": "2026-12-07T10:29:11.041Z",
-      "result": "103 matches, 185 map videos"
+      "fetchedAt": "2026-12-07T23:59:57.282Z",
+      "result": "103 matches, 188 map videos"
     },
     "BLAST/Bounty/2026/Summer": {
       "revid": 3454780,
@@ -204,38 +204,31 @@
       "result": "no matches, not on the site"
     },
     "PGL/2027/Bucharest": {
-      "revid": 3472810,
+      "revid": 3479338,
       "subpages": [],
       "subRevids": {},
-      "fetchedAt": "2026-11-21T21:05:24.940Z",
+      "fetchedAt": "2026-12-07T23:59:57.282Z",
       "result": "coming up, no matches drawn yet"
     },
     "PGL/2027/Cluj-Napoca": {
-      "revid": 3471874,
+      "revid": 3479342,
       "subpages": [],
       "subRevids": {},
-      "fetchedAt": "2026-11-18T19:33:45.969Z",
-      "result": "coming up, no matches drawn yet"
-    },
-    "PGL/2027/October": {
-      "revid": 3468699,
-      "subpages": [],
-      "subRevids": {},
-      "fetchedAt": "2026-11-10T14:57:23.736Z",
+      "fetchedAt": "2026-12-07T23:59:57.282Z",
       "result": "coming up, no matches drawn yet"
     },
     "PGL/2027/September": {
-      "revid": 3468697,
+      "revid": 3479349,
       "subpages": [],
       "subRevids": {},
-      "fetchedAt": "2026-11-10T14:57:23.736Z",
+      "fetchedAt": "2026-12-07T23:59:57.282Z",
       "result": "coming up, no matches drawn yet"
     },
     "PGL/2027/Łódź": {
-      "revid": 3468694,
+      "revid": 3479345,
       "subpages": [],
       "subRevids": {},
-      "fetchedAt": "2026-11-10T14:57:23.736Z",
+      "fetchedAt": "2026-12-07T23:59:57.282Z",
       "result": "coming up, no matches drawn yet"
     },
     "Perfect World/Major/2027/Shanghai": {
@@ -292,6 +285,13 @@
       "subpages": [],
       "subRevids": {},
       "fetchedAt": "2026-12-06T02:15:54.012Z",
+      "result": "coming up, no matches drawn yet"
+    },
+    "PGL/2027/Singapore": {
+      "revid": 3479348,
+      "subpages": [],
+      "subRevids": {},
+      "fetchedAt": "2026-12-07T23:59:57.282Z",
       "result": "coming up, no matches drawn yet"
     }
   },
@@ -3259,6 +3259,11 @@
       "ok": true,
       "seconds": 2999,
       "checkedAt": "2026-12-06T19:13:57.464Z"
+    },
+    "cCP74Fpo9Qg": {
+      "ok": true,
+      "seconds": 7745,
+      "checkedAt": "2026-12-07T23:59:57.282Z"
     }
   },
   "parserVersion": 6,
@@ -4503,6 +4508,11 @@
         "name": "Intel Extreme Masters Beijing 2027",
         "sdate": "2027-11-01",
         "edate": "2027-11-07"
+      },
+      "PGL/2027/Singapore": {
+        "name": "PGL Singapore 2027",
+        "sdate": "2027-10-09",
+        "edate": "2027-10-17"
       }
     },
     "titles": [
@@ -4932,8 +4942,8 @@
       "PGL/2026/Summer",
       "PGL/2027/Bucharest",
       "PGL/2027/Cluj-Napoca",
-      "PGL/2027/October",
       "PGL/2027/September",
+      "PGL/2027/Singapore",
       "PGL/2027/Ulaanbaatar",
       "PGL/2027/Łódź",
       "PGL/2028/April",
@@ -5015,7 +5025,7 @@
       "YaLLa Compass/2026/Summer",
       "YaLLa Compass/2026/UAE"
     ],
-    "checkedAt": "2026-12-07T10:29:11.041Z",
+    "checkedAt": "2026-12-07T23:59:57.282Z",
     "key": "{\"categories\":[\"Category:S-Tier Tournaments\"],\"from\":\"2026-06-01\",\"to\":\"2027-12-31\",\"exclude\":[\"FISSURE/\"]}"
   },
   "images": {
@@ -5082,10 +5092,6 @@
     "starladder-starseries-fall-2027-dark": {
       "file": "StarLadder StarSeries darkmode.png",
       "saved": "starladder-starseries-fall-2027-dark.png"
-    },
-    "pgl-october-2027": {
-      "file": "PGL allmode.png",
-      "saved": "pgl-october-2027.png"
     },
     "pgl-september-2027": {
       "file": "PGL allmode.png",
@@ -5258,6 +5264,10 @@
     "intel-extreme-masters-beijing-2027-dark": {
       "file": "Intel Extreme Masters 2022 darkmode.png",
       "saved": "intel-extreme-masters-beijing-2027-dark.png"
+    },
+    "pgl-singapore-2027": {
+      "file": "PGL allmode.png",
+      "saved": "pgl-singapore-2027.png"
     }
   },
   "buildVersion": 3,
@@ -5268,7 +5278,7 @@
       "@pgl": "UU5jpxDZx4yoBo324pMQ91Ww",
       "@Counter_Strike_Highlights": "UU3y-TwdfrUfm7Iindvvxsjg"
     },
-    "checkedAt": "2026-12-07T10:29:11.041Z",
+    "checkedAt": "2026-12-07T23:59:57.282Z",
     "key": "{\"channels\":[\"@ESLCS\",\"@BLASTPremier\",\"@pgl\",\"@Counter_Strike_Highlights\"],\"everyHours\":3,\"pages\":4,\"firstPages\":10,\"anyTitle\":[\"@Counter_Strike_Highlights\"],\"aliases\":{\"lp-mouz\":[\"mousesports\"]},\"maxDaysAfter\":4,\"lookBackDays\":21}",
     "last": {
       "matchesLookedFor": 39,
@@ -5279,14 +5289,14 @@
         "@ESLCS": {
           "uploads": 200,
           "sayHighlights": 0,
-          "oldest": "2026-10-06T16:04:58Z",
-          "newest": "2026-12-05T20:46:40Z"
+          "oldest": "2026-10-06T20:21:45Z",
+          "newest": "2026-12-07T12:03:07Z"
         },
         "@BLASTPremier": {
           "uploads": 200,
           "sayHighlights": 11,
-          "oldest": "2026-08-30T20:07:00Z",
-          "newest": "2026-12-05T09:00:13Z"
+          "oldest": "2026-08-30T21:37:27Z",
+          "newest": "2026-12-07T11:00:40Z"
         },
         "@pgl": {
           "uploads": 200,
