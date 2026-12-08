@@ -1923,27 +1923,27 @@
     "1iYkGc7TQJ8": {
       "ok": true,
       "seconds": 9212,
-      "checkedAt": "2026-11-24T20:50:52.898Z"
+      "checkedAt": "2026-12-08T22:19:41.259Z"
     },
     "K7pG-3Vgyts": {
       "ok": true,
       "seconds": 4454,
-      "checkedAt": "2026-11-24T20:50:52.898Z"
+      "checkedAt": "2026-12-08T22:19:41.259Z"
     },
     "pOL5mZrMbm8": {
       "ok": true,
       "seconds": 5775,
-      "checkedAt": "2026-11-24T20:50:52.898Z"
+      "checkedAt": "2026-12-08T22:19:41.259Z"
     },
     "urtM5q6WVYo": {
       "ok": true,
       "seconds": 8561,
-      "checkedAt": "2026-11-24T20:50:52.898Z"
+      "checkedAt": "2026-12-08T22:19:41.259Z"
     },
     "0GbSsxAXFoM": {
       "ok": true,
       "seconds": 4054,
-      "checkedAt": "2026-11-24T20:50:52.898Z"
+      "checkedAt": "2026-12-08T22:19:41.259Z"
     },
     "c_fWIKhjYsg": {
       "ok": true,
@@ -2518,67 +2518,67 @@
     "RduM9Yjydlg": {
       "ok": true,
       "seconds": 2697,
-      "checkedAt": "2026-11-24T20:50:52.898Z"
+      "checkedAt": "2026-12-08T22:19:41.259Z"
     },
     "wNIDbCmvoNI": {
       "ok": true,
       "seconds": 2589,
-      "checkedAt": "2026-11-24T20:50:52.898Z"
+      "checkedAt": "2026-12-08T22:19:41.259Z"
     },
     "eF8yk3TiwBo": {
       "ok": true,
       "seconds": 1847,
-      "checkedAt": "2026-11-24T20:50:52.898Z"
+      "checkedAt": "2026-12-08T22:19:41.259Z"
     },
     "XQuLTW9aBeM": {
       "ok": true,
       "seconds": 3018,
-      "checkedAt": "2026-11-24T20:50:52.898Z"
+      "checkedAt": "2026-12-08T22:19:41.259Z"
     },
     "DT1V-u-o1w8": {
       "ok": true,
       "seconds": 1193,
-      "checkedAt": "2026-11-24T20:50:52.898Z"
+      "checkedAt": "2026-12-08T22:19:41.259Z"
     },
     "0exAGjTwl3I": {
       "ok": true,
       "seconds": 3540,
-      "checkedAt": "2026-11-24T20:50:52.898Z"
+      "checkedAt": "2026-12-08T22:19:41.259Z"
     },
     "KvhK2afRkkw": {
       "ok": true,
       "seconds": 1514,
-      "checkedAt": "2026-11-24T20:50:52.898Z"
+      "checkedAt": "2026-12-08T22:19:41.259Z"
     },
     "7DtJSohMhXU": {
       "ok": true,
       "seconds": 2798,
-      "checkedAt": "2026-11-24T20:50:52.898Z"
+      "checkedAt": "2026-12-08T22:19:41.259Z"
     },
     "FXLQkf4AlSY": {
       "ok": true,
       "seconds": 999,
-      "checkedAt": "2026-11-24T20:50:52.898Z"
+      "checkedAt": "2026-12-08T22:19:41.259Z"
     },
     "ivYA0jhe36g": {
       "ok": true,
       "seconds": 3039,
-      "checkedAt": "2026-11-24T20:50:52.898Z"
+      "checkedAt": "2026-12-08T22:19:41.259Z"
     },
     "aTrHsuiK_B4": {
       "ok": true,
       "seconds": 2557,
-      "checkedAt": "2026-11-24T20:50:52.898Z"
+      "checkedAt": "2026-12-08T22:19:41.259Z"
     },
     "6gn8_j5F93A": {
       "ok": true,
       "seconds": 964,
-      "checkedAt": "2026-11-24T20:50:52.898Z"
+      "checkedAt": "2026-12-08T22:19:41.259Z"
     },
     "sRwExqSXBUs": {
       "ok": true,
       "seconds": 2028,
-      "checkedAt": "2026-11-24T20:50:52.898Z"
+      "checkedAt": "2026-12-08T22:19:41.259Z"
     },
     "XWC3l6l1Agk": {
       "ok": true,
@@ -5025,7 +5025,7 @@
       "YaLLa Compass/2026/Summer",
       "YaLLa Compass/2026/UAE"
     ],
-    "checkedAt": "2026-12-07T23:59:57.282Z",
+    "checkedAt": "2026-12-08T22:19:41.259Z",
     "key": "{\"categories\":[\"Category:S-Tier Tournaments\"],\"from\":\"2026-06-01\",\"to\":\"2027-12-31\",\"exclude\":[\"FISSURE/\"]}"
   },
   "images": {
@@ -5278,7 +5278,7 @@
       "@pgl": "UU5jpxDZx4yoBo324pMQ91Ww",
       "@Counter_Strike_Highlights": "UU3y-TwdfrUfm7Iindvvxsjg"
     },
-    "checkedAt": "2026-12-08T10:49:17.711Z",
+    "checkedAt": "2026-12-08T22:19:41.259Z",
     "key": "{\"channels\":[\"@ESLCS\",\"@BLASTPremier\",\"@pgl\",\"@Counter_Strike_Highlights\"],\"everyHours\":3,\"pages\":4,\"firstPages\":10,\"anyTitle\":[\"@Counter_Strike_Highlights\"],\"aliases\":{\"lp-mouz\":[\"mousesports\"]},\"maxDaysAfter\":4,\"lookBackDays\":21}",
     "last": {
       "matchesLookedFor": 39,
