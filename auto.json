@@ -409,7 +409,7 @@
       "sdate": "2027-03-06",
       "edate": "2027-03-14",
       "dates": "6–14 March 2027",
-      "location": "Saudi Arabia",
+      "location": "Stockholm, Sweden",
       "teamsText": "16 teams",
       "tier": "S",
       "major": false,
@@ -17348,6 +17348,6 @@
       ]
     }
   },
-  "updatedAt": "2026-12-07T23:59:57.282Z",
+  "updatedAt": "2026-12-09T22:22:24.069Z",
   "featured": "pgl-major-singapore-2026"
 }
