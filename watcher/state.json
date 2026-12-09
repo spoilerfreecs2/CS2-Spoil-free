@@ -54,7 +54,7 @@
       "result": "13 matches, 33 map videos"
     },
     "PGL/2026/Singapore": {
-      "revid": 3479363,
+      "revid": 3479681,
       "subpages": [
         "PGL/2026/Singapore/Playoffs",
         "PGL/2026/Singapore/Stage 2",
@@ -67,7 +67,7 @@
         "PGL/2026/Singapore/Stage 3": 3479329,
         "PGL/2026/Singapore/Stage 1": 3479208
       },
-      "fetchedAt": "2026-12-07T23:59:57.282Z",
+      "fetchedAt": "2026-12-09T07:05:20.822Z",
       "result": "103 matches, 188 map videos"
     },
     "BLAST/Bounty/2026/Summer": {
@@ -1948,7 +1948,7 @@
     "c_fWIKhjYsg": {
       "ok": true,
       "seconds": 4897,
-      "checkedAt": "2026-11-25T04:06:17.515Z"
+      "checkedAt": "2026-12-09T07:05:20.822Z"
     },
     "q1tDOoUWykU": {
       "ok": true,
@@ -5278,7 +5278,7 @@
       "@pgl": "UU5jpxDZx4yoBo324pMQ91Ww",
       "@Counter_Strike_Highlights": "UU3y-TwdfrUfm7Iindvvxsjg"
     },
-    "checkedAt": "2026-12-08T22:19:41.259Z",
+    "checkedAt": "2026-12-09T07:05:20.822Z",
     "key": "{\"channels\":[\"@ESLCS\",\"@BLASTPremier\",\"@pgl\",\"@Counter_Strike_Highlights\"],\"everyHours\":3,\"pages\":4,\"firstPages\":10,\"anyTitle\":[\"@Counter_Strike_Highlights\"],\"aliases\":{\"lp-mouz\":[\"mousesports\"]},\"maxDaysAfter\":4,\"lookBackDays\":21}",
     "last": {
       "matchesLookedFor": 39,
